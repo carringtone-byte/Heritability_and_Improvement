@@ -1,0 +1,27 @@
+{
+  "p": 127,
+  "roots": [
+    [
+      739133,
+      789137
+    ],
+    [
+      739153,
+      789163
+    ]
+  ],
+  "d": 96,
+  "activation": "relu",
+  "steps": 6000,
+  "lr": 0.003,
+  "wd": 1,
+  "packet_weight": 0.05,
+  "fraction": 0.8,
+  "generations": 1,
+  "device": "cuda",
+  "warm_fraction": 0,
+  "batch": 512,
+  "lr_schedule": "cosine_tail",
+  "purpose": "intervention_development",
+  "selection_sha256": "6c0e5871b5b890e32599c2d2526fb612056fbe362a41cae85e90b212ae50d137"
+}

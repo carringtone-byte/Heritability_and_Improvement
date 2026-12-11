@@ -1,0 +1,167 @@
+[
+  {
+    "block": 3,
+    "generation": 1,
+    "mode": 1,
+    "arm": "packet_replay",
+    "baseline_fit": "b3/g01/Q4/4338d649ae74701f",
+    "initialization": "fba0c4a53f1a54b925c729d217439f222796cd1e69ffa3cca76a144acf272de6",
+    "matches_original_initialization": true,
+    "updates": 400,
+    "train_examples": 202800,
+    "seconds": 0.25026789999901666,
+    "scores": [
+      1.0,
+      0.051487069576978683,
+      7.7025933265686035
+    ],
+    "signed_spectral": 0.3445799477286498,
+    "target_channel_remove_scores": [
+      1.0,
+      0.11118988692760468,
+      6.845319747924805
+    ],
+    "opposite_channel_remove_scores": [
+      1.0,
+      0.0868128165602684,
+      7.150195121765137
+    ],
+    "packet_entropy": 2.1715707778930664,
+    "max_entropy_delta_vs_q4": 0.0,
+    "packet_accuracy": 1.0,
+    "packet_spectral": 0.3142614150159294,
+    "correct_grid_fraction": 0.41413337721598836
+  },
+  {
+    "block": 3,
+    "generation": 1,
+    "mode": 1,
+    "arm": "entropy_matched_dense",
+    "baseline_fit": "b3/g01/Q4/4338d649ae74701f",
+    "initialization": "fba0c4a53f1a54b925c729d217439f222796cd1e69ffa3cca76a144acf272de6",
+    "matches_original_initialization": true,
+    "updates": 400,
+    "train_examples": 202800,
+    "seconds": 0.23915060000217636,
+    "scores": [
+      1.0,
+      0.019883114844560623,
+      7.354406356811523
+    ],
+    "signed_spectral": 0.10203391746512071,
+    "target_channel_remove_scores": [
+      1.0,
+      0.03794487938284874,
+      6.727621078491211
+    ],
+    "opposite_channel_remove_scores": [
+      1.0,
+      0.03295496106147766,
+      6.895585060119629
+    ],
+    "packet_entropy": 2.1715707778930664,
+    "max_entropy_delta_vs_q4": 2.384185791015625e-07,
+    "packet_accuracy": 1.0,
+    "packet_spectral": 0.04946552687282185,
+    "correct_grid_fraction": 0.8044600603556409
+  },
+  {
+    "block": 3,
+    "generation": 1,
+    "mode": 1,
+    "arm": "entropy_matched_shuffle",
+    "baseline_fit": "b3/g01/Q4/4338d649ae74701f",
+    "initialization": "fba0c4a53f1a54b925c729d217439f222796cd1e69ffa3cca76a144acf272de6",
+    "matches_original_initialization": true,
+    "updates": 400,
+    "train_examples": 202800,
+    "seconds": 0.2570911000002525,
+    "scores": [
+      1.0,
+      0.050725504755973816,
+      7.639623641967773
+    ],
+    "signed_spectral": 0.0030273569684340917,
+    "target_channel_remove_scores": [
+      1.0,
+      0.08030077069997787,
+      7.1677937507629395
+    ],
+    "opposite_channel_remove_scores": [
+      1.0,
+      0.07486478239297867,
+      7.142701625823975
+    ],
+    "packet_entropy": 2.1715707778930664,
+    "max_entropy_delta_vs_q4": 4.76837158203125e-07,
+    "packet_accuracy": 1.0,
+    "packet_spectral": -0.02392901390867659,
+    "correct_grid_fraction": 0.43722291291615595
+  },
+  {
+    "block": 3,
+    "generation": 1,
+    "mode": 1,
+    "arm": "phase_swap",
+    "baseline_fit": "b3/g01/Q4/4338d649ae74701f",
+    "initialization": "fba0c4a53f1a54b925c729d217439f222796cd1e69ffa3cca76a144acf272de6",
+    "matches_original_initialization": true,
+    "updates": 400,
+    "train_examples": 202800,
+    "seconds": 0.2578715000017837,
+    "scores": [
+      1.0,
+      0.05125012248754501,
+      7.651830673217773
+    ],
+    "signed_spectral": -0.29815718415196346,
+    "target_channel_remove_scores": [
+      1.0,
+      0.09553336352109909,
+      7.060554027557373
+    ],
+    "opposite_channel_remove_scores": [
+      1.0,
+      0.0967828705906868,
+      6.904040813446045
+    ],
+    "packet_entropy": 2.1715707778930664,
+    "max_entropy_delta_vs_q4": 4.76837158203125e-07,
+    "packet_accuracy": 1.0,
+    "packet_spectral": -0.36048068164157165,
+    "correct_grid_fraction": 0.42839436046268325
+  },
+  {
+    "block": 3,
+    "generation": 1,
+    "mode": 1,
+    "arm": "unrounded",
+    "baseline_fit": "b3/g01/Q4/4338d649ae74701f",
+    "initialization": "fba0c4a53f1a54b925c729d217439f222796cd1e69ffa3cca76a144acf272de6",
+    "matches_original_initialization": true,
+    "updates": 400,
+    "train_examples": 202800,
+    "seconds": 0.2589577000035206,
+    "scores": [
+      1.0,
+      0.027723997831344604,
+      7.226408004760742
+    ],
+    "signed_spectral": 0.0849115059847041,
+    "target_channel_remove_scores": [
+      1.0,
+      0.04547860845923424,
+      6.656793117523193
+    ],
+    "opposite_channel_remove_scores": [
+      1.0,
+      0.043179698288440704,
+      6.784496784210205
+    ],
+    "packet_entropy": 2.8545351028442383,
+    "max_entropy_delta_vs_q4": 0.6981911659240723,
+    "packet_accuracy": 1.0,
+    "packet_spectral": 0.10447266625075496,
+    "correct_grid_fraction": 0.8086741337747567
+  }
+]

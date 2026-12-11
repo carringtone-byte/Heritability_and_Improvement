@@ -1,0 +1,106 @@
+{
+  "study": "E1",
+  "cohort": "pilot_cyclic",
+  "namespace": "aiaf-brazil-2026/heritability/8b75de2e-v1",
+  "blocks": [
+    {
+      "index": 0,
+      "seeds": {
+        "block": 2393386022261529536,
+        "split": 5093461093304361447,
+        "handoff": 3370018363384607997,
+        "generation": [
+          2981735040293568141,
+          6022061796229112197
+        ]
+      },
+      "view": "manifests/E1/pilot_cyclic/block_0_train.json",
+      "data_sha256": "deaac2ba66e98c45a644bcf308566a041990ce38bb42b9234cfc747817e9c8f7",
+      "test_sha256": null,
+      "counts": [
+        507,
+        228,
+        226
+      ]
+    },
+    {
+      "index": 1,
+      "seeds": {
+        "block": 3241322384064176229,
+        "split": 8779994482249647052,
+        "handoff": 1858681513855380377,
+        "generation": [
+          6093200163047965073,
+          8141770585405375235
+        ]
+      },
+      "view": "manifests/E1/pilot_cyclic/block_1_train.json",
+      "data_sha256": "1af7197676ea516e0b33cae669e39ea0509657e4341fc45a3e0f3977c3d1f460",
+      "test_sha256": null,
+      "counts": [
+        507,
+        228,
+        226
+      ]
+    }
+  ],
+  "arms": [
+    "R",
+    "H",
+    "N"
+  ],
+  "generations": 1,
+  "config": {
+    "architecture": {
+      "width": 64,
+      "hidden": 128,
+      "heads": 4
+    },
+    "lr": 0.003,
+    "weight_decay": 1.0,
+    "steps": 1600,
+    "log_every": 40,
+    "founder_penalty": 1.0,
+    "temperature": 2.0,
+    "beta": 0.5,
+    "cuda_graph": true
+  },
+  "revision": "d0c1f73752b8cce44eb9807b38755c40796bf4eb",
+  "source_sha256": {
+    "analysis/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "analysis/figures.py": "6857a71865cde6b2fca9215a2eba887acfb43fab19d87336bf558c4dc14c9abd",
+    "analysis/report.py": "20f44955ba84c3a23ceaf550c8464702311984ab09dd6ac21c780877ac67dbaf",
+    "analysis/stats.py": "765719e5676ea3f28ac2263f9d9cc32834c2eb9e24036c0b9c96a78462d4f780",
+    "analysis/submission.py": "1515625e8033075fa5172fb4144502fda3079efc9b3d61f5028531b7863e5c47",
+    "analysis/tables.py": "3c7157a0addfa0805639a32c95abd0857cd6be0823e5fffb56e7db1895db7388",
+    "configs/design.json": "5a2bb4e88fd11a09989bedd31fece7d56e86e49e9f9095709adaf43852b4f90f",
+    "evaluation/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "evaluation/freeze.py": "b0aaf00b1386b637d161164132a3e82fe1bdf5cd57a4b1d8ab46757e810f90b9",
+    "evaluation/metrics.py": "05296351fdc04705776ed67a08f4490b67217d6833f5f0e578700e048f100d24",
+    "evaluation/run.py": "f7441013e8318ccbb2213404e9c374c7cad63f1c900dae134371463bb029db3e",
+    "src/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "src/data.py": "1ff6eee85cacf9e799b470cd13dc57146154297314badd4aa5857b8a4e942012",
+    "src/model.py": "79112733ebc771445a5438787478b001c7f0cd0681533bd274372cff40b2af23",
+    "src/packet.py": "e70d619291733ce0bfc1fff1dff9a5851289290401d9d476ca2921e5228cff9c",
+    "src/protocol.py": "fd1c3d9d62ffe33dc06a933a2d8940bba075cbb4d7032bd1cf30aab211597922",
+    "src/run.py": "87ccef42ae800a315b669b59c8bad42faf04d91fc6acec765e43f3b9fe53b92d",
+    "src/train.py": "b689df86fcad1396bf29f83223617703bbdee313017e00b368b425d22a20f50c",
+    "tests/test_experiment.py": "3678a2dfeb830582edf02aef4ce892d7f8ebeee48586908733532793f63d28ad"
+  },
+  "max_fits": 28,
+  "max_updates": 84000,
+  "projected_device_hours": null,
+  "thresholds": {
+    "spectral_sesoi": 0.1,
+    "causal_sesoi": 0.02,
+    "accuracy_noninferiority": 0.02
+  },
+  "founder_gate": {
+    "accuracy": 0.9,
+    "signed_spectrum": 0.2,
+    "loss_specificity": 0.02,
+    "founder_accuracy_gap": 0.05
+  },
+  "primary_site": "final",
+  "switch_generation": 5
+}

@@ -1,0 +1,7 @@
+# Resume RSI_dot
+**User request:** run full mod-31 Fourier inheritance experiment here. No external sharing or paid compute. Attention rollback remains parked.
+
+- Main run in `runs/main31`, Windows shell session 4397 at launch, nominal Dec 7 around 09:02 UTC. First check for `g10.json` and `summary.json`. If incomplete, check existing command session, recent write time, GPU/process state. Don't overlap. Each finished generation writes an atomic JSON and a weight snapshot. The same command resumes at the first missing generation only, with all settings checked against design.json; raw snapshots are not overwritten.
+- Command (from this directory): `python -u run_rsi_v4.py --mod 31 --split 118037 --seeds 1 2 3 4 --gens 10 --founder-steps 1800 --steps 2600 --activation bilinear --frac .80 --lr .006 --optimizer adam_l2 --wd .003 --founder-project --out runs/main31`
+- Exact Python executable used is `C:\Users\user\AppData\Local\Programs\Python\Python310\python.exe`. Then `python score_rsi.py runs/main31 --publish`. Verify all 11 finite complete generations, correct splits/arms/packet shapes, then report G1/G10 balanced accuracy and lineage contrast versus shuffled (spectral and causal), fixed founder replay, and restrictions. A true negative is a finished result, not a reason to re-tune on this test split.
+- Follow-up automation ID 6b1675d6e5e8819185fe6f2c3d81e305. If user has received verified completion, turn it off and update Activity. No notification if unchanged or if results already delivered.

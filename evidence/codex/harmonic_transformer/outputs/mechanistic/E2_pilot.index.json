@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "study": "E2",
+  "cohort": "pilot",
+  "rows": 40,
+  "path": "outputs/mechanistic/E2_pilot.jsonl.gz",
+  "sha256": "3da41d2f6a5f6810fd0ef9357cc9c526e3fcea5e41a19004226a2fb3d974d322",
+  "architectures": {
+    "harmonic_transformer": 40
+  },
+  "seconds": 7.534623400002602
+}

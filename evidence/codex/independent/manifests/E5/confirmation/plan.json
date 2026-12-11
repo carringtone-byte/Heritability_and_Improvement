@@ -1,0 +1,242 @@
+{
+  "study": "E5",
+  "cohort": "confirmation",
+  "namespace": "aiaf-brazil-2026/heritability/8b75de2e-v1",
+  "blocks": [
+    {
+      "index": 0,
+      "seeds": {
+        "block": 2193514490787185279,
+        "split": 4394134728622540871,
+        "handoff": 2411077351705914372,
+        "generation": [
+          850387034910699981,
+          1286875827781441855,
+          7045709569288080105,
+          8434985710647362382,
+          3252443048473284626,
+          1337686800188975510,
+          4409575737254782705,
+          4860032174456105709,
+          5323685972142493374,
+          634365300633565254,
+          3698078654486275652
+        ]
+      },
+      "view": "manifests/E5/confirmation/block_0_train.json",
+      "data_sha256": "3aa8d27aad53427802ec55986ef92d3386bfb9453a2c779e31937ae04a7334d2",
+      "test_sha256": "95e6f23529003d5bffe7442cdebb3bef590ce1d3034590d01cc8330d4d3ff944",
+      "counts": [
+        507,
+        228,
+        226
+      ]
+    },
+    {
+      "index": 1,
+      "seeds": {
+        "block": 6702334133275909037,
+        "split": 4783013702936234045,
+        "handoff": 7730671810368939941,
+        "generation": [
+          649563442653313793,
+          3029433257661379043,
+          1472748260375390110,
+          7607483372852894372,
+          5412405858717381492,
+          7525956195229867871,
+          866219583521294499,
+          5129587760274299663,
+          2525443860925783247,
+          8865002271668202979,
+          3876507703827222574
+        ]
+      },
+      "view": "manifests/E5/confirmation/block_1_train.json",
+      "data_sha256": "074814dff43ebcf219ff946dbc9473ac7ac2fa43c03a78be29bdf2ff56b35a68",
+      "test_sha256": "b50127f3216862233bc32b5892c757646aeb1f36c2ccc5358b535adcbbd06385",
+      "counts": [
+        507,
+        228,
+        226
+      ]
+    },
+    {
+      "index": 2,
+      "seeds": {
+        "block": 3735384386000004816,
+        "split": 3730614286221610237,
+        "handoff": 4930051411494813334,
+        "generation": [
+          3557227939028128095,
+          1935659318906296934,
+          3943796907591883991,
+          2022071419136258292,
+          6270651372066253443,
+          6398638099239726817,
+          6481915675996111966,
+          5804218751587579920,
+          6347255677512769021,
+          8139901907320490012,
+          3725605125914322073
+        ]
+      },
+      "view": "manifests/E5/confirmation/block_2_train.json",
+      "data_sha256": "03f59c022064c6f96ee18d916491c34c07bac74f3272a52f832a7c04e75c62b5",
+      "test_sha256": "60b7a89fe7a69a5c3b7d447fae7ddf97c48e5b97137473e083cf687f0f94d2d3",
+      "counts": [
+        507,
+        228,
+        226
+      ]
+    },
+    {
+      "index": 3,
+      "seeds": {
+        "block": 4378763860607495015,
+        "split": 7229611672790928493,
+        "handoff": 4860205419314543589,
+        "generation": [
+          3631757434131955507,
+          8085049663394256963,
+          5972515146787374743,
+          6213661702434284022,
+          2077034004765899693,
+          2183141163775416271,
+          5234200884672492336,
+          7656643538939661214,
+          2072788745010791266,
+          5357337515982694622,
+          6942920349464100335
+        ]
+      },
+      "view": "manifests/E5/confirmation/block_3_train.json",
+      "data_sha256": "22ca9f00c73bc5be600d662012a7bd7047675862661a3d25d4dbe8dc237a903c",
+      "test_sha256": "f92291e286b211b981728c10424f6efc6529e84a7fbb3f7ef67abbefb3b9441e",
+      "counts": [
+        507,
+        228,
+        226
+      ]
+    },
+    {
+      "index": 4,
+      "seeds": {
+        "block": 8720448327158165829,
+        "split": 4596956243319901140,
+        "handoff": 7894334755674726343,
+        "generation": [
+          9018965232319298835,
+          4938972054046088898,
+          6100622964957540986,
+          9213346162246665208,
+          5256834282700251441,
+          8362981530746470091,
+          9087440464303206265,
+          3586689857735752612,
+          421322502373015277,
+          7908847035124333452,
+          8949005594468217538
+        ]
+      },
+      "view": "manifests/E5/confirmation/block_4_train.json",
+      "data_sha256": "52e4ae3563d35b75b5c4bb32e25d48cda0a4083922626cfc572bfa761e9ff11d",
+      "test_sha256": "19f4146bcc44bdf55cf0fb8e7811e8e18f8d60467a5dcf383f8fbb137b0eb320",
+      "counts": [
+        507,
+        228,
+        226
+      ]
+    },
+    {
+      "index": 5,
+      "seeds": {
+        "block": 2536207718725562141,
+        "split": 3657982719372671020,
+        "handoff": 1419073243314452472,
+        "generation": [
+          3535264467280946699,
+          6994080973596505968,
+          1841552289505109201,
+          7636848670000886024,
+          7601867245781988258,
+          7850081668004813731,
+          498378135770288532,
+          609351196776085111,
+          2500958697743727287,
+          7167813384705201522,
+          6107772124878228696
+        ]
+      },
+      "view": "manifests/E5/confirmation/block_5_train.json",
+      "data_sha256": "983cdca58f2fe93cb0b4676f7a4d05159db71343d8c60a2b541a47dedc71899d",
+      "test_sha256": "0bb2e5f91dc7f63925d2d0095fd62f0bc782fd1ae97613e0c4ce8b67b6dea309",
+      "counts": [
+        507,
+        228,
+        226
+      ]
+    }
+  ],
+  "arms": [
+    "R",
+    "N",
+    "CAL",
+    "T4",
+    "EXPLICIT"
+  ],
+  "generations": 10,
+  "config": {
+    "architecture": {
+      "kind": "bilinear"
+    },
+    "lr": 0.01,
+    "weight_decay": 0.15,
+    "steps": 400,
+    "log_every": 25,
+    "founder_penalty": 2.0,
+    "temperature": 2.0,
+    "beta": 0.5,
+    "cuda_graph": true,
+    "gradient_diagnostics": false
+  },
+  "revision": "065fb5e6d6745b871e7e6d5cdf7f0ac9001faa0c",
+  "source_sha256": {
+    "analysis/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "analysis/figures.py": "d31b680c18f90a963c7b25279ea10b300d19c3b45e4b98f8091d5b0a4aafd2f6",
+    "analysis/report.py": "9b884244f67661a5c8eb05d9ee9e5def057301d25747d4fbfe2e743809b9a2b7",
+    "analysis/stats.py": "b86493200541e3c99a4b798e02c4632fa68d2dc32421fdd229e8c81a23bb73f1",
+    "analysis/submission.py": "f0bc84860ec58617d3eb12ba6ae9d608d4b241a37146212c74fde833a691c5e2",
+    "analysis/tables.py": "3c7157a0addfa0805639a32c95abd0857cd6be0823e5fffb56e7db1895db7388",
+    "configs/design.json": "1c364661866e36d1edeedd5bc15e3fa8621dafd230b9b3129b55a6e779cf7b6d",
+    "evaluation/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "evaluation/freeze.py": "71a79200c8985533f1e9551fed21297aed32cdf86b5c552e866b72aa230a8e3a",
+    "evaluation/metrics.py": "4fdcc84277322e98b43f09523ec7d3161ce68e578f89cf3f164f176940cfb1d7",
+    "evaluation/run.py": "a2ccbf5d5751a882be34e86592a5802ab749332d13e27315017f72830c23c4e9",
+    "src/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "src/data.py": "1ff6eee85cacf9e799b470cd13dc57146154297314badd4aa5857b8a4e942012",
+    "src/model.py": "3fa6323d65a97a8ff999027001e0664c175b3399c2cc86f8f1aedf0a887e88d0",
+    "src/packet.py": "e70d619291733ce0bfc1fff1dff9a5851289290401d9d476ca2921e5228cff9c",
+    "src/protocol.py": "956e27bd39d9109b8695bead1a35084570456c39293de497074cd464d7b14fdd",
+    "src/run.py": "92aa205b9cd96fb111694774552bd5ae68acf62ce4c05c8dfc94d685fea0e18f",
+    "src/train.py": "4f042b7fbcd4cc7c29266f445eab1456ef14a75be5489154af54dc32f625268d",
+    "tests/test_experiment.py": "a4a322fb61f303659fd12bff0d52954100cab286147e050987a88bae17647ddf",
+    "tests/test_protocol.py": "0906593408db90dd3f27db542d6c140ab7f62747d8b09bcb3f44e1f6740e5363"
+  },
+  "max_fits": 558,
+  "max_updates": 223200,
+  "projected_device_hours": 0.3313529859999471,
+  "thresholds": {
+    "spectral_sesoi": 0.1,
+    "causal_sesoi": 0.02,
+    "accuracy_noninferiority": 0.02
+  },
+  "founder_gate": {
+    "accuracy": 0.9,
+    "signed_spectrum": 0.2,
+    "loss_specificity": 0.02,
+    "founder_accuracy_gap": 0.05
+  },
+  "primary_site": "final",
+  "switch_generation": 5
+}

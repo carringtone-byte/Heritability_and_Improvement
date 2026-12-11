@@ -1,0 +1,9 @@
+# Install torch==2.6.0 separately for your platform; verified with 2.6.0+cu124.
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+matplotlib==3.10.8
+pytest==9.0.2
+reportlab==4.4.2
+Pillow==12.1.1
+PyMuPDF==1.26.3

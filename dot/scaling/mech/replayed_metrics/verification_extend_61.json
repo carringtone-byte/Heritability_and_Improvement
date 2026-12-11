@@ -1,0 +1,10 @@
+{
+  "rows": 18,
+  "max_abs_diff": {
+    "accuracy": 0.0,
+    "ce": 0.0,
+    "top5": 0.0,
+    "mrr": 0.0,
+    "circular_error": 0.0
+  }
+}

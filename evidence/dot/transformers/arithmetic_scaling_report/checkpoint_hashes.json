@@ -1,0 +1,218 @@
+[
+  {
+    "file": "transformer_runs/scaling_p31_matched_6k/835313/step_001500.pt",
+    "sha256": "94b3be3ab56d5dbbc0ab4b389835696ad200a7b78f7132a0600fcf8b5156495a"
+  },
+  {
+    "file": "transformer_runs/scaling_p31_matched_6k/835313/step_003000.pt",
+    "sha256": "1a6130a19bfd99f926e5337967280567501208d59eec8c7f68c3a29878453afb"
+  },
+  {
+    "file": "transformer_runs/scaling_p31_matched_6k/835313/step_006000.pt",
+    "sha256": "92c8dc542cb010f4f1f6ef1b5cddf8b2d1d4d422498ddbd5f895f28c9bdd9460"
+  },
+  {
+    "file": "transformer_runs/scaling_p31_matched_6k/835327/step_001500.pt",
+    "sha256": "33d425ef55c375f5fba361645b7b8bb6d20f4b0d1437dc37b5a0674be39d2686"
+  },
+  {
+    "file": "transformer_runs/scaling_p31_matched_6k/835327/step_003000.pt",
+    "sha256": "93341fdea87306ba46b679199e61ebce8e8148de0f7c84544b31253baa89801b"
+  },
+  {
+    "file": "transformer_runs/scaling_p31_matched_6k/835327/step_006000.pt",
+    "sha256": "bfd47258c8b85e83754b97419af771dc44c8f2b49887d8c09183f1d4186675f1"
+  },
+  {
+    "file": "transformer_runs/scaling_p31_matched_6k/835337/step_001500.pt",
+    "sha256": "0d650cf9718d744b4e1ba03b3022ae7e26b201d03a62930c5a24a0af271f4393"
+  },
+  {
+    "file": "transformer_runs/scaling_p31_matched_6k/835337/step_003000.pt",
+    "sha256": "ee943b0858d6b2322070ccb478750e4deb256d418678ed9f0bc4e8596ddd3fc7"
+  },
+  {
+    "file": "transformer_runs/scaling_p31_matched_6k/835337/step_006000.pt",
+    "sha256": "b10e66e6785489b8379cb857a39ec076a484099830c34401ece81bc5a1cc0827"
+  },
+  {
+    "file": "transformer_runs/scaling_p61_matched_6k/846301/step_001500.pt",
+    "sha256": "70c41527029ee74dcda77bbd59fbf36a953611353e17ed768dce997313113a44"
+  },
+  {
+    "file": "transformer_runs/scaling_p61_matched_6k/846301/step_003000.pt",
+    "sha256": "5af17f77eefa0e9d1461d5d82d9dec25671afb68190a75e9d203547c296beb80"
+  },
+  {
+    "file": "transformer_runs/scaling_p61_matched_6k/846301/step_006000.pt",
+    "sha256": "986f4079e2d418c4cdc148b49ebbdfa229418ecbd3753cdef52855b3901fb880"
+  },
+  {
+    "file": "transformer_runs/scaling_p61_matched_6k/846307/step_001500.pt",
+    "sha256": "3cd52065dda2e97f6fb5d9c11e68618687757c0a503676767471e157b33f181d"
+  },
+  {
+    "file": "transformer_runs/scaling_p61_matched_6k/846307/step_003000.pt",
+    "sha256": "ec143e8af79304cfa5b362649cc3f06135e0c73c79d6eba00a8367b147b3bcac"
+  },
+  {
+    "file": "transformer_runs/scaling_p61_matched_6k/846307/step_006000.pt",
+    "sha256": "bfd85dfbf11e547926f6c00fa41c7b8921ff5189c577ca49cd1eae14e573158e"
+  },
+  {
+    "file": "transformer_runs/scaling_p61_matched_6k/846313/step_001500.pt",
+    "sha256": "2116601a9cf908f896145a5ea63876ce9e0d722c22e835ac7fa4f07679334131"
+  },
+  {
+    "file": "transformer_runs/scaling_p61_matched_6k/846313/step_003000.pt",
+    "sha256": "34359d95cb3db5b990251c45864fda6613af99cc168b5bad78897343458044ee"
+  },
+  {
+    "file": "transformer_runs/scaling_p61_matched_6k/846313/step_006000.pt",
+    "sha256": "b252277ef664a58c2cd04b61e318853ef3634f218720b93ed7c04a264cc6b533"
+  },
+  {
+    "file": "transformer_runs/scaling_p127_dev_6k/727127/step_001500.pt",
+    "sha256": "797c409f0dd7ef7c4ddd13cac3ad45c4de65200156603d61361cc8ce71347785"
+  },
+  {
+    "file": "transformer_runs/scaling_p127_dev_6k/727127/step_003000.pt",
+    "sha256": "9adac11a49d52c20cbbafc424b7fad7358bcccffed8ede713712b88eaa41d010"
+  },
+  {
+    "file": "transformer_runs/scaling_p127_dev_6k/727127/step_006000.pt",
+    "sha256": "920611387202e48f61ba202d57f5fadd3bca66d3c5469ac9bf3524c31bfa42d8"
+  },
+  {
+    "file": "transformer_runs/scaling_p127_dev_6k/727151/step_001500.pt",
+    "sha256": "02fc0661ed1538ca9a1214f682afc6df3a3edbd282cb9abe9b0b953921cea0f2"
+  },
+  {
+    "file": "transformer_runs/scaling_p127_dev_6k/727151/step_003000.pt",
+    "sha256": "b256661007880a107c27fec16357084c79013c779f1d5022b00efa795428c8a4"
+  },
+  {
+    "file": "transformer_runs/scaling_p127_dev_6k/727151/step_006000.pt",
+    "sha256": "a260f0a3918deea5509861f593d493fbc3423939ff7b6ec67f01aff26c3e3b57"
+  },
+  {
+    "file": "transformer_runs/scaling_p127_dev_6k/727169/step_001500.pt",
+    "sha256": "85d6f600d9d0adff980460174326cd30caacafcc902a26e4ca684dfdb4750927"
+  },
+  {
+    "file": "transformer_runs/scaling_p127_dev_6k/727169/step_003000.pt",
+    "sha256": "91756139c2a3d215231c63b41d2ba70af20d5a4c466ac140c003c72ae34743d7"
+  },
+  {
+    "file": "transformer_runs/scaling_p127_dev_6k/727169/step_006000.pt",
+    "sha256": "dac1fd8f80b7faa510324b07ad06e6c3acb0417d1e443a34d37904af888d2c7e"
+  },
+  {
+    "file": "transformer_runs/scaling_p251_dev_6k/825131/step_001500.pt",
+    "sha256": "81362b8c0b3f21756e40c97318f1627b5b173a265ebd531e2e874034a773ced9"
+  },
+  {
+    "file": "transformer_runs/scaling_p251_dev_6k/825131/step_003000.pt",
+    "sha256": "a1bfbb3a95c6eaeb10d38f3139352a8a1c0e1661f76b37e174b23406ecb30fd2"
+  },
+  {
+    "file": "transformer_runs/scaling_p251_dev_6k/825131/step_006000.pt",
+    "sha256": "1f536946e4162356d7fabb79db42a2f2e4b0106b77d2c10e9cdf7308acece796"
+  },
+  {
+    "file": "transformer_runs/scaling_p251_dev_6k/825173/step_001500.pt",
+    "sha256": "8df0f7d06bee65e3714c78b3c42f60a5b8d52ecbd81e7809e6f151a06bfe0f25"
+  },
+  {
+    "file": "transformer_runs/scaling_p251_dev_6k/825173/step_003000.pt",
+    "sha256": "428e2ab989a1d5274dcaa5b5180d1582c85f5f6e32f5613fde7c6af9cccdf9d5"
+  },
+  {
+    "file": "transformer_runs/scaling_p251_dev_6k/825173/step_006000.pt",
+    "sha256": "e9507bbeaf6e9ed52f51a74141aa78a62acea5cdea29965569877989df8fe78c"
+  },
+  {
+    "file": "transformer_runs/scaling_p251_dev_6k/825191/step_001500.pt",
+    "sha256": "ac86d4024994c8272f70b2f85d072c32433390bc04a0e0a865f8fca3cca6e25b"
+  },
+  {
+    "file": "transformer_runs/scaling_p251_dev_6k/825191/step_003000.pt",
+    "sha256": "b577f28ea018e232c8d60414e7a2a92f53e40ce39aeafea616bb642c52be31e8"
+  },
+  {
+    "file": "transformer_runs/scaling_p251_dev_6k/825191/step_006000.pt",
+    "sha256": "20653def408c2ef04ca1fc6f12b1fde36ef98d9bf0f7f1c45f3c08e8d1cd7ca9"
+  },
+  {
+    "file": "transformer_runs/scaling_p499_dev_6k/849931/step_001500.pt",
+    "sha256": "1360dfbc56926175a858a92fd574cf640c8850157adce9d1ee1c7e8b5e74c95e"
+  },
+  {
+    "file": "transformer_runs/scaling_p499_dev_6k/849931/step_003000.pt",
+    "sha256": "d42d76f6da32e1e5b943f48c32aa02ef0ef7dc80417373ba75f4c8a7b69e62db"
+  },
+  {
+    "file": "transformer_runs/scaling_p499_dev_6k/849931/step_006000.pt",
+    "sha256": "c869ce5854e1e9422ff5cdb9d9ce48f34348738dd19d5c109385962b2ee8e032"
+  },
+  {
+    "file": "transformer_runs/scaling_p499_dev_6k/849973/step_001500.pt",
+    "sha256": "fe659746c6078553cffe7b5d08386aec4f1778b7e6a93c5987a93b9165afbd22"
+  },
+  {
+    "file": "transformer_runs/scaling_p499_dev_6k/849973/step_003000.pt",
+    "sha256": "0b0857f294475939baf8b5e21f274ba17444e57ff9d6cf15b58f2bf7ff51a5f1"
+  },
+  {
+    "file": "transformer_runs/scaling_p499_dev_6k/849973/step_006000.pt",
+    "sha256": "98865aab2874737bafc92703b337433ba95c13c17a1d168e61a893304d143bfc"
+  },
+  {
+    "file": "transformer_runs/scaling_p499_dev_6k/849991/step_001500.pt",
+    "sha256": "b023a1037133768c686f4e7e882d12f196ea4cefe1d502408aab994012df5617"
+  },
+  {
+    "file": "transformer_runs/scaling_p499_dev_6k/849991/step_003000.pt",
+    "sha256": "b043d36fd89ee4686e6b2198dc25e3c896c1bbe7d14ef2e6181d0cae7ad27731"
+  },
+  {
+    "file": "transformer_runs/scaling_p499_dev_6k/849991/step_006000.pt",
+    "sha256": "8cb52b99599282cbf0c35e5a8ab23fd1a6157000dfd3202acc297508e0adbe8d"
+  },
+  {
+    "file": "transformer_runs/scaling_p997_dev_6k/845401/step_001500.pt",
+    "sha256": "386e9b0e35d6ef90baeb8ab5e762364009be2cafc10aa3d40891d4c5bd4165e2"
+  },
+  {
+    "file": "transformer_runs/scaling_p997_dev_6k/845401/step_003000.pt",
+    "sha256": "03d0f87cd8b6794fc39bbfb5a264610277e0d33864a96d37be7dc7f6276dfbc9"
+  },
+  {
+    "file": "transformer_runs/scaling_p997_dev_6k/845401/step_006000.pt",
+    "sha256": "6cbb5843b782d4b64085a515178bbabc154baf6a98dc3aac6580a9b1e97f1c6f"
+  },
+  {
+    "file": "transformer_runs/scaling_p997_dev_6k/845417/step_001500.pt",
+    "sha256": "bd57353eb6572770e8d7d899c1646f4a90663e4a921b1f3b354e36d04d817dd3"
+  },
+  {
+    "file": "transformer_runs/scaling_p997_dev_6k/845417/step_003000.pt",
+    "sha256": "a80310ed5d5ee68ab099bc46ddd09f63600e6ac1a98892238fa8aedb81cb6ba0"
+  },
+  {
+    "file": "transformer_runs/scaling_p997_dev_6k/845417/step_006000.pt",
+    "sha256": "740281b10b2144306c9df04e9b3d7aa0e9bf83ae9c994b8ee76c9361f13f7584"
+  },
+  {
+    "file": "transformer_runs/scaling_p997_dev_6k/845423/step_001500.pt",
+    "sha256": "786c52d8327f8e3d4cf3446b422ad133bf2cf8d2d09bc38a2dfa44f07f0b44e3"
+  },
+  {
+    "file": "transformer_runs/scaling_p997_dev_6k/845423/step_003000.pt",
+    "sha256": "98959f488f9e15053df3a06c3ef7e1ce5e2a669a8e490cd062c9812b8615c6b0"
+  },
+  {
+    "file": "transformer_runs/scaling_p997_dev_6k/845423/step_006000.pt",
+    "sha256": "37c9ffa526aa3556f60c25b3a1d75b4b6996771fd14ab6629ed64b40a930736f"
+  }
+]

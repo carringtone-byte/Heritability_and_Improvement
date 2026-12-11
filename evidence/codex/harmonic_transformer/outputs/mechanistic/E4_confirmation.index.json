@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "study": "E4",
+  "cohort": "confirmation",
+  "rows": 486,
+  "path": "outputs/mechanistic/E4_confirmation.jsonl.gz",
+  "sha256": "9aef2e569a8e8a1ccacfb6181fcfa1cbfe80efedd263460c61d31e191441a60e",
+  "architectures": {
+    "harmonic_transformer": 486
+  },
+  "seconds": 116.3108751999971
+}

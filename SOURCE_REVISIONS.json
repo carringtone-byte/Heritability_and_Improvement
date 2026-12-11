@@ -1,0 +1,22 @@
+[
+  {
+    "track": "codex/independent",
+    "source": "RSI_Codex/alignment_heritability_independent",
+    "head": "224b98c70d4c9371e2a26fca82e4f45b9fc66b5d"
+  },
+  {
+    "track": "codex/harmonic_transformer",
+    "source": "RSI_Codex/alignment_heritability_transformer",
+    "head": "787459b3ad24198d3968b83d27af931fe57fe2c2"
+  },
+  {
+    "track": "dot/rsi3",
+    "source": "RSI_dot/rsi3",
+    "head": "227c188522823ca8d9d2b42b1c21cfa82d6490dd"
+  },
+  {
+    "track": "dot/transformers",
+    "source": "RSI_dot/transformers",
+    "head": "b3ccb101431961dfae7ce78da67c749a4e7b0ec4"
+  }
+]

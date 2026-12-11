@@ -1,0 +1,722 @@
+[
+  {
+    "seed": 1021,
+    "arm": "live1",
+    "rank_target": 1,
+    "rank_remaining": 1,
+    "rank_all": 1,
+    "target_competitor": 30,
+    "target_margin": 0.017853105903309574,
+    "remaining_margin_at_target_competitor": 6.167094585599369,
+    "exact_margin_at_target_competitor": 6.1849476915026775,
+    "target_phase_bins": 0.06937602155673728,
+    "complementary_share": 0.7597489018343365,
+    "top_mode_path": [
+      [
+        1,
+        1,
+        0.017853105903309352
+      ],
+      [
+        2,
+        1,
+        0.55146870072983
+      ],
+      [
+        4,
+        1,
+        2.33902282918153
+      ],
+      [
+        8,
+        1,
+        4.057571795748511
+      ],
+      [
+        15,
+        1,
+        4.773424341561689
+      ]
+    ]
+  },
+  {
+    "seed": 1021,
+    "arm": "live7",
+    "rank_target": 1,
+    "rank_remaining": 1,
+    "rank_all": 1,
+    "target_competitor": 9,
+    "target_margin": 0.027849293418590326,
+    "remaining_margin_at_target_competitor": 5.418006221476995,
+    "exact_margin_at_target_competitor": 5.445855514895586,
+    "target_phase_bins": -0.01091943063442922,
+    "complementary_share": 0.5791168108373373,
+    "top_mode_path": [
+      [
+        1,
+        1,
+        0.027849293418590104
+      ],
+      [
+        2,
+        1,
+        0.26534410089656957
+      ],
+      [
+        4,
+        1,
+        2.0370488535990257
+      ],
+      [
+        8,
+        1,
+        3.76911065890212
+      ],
+      [
+        15,
+        1,
+        4.684934323046909
+      ]
+    ]
+  },
+  {
+    "seed": 1021,
+    "arm": "shuffle1",
+    "rank_target": 3,
+    "rank_remaining": 1,
+    "rank_all": 1,
+    "target_competitor": 30,
+    "target_margin": -3.0313452205997385e-05,
+    "remaining_margin_at_target_competitor": 8.866523910205503,
+    "exact_margin_at_target_competitor": 8.866493596753298,
+    "target_phase_bins": 1.0144729187686243,
+    "complementary_share": 0.9999994864507707,
+    "top_mode_path": [
+      [
+        1,
+        3,
+        -3.0313452205997385e-05
+      ],
+      [
+        2,
+        1,
+        0.021728958922928587
+      ],
+      [
+        4,
+        1,
+        1.3623501471811337
+      ],
+      [
+        8,
+        1,
+        3.1386946376766103
+      ],
+      [
+        15,
+        1,
+        4.851344464559878
+      ]
+    ]
+  },
+  {
+    "seed": 1021,
+    "arm": "shuffle7",
+    "rank_target": 1,
+    "rank_remaining": 1,
+    "rank_all": 1,
+    "target_competitor": 9,
+    "target_margin": 0.005088045038587424,
+    "remaining_margin_at_target_competitor": 5.988848258452572,
+    "exact_margin_at_target_competitor": 5.99393630349116,
+    "target_phase_bins": -0.012530442195141784,
+    "complementary_share": 0.9834764561716648,
+    "top_mode_path": [
+      [
+        1,
+        1,
+        0.005088045038587424
+      ],
+      [
+        2,
+        1,
+        0.04468496340069428
+      ],
+      [
+        4,
+        1,
+        1.8952760264607746
+      ],
+      [
+        8,
+        1,
+        3.398944759237133
+      ],
+      [
+        15,
+        1,
+        4.8278162616968885
+      ]
+    ]
+  },
+  {
+    "seed": 1021,
+    "arm": "replay1",
+    "rank_target": 1,
+    "rank_remaining": 1,
+    "rank_all": 1,
+    "target_competitor": 30,
+    "target_margin": 0.024224930064845607,
+    "remaining_margin_at_target_competitor": 5.475018901686946,
+    "exact_margin_at_target_competitor": 5.499243831751791,
+    "target_phase_bins": 0.11503275877045303,
+    "complementary_share": 0.5207860677463698,
+    "top_mode_path": [
+      [
+        1,
+        1,
+        0.024224930064845385
+      ],
+      [
+        2,
+        1,
+        0.4652678301127726
+      ],
+      [
+        4,
+        1,
+        2.3586316971087085
+      ],
+      [
+        8,
+        1,
+        3.8408959847303894
+      ],
+      [
+        15,
+        1,
+        4.587563668790491
+      ]
+    ]
+  },
+  {
+    "seed": 1021,
+    "arm": "replay7",
+    "rank_target": 1,
+    "rank_remaining": 1,
+    "rank_all": 1,
+    "target_competitor": 22,
+    "target_margin": 0.03423134070277367,
+    "remaining_margin_at_target_competitor": 5.6192159812774065,
+    "exact_margin_at_target_competitor": 5.65344732198018,
+    "target_phase_bins": 0.004141756030163289,
+    "complementary_share": 0.5149916746489747,
+    "top_mode_path": [
+      [
+        1,
+        1,
+        0.03423134070277345
+      ],
+      [
+        2,
+        1,
+        0.3249447427968799
+      ],
+      [
+        4,
+        1,
+        2.057644454994905
+      ],
+      [
+        8,
+        1,
+        3.894123591936028
+      ],
+      [
+        15,
+        1,
+        4.732278893707768
+      ]
+    ]
+  },
+  {
+    "seed": 2039,
+    "arm": "live1",
+    "rank_target": 1,
+    "rank_remaining": 1,
+    "rank_all": 1,
+    "target_competitor": 1,
+    "target_margin": 0.01921246822491951,
+    "remaining_margin_at_target_competitor": 5.572861625551585,
+    "exact_margin_at_target_competitor": 5.592074093776505,
+    "target_phase_bins": -0.04580296000776041,
+    "complementary_share": 0.69056628056727,
+    "top_mode_path": [
+      [
+        1,
+        1,
+        0.01921246822491951
+      ],
+      [
+        2,
+        1,
+        0.08358848782350203
+      ],
+      [
+        4,
+        1,
+        1.1100639599958118
+      ],
+      [
+        8,
+        1,
+        3.013715156384472
+      ],
+      [
+        15,
+        1,
+        4.497497980628742
+      ]
+    ]
+  },
+  {
+    "seed": 2039,
+    "arm": "live7",
+    "rank_target": 1,
+    "rank_remaining": 1,
+    "rank_all": 1,
+    "target_competitor": 22,
+    "target_margin": 0.029224252783113247,
+    "remaining_margin_at_target_competitor": 4.514900753272082,
+    "exact_margin_at_target_competitor": 4.544125006055196,
+    "target_phase_bins": 0.029819366170844682,
+    "complementary_share": 0.5229081244941567,
+    "top_mode_path": [
+      [
+        1,
+        1,
+        0.029224252783113025
+      ],
+      [
+        2,
+        1,
+        0.1123609031186179
+      ],
+      [
+        4,
+        1,
+        1.8000170041753363
+      ],
+      [
+        8,
+        1,
+        3.2796735449001835
+      ],
+      [
+        15,
+        1,
+        4.532132125641798
+      ]
+    ]
+  },
+  {
+    "seed": 2039,
+    "arm": "shuffle1",
+    "rank_target": 1,
+    "rank_remaining": 1,
+    "rank_all": 1,
+    "target_competitor": 1,
+    "target_margin": 0.004100949671465903,
+    "remaining_margin_at_target_competitor": 6.252571819776108,
+    "exact_margin_at_target_competitor": 6.256672769447574,
+    "target_phase_bins": -0.13226987673564258,
+    "complementary_share": 0.9781934999001671,
+    "top_mode_path": [
+      [
+        1,
+        1,
+        0.004100949671465959
+      ],
+      [
+        2,
+        1,
+        0.12796787048149172
+      ],
+      [
+        4,
+        1,
+        1.0890482727276638
+      ],
+      [
+        8,
+        1,
+        3.2753970361968006
+      ],
+      [
+        15,
+        1,
+        4.8242843041653245
+      ]
+    ]
+  },
+  {
+    "seed": 2039,
+    "arm": "shuffle7",
+    "rank_target": 1,
+    "rank_remaining": 1,
+    "rank_all": 1,
+    "target_competitor": 9,
+    "target_margin": 0.001849681697973074,
+    "remaining_margin_at_target_competitor": 5.171422241250414,
+    "exact_margin_at_target_competitor": 5.173271922948388,
+    "target_phase_bins": -0.13664815115783785,
+    "complementary_share": 0.995963620897103,
+    "top_mode_path": [
+      [
+        1,
+        1,
+        0.001849681697973088
+      ],
+      [
+        2,
+        1,
+        0.05900993072071137
+      ],
+      [
+        4,
+        1,
+        1.4563087842782771
+      ],
+      [
+        8,
+        1,
+        4.119789849987006
+      ],
+      [
+        15,
+        1,
+        4.970741112966747
+      ]
+    ]
+  },
+  {
+    "seed": 2039,
+    "arm": "replay1",
+    "rank_target": 1,
+    "rank_remaining": 1,
+    "rank_all": 1,
+    "target_competitor": 1,
+    "target_margin": 0.02501834766318356,
+    "remaining_margin_at_target_competitor": 5.26751343915288,
+    "exact_margin_at_target_competitor": 5.292531786816063,
+    "target_phase_bins": -0.03028671490464909,
+    "complementary_share": 0.5400580183378527,
+    "top_mode_path": [
+      [
+        1,
+        1,
+        0.02501834766318356
+      ],
+      [
+        2,
+        1,
+        0.22265773808682976
+      ],
+      [
+        4,
+        1,
+        0.9681229138782785
+      ],
+      [
+        8,
+        1,
+        3.203254448794691
+      ],
+      [
+        15,
+        1,
+        4.528616693187933
+      ]
+    ]
+  },
+  {
+    "seed": 2039,
+    "arm": "replay7",
+    "rank_target": 1,
+    "rank_remaining": 1,
+    "rank_all": 1,
+    "target_competitor": 9,
+    "target_margin": 0.03308425696675532,
+    "remaining_margin_at_target_competitor": 4.306171539392705,
+    "exact_margin_at_target_competitor": 4.339255796359461,
+    "target_phase_bins": -0.004062702720400929,
+    "complementary_share": 0.42220148045252154,
+    "top_mode_path": [
+      [
+        1,
+        1,
+        0.0330842569667551
+      ],
+      [
+        2,
+        1,
+        0.08473285535380759
+      ],
+      [
+        4,
+        1,
+        1.3602958822098739
+      ],
+      [
+        8,
+        1,
+        2.9933123214068753
+      ],
+      [
+        15,
+        1,
+        4.339255796359461
+      ]
+    ]
+  },
+  {
+    "seed": 4051,
+    "arm": "live1",
+    "rank_target": 1,
+    "rank_remaining": 1,
+    "rank_all": 1,
+    "target_competitor": 1,
+    "target_margin": 0.02922476324405543,
+    "remaining_margin_at_target_competitor": 5.2870196693784095,
+    "exact_margin_at_target_competitor": 5.316244432622465,
+    "target_phase_bins": -0.015093846007864275,
+    "complementary_share": 0.5061721183667687,
+    "top_mode_path": [
+      [
+        1,
+        1,
+        0.02922476324405543
+      ],
+      [
+        2,
+        1,
+        0.3251625516800287
+      ],
+      [
+        4,
+        1,
+        1.2875839724442142
+      ],
+      [
+        8,
+        1,
+        3.85968010398975
+      ],
+      [
+        15,
+        1,
+        4.762624206444873
+      ]
+    ]
+  },
+  {
+    "seed": 4051,
+    "arm": "live7",
+    "rank_target": 1,
+    "rank_remaining": 1,
+    "rank_all": 1,
+    "target_competitor": 9,
+    "target_margin": 0.027611402640880023,
+    "remaining_margin_at_target_competitor": 5.2250743312405294,
+    "exact_margin_at_target_competitor": 5.2526857338814095,
+    "target_phase_bins": -0.04236841132214331,
+    "complementary_share": 0.4936231581204423,
+    "top_mode_path": [
+      [
+        1,
+        1,
+        0.027611402640880023
+      ],
+      [
+        2,
+        1,
+        0.08428521471009365
+      ],
+      [
+        4,
+        1,
+        0.9412201723322275
+      ],
+      [
+        8,
+        1,
+        2.5940526870862057
+      ],
+      [
+        15,
+        1,
+        4.4988976591644585
+      ]
+    ]
+  },
+  {
+    "seed": 4051,
+    "arm": "shuffle1",
+    "rank_target": 1,
+    "rank_remaining": 1,
+    "rank_all": 1,
+    "target_competitor": 1,
+    "target_margin": 0.002624702561119713,
+    "remaining_margin_at_target_competitor": 6.346805908571929,
+    "exact_margin_at_target_competitor": 6.349430611133048,
+    "target_phase_bins": -0.1363857033914377,
+    "complementary_share": 0.9902864097203153,
+    "top_mode_path": [
+      [
+        1,
+        1,
+        0.002624702561119713
+      ],
+      [
+        2,
+        1,
+        0.03323823450005947
+      ],
+      [
+        4,
+        1,
+        0.487038643807447
+      ],
+      [
+        8,
+        1,
+        3.1084267131700365
+      ],
+      [
+        15,
+        1,
+        4.740318162258987
+      ]
+    ]
+  },
+  {
+    "seed": 4051,
+    "arm": "shuffle7",
+    "rank_target": 1,
+    "rank_remaining": 1,
+    "rank_all": 1,
+    "target_competitor": 9,
+    "target_margin": 0.01239430592914148,
+    "remaining_margin_at_target_competitor": 6.402176010289266,
+    "exact_margin_at_target_competitor": 6.414570316218407,
+    "target_phase_bins": -0.1397092358166687,
+    "complementary_share": 0.8013015092392132,
+    "top_mode_path": [
+      [
+        1,
+        1,
+        0.01239430592914137
+      ],
+      [
+        2,
+        1,
+        0.20803065871553783
+      ],
+      [
+        4,
+        1,
+        1.4152290966532708
+      ],
+      [
+        8,
+        1,
+        3.839725591403989
+      ],
+      [
+        15,
+        1,
+        4.967555949021685
+      ]
+    ]
+  },
+  {
+    "seed": 4051,
+    "arm": "replay1",
+    "rank_target": 1,
+    "rank_remaining": 1,
+    "rank_all": 1,
+    "target_competitor": 30,
+    "target_margin": 0.03134321145620067,
+    "remaining_margin_at_target_competitor": 4.92942049854425,
+    "exact_margin_at_target_competitor": 4.9607637100004505,
+    "target_phase_bins": 0.019883724383151054,
+    "complementary_share": 0.535422470464765,
+    "top_mode_path": [
+      [
+        1,
+        1,
+        0.03134321145620045
+      ],
+      [
+        2,
+        1,
+        0.6529453650659232
+      ],
+      [
+        4,
+        1,
+        2.039363698996609
+      ],
+      [
+        8,
+        1,
+        4.302039214446124
+      ],
+      [
+        15,
+        1,
+        4.736468543791931
+      ]
+    ]
+  },
+  {
+    "seed": 4051,
+    "arm": "replay7",
+    "rank_target": 1,
+    "rank_remaining": 1,
+    "rank_all": 1,
+    "target_competitor": 22,
+    "target_margin": 0.033388898467402006,
+    "remaining_margin_at_target_competitor": 4.82516700772719,
+    "exact_margin_at_target_competitor": 4.858555906194592,
+    "target_phase_bins": 0.011301515463242212,
+    "complementary_share": 0.43428354682434606,
+    "top_mode_path": [
+      [
+        1,
+        1,
+        0.033388898467402006
+      ],
+      [
+        2,
+        1,
+        0.0922852576466866
+      ],
+      [
+        4,
+        1,
+        1.5015182668886298
+      ],
+      [
+        8,
+        1,
+        3.5019409555321483
+      ],
+      [
+        15,
+        1,
+        4.496058416551222
+      ]
+    ]
+  }
+]

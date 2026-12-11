@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "study": "E6",
+  "cohort": "confirmation",
+  "rows": 522,
+  "path": "outputs/mechanistic/E6_confirmation.jsonl.gz",
+  "sha256": "6053ae5b4d361db689308436fbb4f1d3293ec89825671bb99521ef6148bb24fe",
+  "architectures": {
+    "bilinear": 522
+  },
+  "seconds": 52.55075950000173
+}

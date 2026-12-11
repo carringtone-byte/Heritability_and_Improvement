@@ -1,0 +1,8 @@
+{
+  "holdout": "sealed test",
+  "results_sha256": "df0308a3ceb3f81eb8fc5313f0af7853ddedbdf90ab9d7e9b3c00e4446f739c6",
+  "closed_sha256": "ddd3687be37027006eea1f673d06e0815a40fbf1d32024d431416ad9489fbd3b",
+  "python": "3.10.11",
+  "torch": "2.6.0+cu124",
+  "rows": 558
+}

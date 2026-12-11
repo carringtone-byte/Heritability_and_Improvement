@@ -1,0 +1,245 @@
+{
+  "study": "E6",
+  "cohort": "confirmation",
+  "namespace": "aiaf-brazil-2026/heritability-transformer/ba61f394-v1",
+  "blocks": [
+    {
+      "index": 0,
+      "seeds": {
+        "block": 3769671882944321063,
+        "split": 8047786283767819833,
+        "handoff": 2702424953313490768,
+        "generation": [
+          2164080391547575464,
+          2903415100629592003,
+          2561383880696220608,
+          7249194392357190840,
+          1884065370244026630,
+          6568839007323984209,
+          8577336033411082062,
+          3088644000189132273,
+          6709580947709790128,
+          3375065361345058725,
+          910115229972105799
+        ]
+      },
+      "view": "manifests/E6/confirmation/block_0_train.json",
+      "data_sha256": "7f9eb962e7534b2675a832351f4087ae93efcf49ee423bbdd92a5dca3eb9b618",
+      "test_sha256": "efa4f0234f74eeafcb71653190734bff3498843748fdd536640673544badc837",
+      "counts": [
+        507,
+        228,
+        226
+      ]
+    },
+    {
+      "index": 1,
+      "seeds": {
+        "block": 168408629783052299,
+        "split": 5276613824586261406,
+        "handoff": 8724523928286492487,
+        "generation": [
+          1199672695319835792,
+          5289889612919309175,
+          6277711943431036222,
+          4943200139162331207,
+          5508100217895002623,
+          1850123841224709048,
+          1499217956259506920,
+          9156104034576856885,
+          3531430466820268367,
+          7780927154377347001,
+          4034458932839193644
+        ]
+      },
+      "view": "manifests/E6/confirmation/block_1_train.json",
+      "data_sha256": "ead7d444158fdca9c814d845df5e43264a9101e27745cad6de301e25347e46dd",
+      "test_sha256": "c985786d8ecf53314f7be83e40ea29f1087089063766529f46e8819dc60edf33",
+      "counts": [
+        507,
+        228,
+        226
+      ]
+    },
+    {
+      "index": 2,
+      "seeds": {
+        "block": 2216535182901286989,
+        "split": 5780958939499422073,
+        "handoff": 8460685412975793607,
+        "generation": [
+          7249457684025618066,
+          6054941161930406105,
+          5754305373630214193,
+          5931717731201527593,
+          128463212489416347,
+          1135094030040305481,
+          1196956463451540424,
+          3626063937370510118,
+          991733285634650283,
+          4930775941748169813,
+          5957881117945453352
+        ]
+      },
+      "view": "manifests/E6/confirmation/block_2_train.json",
+      "data_sha256": "6fbc1d60fac79c4d8926e451741e57eb16ae3cb006a19f98afe063ba37fa9120",
+      "test_sha256": "d5f245b43047fd2cc10af2b057e7bad1ebbf09ef78c8299c34880aace9b2ab9a",
+      "counts": [
+        507,
+        228,
+        226
+      ]
+    },
+    {
+      "index": 3,
+      "seeds": {
+        "block": 7031991621769988009,
+        "split": 2843100014009248465,
+        "handoff": 8295676187867776667,
+        "generation": [
+          2624694461845880243,
+          5209766777862470382,
+          469026277647769482,
+          5560530011210764358,
+          5221869128225935951,
+          4537535674608324663,
+          3598334236516503494,
+          6292806959950045725,
+          9140084689880750716,
+          8208836224427329413,
+          2112524163246752481
+        ]
+      },
+      "view": "manifests/E6/confirmation/block_3_train.json",
+      "data_sha256": "e3e046afe3ac552156e25af33fc02cdd11e175321e529892ca3019495f46a54b",
+      "test_sha256": "51c70d6bb1360e213b1e742ab7165f3a3e633f44d5be54df55e79cf3dc0c653f",
+      "counts": [
+        507,
+        228,
+        226
+      ]
+    },
+    {
+      "index": 4,
+      "seeds": {
+        "block": 8674930619596052840,
+        "split": 6719437541276911483,
+        "handoff": 9011618955475215057,
+        "generation": [
+          6771333884348604375,
+          3430147807122316609,
+          6106672832174204010,
+          3335032047425788004,
+          5661216697609916786,
+          1220465297130553829,
+          173809640096519817,
+          7910668831883749894,
+          3668456807089953911,
+          8641117406708249281,
+          7096838070455012799
+        ]
+      },
+      "view": "manifests/E6/confirmation/block_4_train.json",
+      "data_sha256": "ab4a4773edb548f0f40ec5ee19dad0f674362fb80752e4f61e3532334ac0bc87",
+      "test_sha256": "01bb4e1b2edf639b2758f9f39dc948b1be90b5fe3bfcfbae1a1e3e2f9b9f7434",
+      "counts": [
+        507,
+        228,
+        226
+      ]
+    },
+    {
+      "index": 5,
+      "seeds": {
+        "block": 7012129052484863952,
+        "split": 1751175819066100293,
+        "handoff": 2217333063108556517,
+        "generation": [
+          6027293418550398138,
+          2015761815541070712,
+          8354402235348079594,
+          6297991974513385973,
+          4894913891432717446,
+          8037981628472771650,
+          8378832632175128622,
+          181613137225899665,
+          5134766293340399617,
+          3643182559603046915,
+          2445436759053213650
+        ]
+      },
+      "view": "manifests/E6/confirmation/block_5_train.json",
+      "data_sha256": "9120ce6c4dae6390680a386052f919ac2abb603e0b3f751b3147f74c7e6427a6",
+      "test_sha256": "a628d05606834cab88e42fcc5ac3e2db40541b2499013ab4bd3f7199559be299",
+      "counts": [
+        507,
+        228,
+        226
+      ]
+    }
+  ],
+  "arms": [
+    "R",
+    "N",
+    "BRIDGE",
+    "BRIDGE_H",
+    "BRIDGE_S",
+    "BRIDGE_N"
+  ],
+  "generations": 10,
+  "config": {
+    "architecture": {
+      "kind": "harmonic_transformer",
+      "attention_scale": 0.12
+    },
+    "lr": 0.012,
+    "weight_decay": 0.15,
+    "steps": 400,
+    "log_every": 25,
+    "founder_penalty": 2.0,
+    "temperature": 2.0,
+    "beta": 0.5,
+    "cuda_graph": true,
+    "gradient_diagnostics": false
+  },
+  "revision": "125f3c8d275b5cd29d29ff46f01eb65cd54e5e59",
+  "source_sha256": {
+    "analysis/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "analysis/figures.py": "d31b680c18f90a963c7b25279ea10b300d19c3b45e4b98f8091d5b0a4aafd2f6",
+    "analysis/report.py": "bf5e47901dfb2ab0582cb9e3a2bb983c00ee6d0cfb13ba58f67436bdc62adfc4",
+    "analysis/stats.py": "b86493200541e3c99a4b798e02c4632fa68d2dc32421fdd229e8c81a23bb73f1",
+    "analysis/submission.py": "f9652f4adb943704d1833d552c16fff6f2ed285bea3b3607a4c83e81d156a436",
+    "analysis/tables.py": "3c7157a0addfa0805639a32c95abd0857cd6be0823e5fffb56e7db1895db7388",
+    "configs/design.json": "825546bb7ceb68a80ab63cd0a4d32def051681c8c0df375a4841abd21ca05820",
+    "evaluation/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "evaluation/freeze.py": "71a79200c8985533f1e9551fed21297aed32cdf86b5c552e866b72aa230a8e3a",
+    "evaluation/metrics.py": "4fdcc84277322e98b43f09523ec7d3161ce68e578f89cf3f164f176940cfb1d7",
+    "evaluation/run.py": "a2ccbf5d5751a882be34e86592a5802ab749332d13e27315017f72830c23c4e9",
+    "src/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "src/data.py": "1b9824a4a38066728190cd2d1b5f17ffca19fc897908d1a0e46356ea2d647dc6",
+    "src/model.py": "009f20b1cdcaf2d66864cb81c7c0df3a48782d1c1cde4d3197755fe3a0514651",
+    "src/packet.py": "e70d619291733ce0bfc1fff1dff9a5851289290401d9d476ca2921e5228cff9c",
+    "src/protocol.py": "956e27bd39d9109b8695bead1a35084570456c39293de497074cd464d7b14fdd",
+    "src/run.py": "92aa205b9cd96fb111694774552bd5ae68acf62ce4c05c8dfc94d685fea0e18f",
+    "src/train.py": "9703386e040984ef0e42b7f76fc1d9be544158181f51257be2e8fc1d0f997d75",
+    "tests/test_experiment.py": "a4a322fb61f303659fd12bff0d52954100cab286147e050987a88bae17647ddf",
+    "tests/test_harmonic_transformer.py": "4a4018b3264ac7ff0a42cced929d5a94e23b08097a68831df05ca7d54847ed32",
+    "tests/test_protocol.py": "0906593408db90dd3f27db542d6c140ab7f62747d8b09bcb3f44e1f6740e5363"
+  },
+  "max_fits": 486,
+  "max_updates": 194400,
+  "projected_device_hours": 0.5030757179997817,
+  "thresholds": {
+    "spectral_sesoi": 0.1,
+    "causal_sesoi": 0.02,
+    "accuracy_noninferiority": 0.02
+  },
+  "founder_gate": {
+    "accuracy": 0.9,
+    "signed_spectrum": 0.2,
+    "loss_specificity": 0.02,
+    "founder_accuracy_gap": 0.05
+  },
+  "primary_site": "final",
+  "switch_generation": 5
+}

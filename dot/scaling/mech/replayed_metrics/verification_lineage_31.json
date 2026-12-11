@@ -1,0 +1,11 @@
+{
+  "rows": 180,
+  "max_abs_diff": {
+    "accuracy": 0.0,
+    "ce": 0.0,
+    "causal": 0.0,
+    "held_moment": 0.0,
+    "incoming": 0.0,
+    "outgoing": 0.0
+  }
+}

@@ -1,0 +1,438 @@
+{
+  "metadata": {
+    "modulus": 997,
+    "params": 95712,
+    "device": "cuda",
+    "torch": "2.6.0+cu124",
+    "seeds": [
+      1021,
+      2039,
+      4051
+    ],
+    "splits": [
+      {
+        "train": "7383d78fda66714033429b8b024d785309312adf313f97cb99983c9d30a0e785",
+        "test": "ad04b7edd9fb78ddcc4c565cf818c5c33f75fc114222da9964b282116b0e6a09",
+        "packet_orbits": [
+          [
+            393,
+            891
+          ],
+          [
+            508,
+            523
+          ],
+          [
+            260,
+            490
+          ],
+          [
+            267,
+            381
+          ],
+          [
+            102,
+            865
+          ]
+        ],
+        "test_count": 2048,
+        "tiers": [
+          1994,
+          5982,
+          23928
+        ]
+      },
+      {
+        "train": "d941c823ddf39872c3e8b75b945314cddb60bb8d0ea0f67f4a806aa7a9887963",
+        "test": "2e85fb5329daf03acd86a22074edba7b6dd00b6e8b8c4556d0efba2432f20b53",
+        "packet_orbits": [
+          [
+            30,
+            875
+          ],
+          [
+            808,
+            977
+          ],
+          [
+            347,
+            857
+          ],
+          [
+            145,
+            583
+          ],
+          [
+            106,
+            498
+          ]
+        ],
+        "test_count": 2048,
+        "tiers": [
+          1994,
+          5982,
+          23928
+        ]
+      },
+      {
+        "train": "e1bad88ed9e3dfdd3e1c6bfb5c3ba8cc36bc17f0531116650610bbd6feea2758",
+        "test": "5c7b6ade449721ca5aa8ad2319dbf2008ef67f417891dce3f682aae027eb71d3",
+        "packet_orbits": [
+          [
+            440,
+            842
+          ],
+          [
+            473,
+            585
+          ],
+          [
+            434,
+            861
+          ],
+          [
+            363,
+            905
+          ],
+          [
+            47,
+            716
+          ]
+        ],
+        "test_count": 2048,
+        "tiers": [
+          1994,
+          5982,
+          23928
+        ]
+      }
+    ]
+  },
+  "rows": [
+    {
+      "seed": 1021,
+      "tier": 0,
+      "unique": 1994,
+      "steps": 128,
+      "examples": 16384,
+      "accuracy": 0.00048828125,
+      "ce": 7.660932540893555
+    },
+    {
+      "seed": 1021,
+      "tier": 1,
+      "unique": 5982,
+      "steps": 128,
+      "examples": 16384,
+      "accuracy": 0.0009765625,
+      "ce": 6.991720199584961
+    },
+    {
+      "seed": 1021,
+      "tier": 2,
+      "unique": 23928,
+      "steps": 128,
+      "examples": 16384,
+      "accuracy": 0.0009765625,
+      "ce": 6.913086414337158
+    },
+    {
+      "seed": 2039,
+      "tier": 0,
+      "unique": 1994,
+      "steps": 128,
+      "examples": 16384,
+      "accuracy": 0.00146484375,
+      "ce": 7.625604629516602
+    },
+    {
+      "seed": 2039,
+      "tier": 1,
+      "unique": 5982,
+      "steps": 128,
+      "examples": 16384,
+      "accuracy": 0.001953125,
+      "ce": 6.989960193634033
+    },
+    {
+      "seed": 2039,
+      "tier": 2,
+      "unique": 23928,
+      "steps": 128,
+      "examples": 16384,
+      "accuracy": 0.0,
+      "ce": 6.908305644989014
+    },
+    {
+      "seed": 4051,
+      "tier": 0,
+      "unique": 1994,
+      "steps": 128,
+      "examples": 16384,
+      "accuracy": 0.0009765625,
+      "ce": 7.709458351135254
+    },
+    {
+      "seed": 4051,
+      "tier": 1,
+      "unique": 5982,
+      "steps": 128,
+      "examples": 16384,
+      "accuracy": 0.0009765625,
+      "ce": 7.007084846496582
+    },
+    {
+      "seed": 4051,
+      "tier": 2,
+      "unique": 23928,
+      "steps": 128,
+      "examples": 16384,
+      "accuracy": 0.00146484375,
+      "ce": 6.914189338684082
+    },
+    {
+      "seed": 1021,
+      "tier": 0,
+      "unique": 1994,
+      "steps": 512,
+      "examples": 65536,
+      "accuracy": 0.00146484375,
+      "ce": 7.7359113693237305
+    },
+    {
+      "seed": 1021,
+      "tier": 1,
+      "unique": 5982,
+      "steps": 512,
+      "examples": 65536,
+      "accuracy": 0.001953125,
+      "ce": 9.788387298583984
+    },
+    {
+      "seed": 1021,
+      "tier": 2,
+      "unique": 23928,
+      "steps": 512,
+      "examples": 65536,
+      "accuracy": 0.0,
+      "ce": 7.206601619720459
+    },
+    {
+      "seed": 2039,
+      "tier": 0,
+      "unique": 1994,
+      "steps": 512,
+      "examples": 65536,
+      "accuracy": 0.0009765625,
+      "ce": 7.642604827880859
+    },
+    {
+      "seed": 2039,
+      "tier": 1,
+      "unique": 5982,
+      "steps": 512,
+      "examples": 65536,
+      "accuracy": 0.00146484375,
+      "ce": 9.80820083618164
+    },
+    {
+      "seed": 2039,
+      "tier": 2,
+      "unique": 23928,
+      "steps": 512,
+      "examples": 65536,
+      "accuracy": 0.00341796875,
+      "ce": 7.1527323722839355
+    },
+    {
+      "seed": 4051,
+      "tier": 0,
+      "unique": 1994,
+      "steps": 512,
+      "examples": 65536,
+      "accuracy": 0.00048828125,
+      "ce": 7.784615993499756
+    },
+    {
+      "seed": 4051,
+      "tier": 1,
+      "unique": 5982,
+      "steps": 512,
+      "examples": 65536,
+      "accuracy": 0.0009765625,
+      "ce": 9.885717391967773
+    },
+    {
+      "seed": 4051,
+      "tier": 2,
+      "unique": 23928,
+      "steps": 512,
+      "examples": 65536,
+      "accuracy": 0.00244140625,
+      "ce": 7.1849188804626465
+    },
+    {
+      "seed": 1021,
+      "tier": 0,
+      "unique": 1994,
+      "steps": 2048,
+      "examples": 262144,
+      "accuracy": 0.0009765625,
+      "ce": 7.438413619995117
+    },
+    {
+      "seed": 1021,
+      "tier": 1,
+      "unique": 5982,
+      "steps": 2048,
+      "examples": 262144,
+      "accuracy": 0.0009765625,
+      "ce": 9.106027603149414
+    },
+    {
+      "seed": 1021,
+      "tier": 2,
+      "unique": 23928,
+      "steps": 2048,
+      "examples": 262144,
+      "accuracy": 0.00048828125,
+      "ce": 8.900135040283203
+    },
+    {
+      "seed": 2039,
+      "tier": 0,
+      "unique": 1994,
+      "steps": 2048,
+      "examples": 262144,
+      "accuracy": 0.00048828125,
+      "ce": 7.459593296051025
+    },
+    {
+      "seed": 2039,
+      "tier": 1,
+      "unique": 5982,
+      "steps": 2048,
+      "examples": 262144,
+      "accuracy": 0.0,
+      "ce": 9.145971298217773
+    },
+    {
+      "seed": 2039,
+      "tier": 2,
+      "unique": 23928,
+      "steps": 2048,
+      "examples": 262144,
+      "accuracy": 0.0009765625,
+      "ce": 8.880326271057129
+    },
+    {
+      "seed": 4051,
+      "tier": 0,
+      "unique": 1994,
+      "steps": 2048,
+      "examples": 262144,
+      "accuracy": 0.0009765625,
+      "ce": 7.449166297912598
+    },
+    {
+      "seed": 4051,
+      "tier": 1,
+      "unique": 5982,
+      "steps": 2048,
+      "examples": 262144,
+      "accuracy": 0.00048828125,
+      "ce": 9.2418794631958
+    },
+    {
+      "seed": 4051,
+      "tier": 2,
+      "unique": 23928,
+      "steps": 2048,
+      "examples": 262144,
+      "accuracy": 0.0009765625,
+      "ce": 8.845829963684082
+    },
+    {
+      "seed": 1021,
+      "tier": 0,
+      "unique": 1994,
+      "steps": 4096,
+      "examples": 524288,
+      "accuracy": 0.00244140625,
+      "ce": 7.43117618560791
+    },
+    {
+      "seed": 1021,
+      "tier": 1,
+      "unique": 5982,
+      "steps": 4096,
+      "examples": 524288,
+      "accuracy": 0.00146484375,
+      "ce": 8.921201705932617
+    },
+    {
+      "seed": 1021,
+      "tier": 2,
+      "unique": 23928,
+      "steps": 4096,
+      "examples": 524288,
+      "accuracy": 0.001953125,
+      "ce": 9.28097915649414
+    },
+    {
+      "seed": 2039,
+      "tier": 0,
+      "unique": 1994,
+      "steps": 4096,
+      "examples": 524288,
+      "accuracy": 0.0,
+      "ce": 7.471014499664307
+    },
+    {
+      "seed": 2039,
+      "tier": 1,
+      "unique": 5982,
+      "steps": 4096,
+      "examples": 524288,
+      "accuracy": 0.00146484375,
+      "ce": 8.935563087463379
+    },
+    {
+      "seed": 2039,
+      "tier": 2,
+      "unique": 23928,
+      "steps": 4096,
+      "examples": 524288,
+      "accuracy": 0.001953125,
+      "ce": 9.309504508972168
+    },
+    {
+      "seed": 4051,
+      "tier": 0,
+      "unique": 1994,
+      "steps": 4096,
+      "examples": 524288,
+      "accuracy": 0.0,
+      "ce": 7.472782135009766
+    },
+    {
+      "seed": 4051,
+      "tier": 1,
+      "unique": 5982,
+      "steps": 4096,
+      "examples": 524288,
+      "accuracy": 0.00048828125,
+      "ce": 8.993725776672363
+    },
+    {
+      "seed": 4051,
+      "tier": 2,
+      "unique": 23928,
+      "steps": 4096,
+      "examples": 524288,
+      "accuracy": 0.00048828125,
+      "ce": 9.310194969177246
+    }
+  ],
+  "secs": 13.898708599999736
+}

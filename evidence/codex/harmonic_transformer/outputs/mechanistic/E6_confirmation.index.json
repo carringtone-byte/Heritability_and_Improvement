@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "study": "E6",
+  "cohort": "confirmation",
+  "rows": 522,
+  "path": "outputs/mechanistic/E6_confirmation.jsonl.gz",
+  "sha256": "4b653f70d36e2778582a9338a6d44867c64ecbd1386cbf30874bfde8d94b1ff4",
+  "architectures": {
+    "harmonic_transformer": 522
+  },
+  "seconds": 114.32147040000564
+}

@@ -1,0 +1,2 @@
+# Preserve byte-level provenance, including original CRLF/LF distinctions.
+* -text

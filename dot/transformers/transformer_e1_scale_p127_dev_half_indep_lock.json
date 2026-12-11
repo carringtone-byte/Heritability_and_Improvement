@@ -1,0 +1,28 @@
+{
+  "p": 127,
+  "roots": [
+    [
+      769187,
+      819193
+    ],
+    [
+      769211,
+      819223
+    ]
+  ],
+  "d": 96,
+  "activation": "relu",
+  "steps": 12000,
+  "lr": 0.003,
+  "wd": 1,
+  "packet_weight": 0.025,
+  "fraction": 0.8,
+  "generations": 1,
+  "device": "cuda",
+  "warm_fraction": 0,
+  "batch": 512,
+  "lr_schedule": "cosine_tail",
+  "purpose": "independent_half_dose_G1",
+  "selection_sha256": "c440df50c50bd0a70aeb240410b435e9449a106a6b3d48368aa1f81e7984723e",
+  "founder_wd": 0.1
+}

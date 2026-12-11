@@ -1,0 +1,126 @@
+{
+  "seeds": [
+    0
+  ],
+  "modulus": 31,
+  "founder_gates": [
+    {
+      "seed": 0,
+      "accuracies": [
+        1.0,
+        1.0
+      ],
+      "spectral": [
+        1.0,
+        -1.0
+      ],
+      "causal": [
+        1.6953595876693726,
+        -1.6952862739562988
+      ],
+      "pass": true
+    }
+  ],
+  "generations": [
+    {
+      "g": 1,
+      "accuracy": {
+        "soft1": 1.0,
+        "soft7": 0.9949238300323486,
+        "shuffle1": 0.9949238300323486,
+        "shuffle7": 0.9847715497016907,
+        "hard": 1.0,
+        "replay1": 1.0,
+        "replay7": 0.9949238300323486
+      },
+      "soft_all_competent": true,
+      "spectral": {
+        "soft_seeds": [
+          0.8493885099887848
+        ],
+        "shuffled_seeds": [
+          0.42789512177478173
+        ],
+        "replay_seeds": [
+          0.8493884205818176
+        ],
+        "soft_minus_shuffled": [
+          0.42149338821400306
+        ],
+        "means": {
+          "soft": 0.8493885099887848,
+          "shuffle": 0.42789512177478173,
+          "replay": 0.8493884205818176,
+          "diff": 0.42149338821400306
+        }
+      },
+      "causal": {
+        "soft_seeds": [
+          0.8063859343528748
+        ],
+        "shuffled_seeds": [
+          0.6634590178728104
+        ],
+        "replay_seeds": [
+          0.8063860535621643
+        ],
+        "soft_minus_shuffled": [
+          0.1429269164800644
+        ],
+        "means": {
+          "soft": 0.8063859343528748,
+          "shuffle": 0.6634590178728104,
+          "replay": 0.8063860535621643,
+          "diff": 0.1429269164800644
+        }
+      },
+      "test_cross90": {
+        "soft1": [
+          200
+        ],
+        "soft7": [
+          200
+        ],
+        "shuffle1": [
+          400
+        ],
+        "shuffle7": [
+          400
+        ],
+        "hard": [
+          200
+        ],
+        "replay1": [
+          200
+        ],
+        "replay7": [
+          200
+        ]
+      },
+      "train_cross99": {
+        "soft1": [
+          100
+        ],
+        "soft7": [
+          100
+        ],
+        "shuffle1": [
+          100
+        ],
+        "shuffle7": [
+          100
+        ],
+        "hard": [
+          100
+        ],
+        "replay1": [
+          100
+        ],
+        "replay7": [
+          100
+        ]
+      }
+    }
+  ],
+  "g10_preregistered_positive": false
+}

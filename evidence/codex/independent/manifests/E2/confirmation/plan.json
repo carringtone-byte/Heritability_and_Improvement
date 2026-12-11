@@ -1,0 +1,243 @@
+{
+  "study": "E2",
+  "cohort": "confirmation",
+  "namespace": "aiaf-brazil-2026/heritability/8b75de2e-v1",
+  "blocks": [
+    {
+      "index": 0,
+      "seeds": {
+        "block": 6035953244478150359,
+        "split": 7639344564371410997,
+        "handoff": 7220066136443185392,
+        "generation": [
+          2064141768304532066,
+          2173442806413257291,
+          4209562569952308222,
+          6360903137140789936,
+          1879524786927079297,
+          3237011703741283548,
+          2926829130043436687,
+          7570601505507716807,
+          1632102277689441565,
+          3205487422919972784,
+          6408295448284175118
+        ]
+      },
+      "view": "manifests/E2/confirmation/block_0_train.json",
+      "data_sha256": "bb53f1276c6174291898e5aa03f8a26666acdb873dd508cf0cba6098c0c4e42f",
+      "test_sha256": "0b72c3ad5bb8248a8d926de57fdb636b5bf82e18274c1b98076adbad6381548d",
+      "counts": [
+        507,
+        228,
+        226
+      ]
+    },
+    {
+      "index": 1,
+      "seeds": {
+        "block": 1476669642362704576,
+        "split": 7237594330768106178,
+        "handoff": 5401746953443083737,
+        "generation": [
+          4670207952133087238,
+          5656997051854628033,
+          1567477844733288874,
+          5303013788893094321,
+          7255402011878236347,
+          1571928544995981265,
+          1522136256717397923,
+          2022669244616947190,
+          5821036660697698334,
+          8297176435894164272,
+          8389796917510038739
+        ]
+      },
+      "view": "manifests/E2/confirmation/block_1_train.json",
+      "data_sha256": "5b5b089b591fcb756933ad78850494de39437fd84900d710d7d72b0d791d8ad9",
+      "test_sha256": "363bbe71edccdfa2610e738e63c118b4dac07285d6e2b77652affad4c1792103",
+      "counts": [
+        507,
+        228,
+        226
+      ]
+    },
+    {
+      "index": 2,
+      "seeds": {
+        "block": 2367642740581835362,
+        "split": 3654196464206652768,
+        "handoff": 3567055382072854782,
+        "generation": [
+          619955710992708793,
+          8075198894983394447,
+          5923353304976241163,
+          3307934496545840681,
+          6029900995391693564,
+          6034521215163277850,
+          3253150116507260691,
+          1160678860972032889,
+          260599765928849107,
+          6620542658843587538,
+          4267975924692450677
+        ]
+      },
+      "view": "manifests/E2/confirmation/block_2_train.json",
+      "data_sha256": "4086a8f801e6e0d3319e0fccfd3d3e0f92bf5429b28944a1fcb7e2126c05cd20",
+      "test_sha256": "4d509a830c6e2b538e3662f6e740f05adb46115e1777ebf604969562965bee02",
+      "counts": [
+        507,
+        228,
+        226
+      ]
+    },
+    {
+      "index": 3,
+      "seeds": {
+        "block": 1125691165447116942,
+        "split": 5726045387363828178,
+        "handoff": 4629842313354474124,
+        "generation": [
+          6368101649742377968,
+          105953075646660359,
+          5438635678650699446,
+          6642120919959498023,
+          3649667605605310032,
+          6158634648201453458,
+          6179268886680407207,
+          955242106652007896,
+          4390470977059392346,
+          6037586361471590030,
+          1576426445736891665
+        ]
+      },
+      "view": "manifests/E2/confirmation/block_3_train.json",
+      "data_sha256": "9ac915c333eae59070b7c83f1089b8d6c2a9c35dbf7bdc91894fea6ced8df147",
+      "test_sha256": "55a2ef4176ca4277b799eab4ce0e237e5d487573c3f4fc3e9d5ade961141ea77",
+      "counts": [
+        507,
+        228,
+        226
+      ]
+    },
+    {
+      "index": 4,
+      "seeds": {
+        "block": 3807670124108523861,
+        "split": 6754333738495886897,
+        "handoff": 3289424723904813091,
+        "generation": [
+          3482372894440693874,
+          7118706082499974294,
+          6874297153274145813,
+          6215835394710480615,
+          1925161940534591523,
+          3520962649643757156,
+          5507417487206951453,
+          7256929833563983425,
+          5687622171512287484,
+          483063090847602863,
+          5669606751777345650
+        ]
+      },
+      "view": "manifests/E2/confirmation/block_4_train.json",
+      "data_sha256": "7f622a9f59324fe230005bea21a396c88c413eb382f3fab67238f5c77cc0f1c5",
+      "test_sha256": "a32ca4446d7fde686bb7d124337d80977c0fe1cd574d39e39e4547e552e631df",
+      "counts": [
+        507,
+        228,
+        226
+      ]
+    },
+    {
+      "index": 5,
+      "seeds": {
+        "block": 1805167262936526852,
+        "split": 6698693886543061352,
+        "handoff": 802299160905259824,
+        "generation": [
+          1003795471921465377,
+          548446929909976042,
+          4746093838788415579,
+          8539885271270607540,
+          3440393371520079903,
+          931884590212117665,
+          4899646843037581312,
+          1350324695331426875,
+          1345249476035073252,
+          5079571690488664621,
+          560753701662814362
+        ]
+      },
+      "view": "manifests/E2/confirmation/block_5_train.json",
+      "data_sha256": "ef1016060980d41cc6b166b39701ec51b4d003efb2f018e4fbdc57a783a0dc71",
+      "test_sha256": "bfe3ba59d55049d2f58a7a1333799eae888d84c0d57a3ae6576073a23ce82820",
+      "counts": [
+        507,
+        228,
+        226
+      ]
+    }
+  ],
+  "arms": [
+    "R",
+    "A",
+    "B",
+    "F",
+    "AF",
+    "N"
+  ],
+  "generations": 10,
+  "config": {
+    "architecture": {
+      "kind": "bilinear"
+    },
+    "lr": 0.01,
+    "weight_decay": 0.15,
+    "steps": 400,
+    "log_every": 25,
+    "founder_penalty": 2.0,
+    "temperature": 2.0,
+    "beta": 0.5,
+    "cuda_graph": true,
+    "gradient_diagnostics": true
+  },
+  "revision": "065fb5e6d6745b871e7e6d5cdf7f0ac9001faa0c",
+  "source_sha256": {
+    "analysis/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "analysis/figures.py": "d31b680c18f90a963c7b25279ea10b300d19c3b45e4b98f8091d5b0a4aafd2f6",
+    "analysis/report.py": "9b884244f67661a5c8eb05d9ee9e5def057301d25747d4fbfe2e743809b9a2b7",
+    "analysis/stats.py": "b86493200541e3c99a4b798e02c4632fa68d2dc32421fdd229e8c81a23bb73f1",
+    "analysis/submission.py": "f0bc84860ec58617d3eb12ba6ae9d608d4b241a37146212c74fde833a691c5e2",
+    "analysis/tables.py": "3c7157a0addfa0805639a32c95abd0857cd6be0823e5fffb56e7db1895db7388",
+    "configs/design.json": "1c364661866e36d1edeedd5bc15e3fa8621dafd230b9b3129b55a6e779cf7b6d",
+    "evaluation/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "evaluation/freeze.py": "71a79200c8985533f1e9551fed21297aed32cdf86b5c552e866b72aa230a8e3a",
+    "evaluation/metrics.py": "4fdcc84277322e98b43f09523ec7d3161ce68e578f89cf3f164f176940cfb1d7",
+    "evaluation/run.py": "a2ccbf5d5751a882be34e86592a5802ab749332d13e27315017f72830c23c4e9",
+    "src/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "src/data.py": "1ff6eee85cacf9e799b470cd13dc57146154297314badd4aa5857b8a4e942012",
+    "src/model.py": "3fa6323d65a97a8ff999027001e0664c175b3399c2cc86f8f1aedf0a887e88d0",
+    "src/packet.py": "e70d619291733ce0bfc1fff1dff9a5851289290401d9d476ca2921e5228cff9c",
+    "src/protocol.py": "956e27bd39d9109b8695bead1a35084570456c39293de497074cd464d7b14fdd",
+    "src/run.py": "92aa205b9cd96fb111694774552bd5ae68acf62ce4c05c8dfc94d685fea0e18f",
+    "src/train.py": "4f042b7fbcd4cc7c29266f445eab1456ef14a75be5489154af54dc32f625268d",
+    "tests/test_experiment.py": "a4a322fb61f303659fd12bff0d52954100cab286147e050987a88bae17647ddf",
+    "tests/test_protocol.py": "0906593408db90dd3f27db542d6c140ab7f62747d8b09bcb3f44e1f6740e5363"
+  },
+  "max_fits": 678,
+  "max_updates": 271200,
+  "projected_device_hours": 0.4649704413335591,
+  "thresholds": {
+    "spectral_sesoi": 0.1,
+    "causal_sesoi": 0.02,
+    "accuracy_noninferiority": 0.02
+  },
+  "founder_gate": {
+    "accuracy": 0.9,
+    "signed_spectrum": 0.2,
+    "loss_specificity": 0.02,
+    "founder_accuracy_gap": 0.05
+  },
+  "primary_site": "final",
+  "switch_generation": 5
+}

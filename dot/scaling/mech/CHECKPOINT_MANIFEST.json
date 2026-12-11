@@ -1,0 +1,8976 @@
+{
+  "files": 158,
+  "models": 1806,
+  "by_kind": {
+    "data": 216,
+    "duration": 384,
+    "extend": 126,
+    "lineage": 1080
+  },
+  "bytes": 251204862,
+  "replayed_metrics_max_diff": 0.0,
+  "shards": [
+    {
+      "path": "checkpoints/data_127_00128.pt",
+      "modulus": 127,
+      "kind": "data",
+      "checkpoint": 128,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "9257c1485bd009befe47a6043fec2de551fc6b027eeb9a3651abc8676881ea44",
+      "bytes": 440578
+    },
+    {
+      "path": "checkpoints/data_127_00512.pt",
+      "modulus": 127,
+      "kind": "data",
+      "checkpoint": 512,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "15594f454a2095cc0ce49596aa10cab6bfe381e7823d30c417e7ccf5c6b5cba8",
+      "bytes": 440578
+    },
+    {
+      "path": "checkpoints/data_127_02048.pt",
+      "modulus": 127,
+      "kind": "data",
+      "checkpoint": 2048,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "9f254c8644ff0e38df7693928138f6dd8d209101acd1454c80fb91e7904823b9",
+      "bytes": 440578
+    },
+    {
+      "path": "checkpoints/data_127_04096.pt",
+      "modulus": 127,
+      "kind": "data",
+      "checkpoint": 4096,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "3bfe07c499667373dbae9964f6e5e9b80a32ed56bbfdd8fd08f6ade0600e4689",
+      "bytes": 440578
+    },
+    {
+      "path": "checkpoints/data_251_00128.pt",
+      "modulus": 251,
+      "kind": "data",
+      "checkpoint": 128,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "cf421333918371cc1f87f953b26b50782facf4a81c874844f71a39761f05c204",
+      "bytes": 869122
+    },
+    {
+      "path": "checkpoints/data_251_00512.pt",
+      "modulus": 251,
+      "kind": "data",
+      "checkpoint": 512,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "6cd0c464e55290dae3396e6a3d3f9b9c65688212848f57fe252e0e0153c2bc93",
+      "bytes": 869122
+    },
+    {
+      "path": "checkpoints/data_251_02048.pt",
+      "modulus": 251,
+      "kind": "data",
+      "checkpoint": 2048,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "8d06c3e0f5b1a15617addd26c5c30ea4ce191fb05618a96f20dd0e3520e53ce7",
+      "bytes": 869122
+    },
+    {
+      "path": "checkpoints/data_251_04096.pt",
+      "modulus": 251,
+      "kind": "data",
+      "checkpoint": 4096,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "7c3409257db5b1f2a6a16e53ca86637d2e0a21e05260d295a44c505ad3148643",
+      "bytes": 869122
+    },
+    {
+      "path": "checkpoints/data_31_00128.pt",
+      "modulus": 31,
+      "kind": "data",
+      "checkpoint": 128,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "956b32fb3f1d850a18fea91c578d24adcd9fc3e1a28cafd348dfd323c95a7bc1",
+      "bytes": 108796
+    },
+    {
+      "path": "checkpoints/data_31_00512.pt",
+      "modulus": 31,
+      "kind": "data",
+      "checkpoint": 512,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "a4c298add52e5e699ff8be32c778283532b330d82c53a473730ddd0cc19b6fa0",
+      "bytes": 108796
+    },
+    {
+      "path": "checkpoints/data_31_02048.pt",
+      "modulus": 31,
+      "kind": "data",
+      "checkpoint": 2048,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "4a21e20f3405720556576f2474a74b2ef3f87f644a2437c38287afb8ab80ffd6",
+      "bytes": 108796
+    },
+    {
+      "path": "checkpoints/data_31_04096.pt",
+      "modulus": 31,
+      "kind": "data",
+      "checkpoint": 4096,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "fb3df45c7954dd85187bbd6ba8cc777c91c2b3c75e45b33e35d7c012964360e1",
+      "bytes": 108796
+    },
+    {
+      "path": "checkpoints/data_499_00128.pt",
+      "modulus": 499,
+      "kind": "data",
+      "checkpoint": 128,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "1f94426435e7e7442fef90a00789a90f7e7662aaa81098f2facadc36c53928cb",
+      "bytes": 1726210
+    },
+    {
+      "path": "checkpoints/data_499_00512.pt",
+      "modulus": 499,
+      "kind": "data",
+      "checkpoint": 512,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "eb6f7cc807b5412a9334b24f08616c3167317c351028348c15d11ad5b349762f",
+      "bytes": 1726210
+    },
+    {
+      "path": "checkpoints/data_499_02048.pt",
+      "modulus": 499,
+      "kind": "data",
+      "checkpoint": 2048,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "d092f356ac3021c2c04fa5728c4622d7817169d37bff225c1657e50d11f72b73",
+      "bytes": 1726210
+    },
+    {
+      "path": "checkpoints/data_499_04096.pt",
+      "modulus": 499,
+      "kind": "data",
+      "checkpoint": 4096,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "9abc99ea7a52682d18a31585b8d31f66600553de5a83dbe50d96b90df75271c5",
+      "bytes": 1726210
+    },
+    {
+      "path": "checkpoints/data_61_00128.pt",
+      "modulus": 61,
+      "kind": "data",
+      "checkpoint": 128,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "b286bdf2dadd6ab922dac632d68b24afdf745f6f2019dd96ff084c86999f787f",
+      "bytes": 212476
+    },
+    {
+      "path": "checkpoints/data_61_00512.pt",
+      "modulus": 61,
+      "kind": "data",
+      "checkpoint": 512,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "7c63560ee9d3e6f267490ffff32bb8ebed0cca9cb33ac9ffcf0026992bddbcdf",
+      "bytes": 212476
+    },
+    {
+      "path": "checkpoints/data_61_02048.pt",
+      "modulus": 61,
+      "kind": "data",
+      "checkpoint": 2048,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "af80ec95e2ff691a39cc6f0490cd6dc1cc48f2a1b88a121da0e26f823cad139a",
+      "bytes": 212476
+    },
+    {
+      "path": "checkpoints/data_61_04096.pt",
+      "modulus": 61,
+      "kind": "data",
+      "checkpoint": 4096,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "1f2256524b50629111f0acff4610ba63510be91e85d4d46a266a898d788a2611",
+      "bytes": 212476
+    },
+    {
+      "path": "checkpoints/data_997_00128.pt",
+      "modulus": 997,
+      "kind": "data",
+      "checkpoint": 128,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "da3680e1b795057ec55db9b3e038a1ac3d46b0828a1d4d719e240a53fc9d940f",
+      "bytes": 3447298
+    },
+    {
+      "path": "checkpoints/data_997_00512.pt",
+      "modulus": 997,
+      "kind": "data",
+      "checkpoint": 512,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "f49b902d3934bcf4be98abbf32b591997661d22c2bf960308d8541cc40297433",
+      "bytes": 3447298
+    },
+    {
+      "path": "checkpoints/data_997_02048.pt",
+      "modulus": 997,
+      "kind": "data",
+      "checkpoint": 2048,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "3ae6589b91e1fcf5845a47a7c168477dc521bd9f178a0c4109ba43eaf4c29681",
+      "bytes": 3447298
+    },
+    {
+      "path": "checkpoints/data_997_04096.pt",
+      "modulus": 997,
+      "kind": "data",
+      "checkpoint": 4096,
+      "models": 9,
+      "labels": [
+        [
+          1021,
+          0
+        ],
+        [
+          1021,
+          1
+        ],
+        [
+          1021,
+          2
+        ],
+        [
+          2039,
+          0
+        ],
+        [
+          2039,
+          1
+        ],
+        [
+          2039,
+          2
+        ],
+        [
+          4051,
+          0
+        ],
+        [
+          4051,
+          1
+        ],
+        [
+          4051,
+          2
+        ]
+      ],
+      "sha256": "558ff6ad3db4a5146d877ea81512eab503bdc7e9a1336e99699c8f59dd87d3ce",
+      "bytes": 3447298
+    },
+    {
+      "path": "checkpoints/duration_127_00256.pt",
+      "modulus": 127,
+      "kind": "duration",
+      "checkpoint": 256,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "ead97d030d28ce79a7859bb855f9f2f283802beeb5c583fd622702490065044a",
+      "bytes": 617697
+    },
+    {
+      "path": "checkpoints/duration_127_00512.pt",
+      "modulus": 127,
+      "kind": "duration",
+      "checkpoint": 512,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "833f8ed7d674d217b8f81ab949f94019091f28ff90e87f46d333714129a117bb",
+      "bytes": 617697
+    },
+    {
+      "path": "checkpoints/duration_127_01024.pt",
+      "modulus": 127,
+      "kind": "duration",
+      "checkpoint": 1024,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "2ce0cbf65f1cb4f650eb4bb9a2f6f1e007c3a9b921675619b66c33f00e574d0e",
+      "bytes": 617697
+    },
+    {
+      "path": "checkpoints/duration_127_02048.pt",
+      "modulus": 127,
+      "kind": "duration",
+      "checkpoint": 2048,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "8c195e7595908b702235f529c35f32d30c533644dce2ceb18942236cd7da95ee",
+      "bytes": 617697
+    },
+    {
+      "path": "checkpoints/duration_127_04096.pt",
+      "modulus": 127,
+      "kind": "duration",
+      "checkpoint": 4096,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "929cfea5fc6ccd5efef53b5a7f8760a7220053f4d9279461557e2e9b35dd3b12",
+      "bytes": 617697
+    },
+    {
+      "path": "checkpoints/duration_251_00256.pt",
+      "modulus": 251,
+      "kind": "duration",
+      "checkpoint": 256,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "5bba8e89b2d3cf811664db3a06ac5bfa581710af0c253ce910508cafbf80d370",
+      "bytes": 1218849
+    },
+    {
+      "path": "checkpoints/duration_251_00512.pt",
+      "modulus": 251,
+      "kind": "duration",
+      "checkpoint": 512,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "c7836ab88853ace0ec0c002b03a92906a77e0e679665dfb8f4fb54ce0576516d",
+      "bytes": 1218849
+    },
+    {
+      "path": "checkpoints/duration_251_01024.pt",
+      "modulus": 251,
+      "kind": "duration",
+      "checkpoint": 1024,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "dcefde0408a191efa0972cf9941aea54d6027b90b750076c4547fd1318c105fd",
+      "bytes": 1218849
+    },
+    {
+      "path": "checkpoints/duration_251_02048.pt",
+      "modulus": 251,
+      "kind": "duration",
+      "checkpoint": 2048,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "4528b184462d6a0601714652a62fb7ed698ab4f4cea27ba7b22608c1805e2e74",
+      "bytes": 1218849
+    },
+    {
+      "path": "checkpoints/duration_251_04096.pt",
+      "modulus": 251,
+      "kind": "duration",
+      "checkpoint": 4096,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "a651246f3b0748ca2ff8072c94ef66964ee83fdce2ff39588d5270e848dbfce0",
+      "bytes": 1218849
+    },
+    {
+      "path": "checkpoints/duration_31_00256.pt",
+      "modulus": 31,
+      "kind": "duration",
+      "checkpoint": 256,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "03933b54edc3a9302f7829e06114ac12e6af07a0273d24f22fe74e8f8bb8df7e",
+      "bytes": 152282
+    },
+    {
+      "path": "checkpoints/duration_31_00512.pt",
+      "modulus": 31,
+      "kind": "duration",
+      "checkpoint": 512,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "3195b7b3fe4662947b806baa47f39a47bde32f5097f37dc831df9cfb1218b9bd",
+      "bytes": 152282
+    },
+    {
+      "path": "checkpoints/duration_31_01024.pt",
+      "modulus": 31,
+      "kind": "duration",
+      "checkpoint": 1024,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "4af86f98eb46d06998795522e1bac68305fc237f9dc02e579be317331b99a847",
+      "bytes": 152282
+    },
+    {
+      "path": "checkpoints/duration_31_02048.pt",
+      "modulus": 31,
+      "kind": "duration",
+      "checkpoint": 2048,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "0cea386e3bc6cda3ae5150edf12c1d3d6f808dcb6e58cdfc2d518ce86f06e86d",
+      "bytes": 152282
+    },
+    {
+      "path": "checkpoints/duration_31_04096.pt",
+      "modulus": 31,
+      "kind": "duration",
+      "checkpoint": 4096,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "da971ec8fc1fdd1e9da672bf13023b13e188d865820cdd43b773edb89e35e39b",
+      "bytes": 152282
+    },
+    {
+      "path": "checkpoints/duration_499_00256.pt",
+      "modulus": 499,
+      "kind": "duration",
+      "checkpoint": 256,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "06fe0f4b3b24b4aa2c5a685b2ac7f43486ca70ec7c1bdb6f629f15440a212ec6",
+      "bytes": 2421153
+    },
+    {
+      "path": "checkpoints/duration_499_00512.pt",
+      "modulus": 499,
+      "kind": "duration",
+      "checkpoint": 512,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "8bb8ff1bdda11cf4c1503810fbfcc3d2d9c68846fb2dfd3a8087a0d0f9beadc4",
+      "bytes": 2421153
+    },
+    {
+      "path": "checkpoints/duration_499_01024.pt",
+      "modulus": 499,
+      "kind": "duration",
+      "checkpoint": 1024,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "17f99bd9a2866ca991ac2393e6eea45afce6ea9b7172c680fa60be5e0ec0736a",
+      "bytes": 2421153
+    },
+    {
+      "path": "checkpoints/duration_499_02048.pt",
+      "modulus": 499,
+      "kind": "duration",
+      "checkpoint": 2048,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "73a2b06462a591c295ca0bf61c9482794247e5d8db3ebc1d61fb580a6b9ff62b",
+      "bytes": 2421153
+    },
+    {
+      "path": "checkpoints/duration_499_04096.pt",
+      "modulus": 499,
+      "kind": "duration",
+      "checkpoint": 4096,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "765d07bdadca0acc37023e1ea1ab767998d7e8171ff2751d95d1bb143f01a012",
+      "bytes": 2421153
+    },
+    {
+      "path": "checkpoints/duration_499_08192.pt",
+      "modulus": 499,
+      "kind": "duration",
+      "checkpoint": 8192,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "bc459e6570e1bb7aa0f0b8f27bb9f9caca665b87ab229d939ee02ea38f5e7de0",
+      "bytes": 2421153
+    },
+    {
+      "path": "checkpoints/duration_61_00256.pt",
+      "modulus": 61,
+      "kind": "duration",
+      "checkpoint": 256,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "d33186d943971f9adcab1675a66e11d540bf77d6f2a1ad07bb285d3604003fc5",
+      "bytes": 297690
+    },
+    {
+      "path": "checkpoints/duration_61_00512.pt",
+      "modulus": 61,
+      "kind": "duration",
+      "checkpoint": 512,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "4b2409b737ead5ccfc9da55001f43ef647c0770369b6dffcb68ca56e31b8b4f8",
+      "bytes": 297690
+    },
+    {
+      "path": "checkpoints/duration_61_01024.pt",
+      "modulus": 61,
+      "kind": "duration",
+      "checkpoint": 1024,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "7a559047f130180c9259d4dd6a20f9d3f85c3020b9a969b839b773f45f3f8274",
+      "bytes": 297690
+    },
+    {
+      "path": "checkpoints/duration_61_02048.pt",
+      "modulus": 61,
+      "kind": "duration",
+      "checkpoint": 2048,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "db15e42fdf8be82448968bb5b9dfd5278dda3fa2d189adff33c16cd7ff9a1820",
+      "bytes": 297690
+    },
+    {
+      "path": "checkpoints/duration_61_04096.pt",
+      "modulus": 61,
+      "kind": "duration",
+      "checkpoint": 4096,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "c27b22d680789e4649d4e320b7f488bac3c77e3b7d9bd214a55fc541dba632b3",
+      "bytes": 297690
+    },
+    {
+      "path": "checkpoints/duration_997_00256.pt",
+      "modulus": 997,
+      "kind": "duration",
+      "checkpoint": 256,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "b8f074a553765d289050cf088480e127ed40c9ca51bb72767d253c880d05a7e0",
+      "bytes": 4835425
+    },
+    {
+      "path": "checkpoints/duration_997_00512.pt",
+      "modulus": 997,
+      "kind": "duration",
+      "checkpoint": 512,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "3dbb6d18330a6e1a8900bfc735b3e984afcd67190892d91ed4c7fb1756206919",
+      "bytes": 4835425
+    },
+    {
+      "path": "checkpoints/duration_997_01024.pt",
+      "modulus": 997,
+      "kind": "duration",
+      "checkpoint": 1024,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "e776fbd8fdee0b5f141edd1b2fb6da99bfb08008d63cf065a7345503826dc7cb",
+      "bytes": 4835425
+    },
+    {
+      "path": "checkpoints/duration_997_02048.pt",
+      "modulus": 997,
+      "kind": "duration",
+      "checkpoint": 2048,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "6237dc3f25064c1b82427b30ff81e1562fa967f2f8bc7af9614b3ec0f144fc4c",
+      "bytes": 4835425
+    },
+    {
+      "path": "checkpoints/duration_997_04096.pt",
+      "modulus": 997,
+      "kind": "duration",
+      "checkpoint": 4096,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "e8110cf5548a797e9f568513a4e8f12c21ced66863bc6a6ab91f933098afc2f6",
+      "bytes": 4835425
+    },
+    {
+      "path": "checkpoints/duration_997_08192.pt",
+      "modulus": 997,
+      "kind": "duration",
+      "checkpoint": 8192,
+      "models": 12,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ]
+      ],
+      "sha256": "d9d122f2503c8332f43b264cd6fc5e4b911f5803d64b0fa7f861bedbb36768df",
+      "bytes": 4835425
+    },
+    {
+      "path": "checkpoints/extend_127_00128.pt",
+      "modulus": 127,
+      "kind": "extend",
+      "checkpoint": 128,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "979715161ea26660c72372c75b69e990b4667fa8b27aebe24fa8c129e2de1977",
+      "bytes": 147918
+    },
+    {
+      "path": "checkpoints/extend_127_00256.pt",
+      "modulus": 127,
+      "kind": "extend",
+      "checkpoint": 256,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "1f28b3190f80567d336ec0da4b07362736629889d0aa5c4d63a8b8692f307f91",
+      "bytes": 147918
+    },
+    {
+      "path": "checkpoints/extend_127_00512.pt",
+      "modulus": 127,
+      "kind": "extend",
+      "checkpoint": 512,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "8514e8685b07151b995391859393938d43799002e947aa6108c208703c28682b",
+      "bytes": 147918
+    },
+    {
+      "path": "checkpoints/extend_127_01024.pt",
+      "modulus": 127,
+      "kind": "extend",
+      "checkpoint": 1024,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "ee51fa2f02130755a1251acb4178699fa3e7036a0cb6b557b3b1a75bdcc34c1f",
+      "bytes": 147918
+    },
+    {
+      "path": "checkpoints/extend_127_02048.pt",
+      "modulus": 127,
+      "kind": "extend",
+      "checkpoint": 2048,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "e443b26ae9f580a785d3ba1fe18436cd45a8dc1efe823e9b3da13aae439fc013",
+      "bytes": 147918
+    },
+    {
+      "path": "checkpoints/extend_127_04096.pt",
+      "modulus": 127,
+      "kind": "extend",
+      "checkpoint": 4096,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "c9f3c57fc09fe28591811dd4aaf2eff625c667e7dbf3f9f768db49b27dd4aefc",
+      "bytes": 147918
+    },
+    {
+      "path": "checkpoints/extend_251_00128.pt",
+      "modulus": 251,
+      "kind": "extend",
+      "checkpoint": 128,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "d0e07d847414a9066f61ae7677f5dbf2ec01430104412ed9820028c4c3b39fc4",
+      "bytes": 290766
+    },
+    {
+      "path": "checkpoints/extend_251_00256.pt",
+      "modulus": 251,
+      "kind": "extend",
+      "checkpoint": 256,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "1141112e999cfb64e56a0383b8c85a682ff7a87d5249461edc160f3b9e49a1dc",
+      "bytes": 290766
+    },
+    {
+      "path": "checkpoints/extend_251_00512.pt",
+      "modulus": 251,
+      "kind": "extend",
+      "checkpoint": 512,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "c0848a725683a350ad6acda1589a06a20dce2d5f62c0d894553c9bbc7009c616",
+      "bytes": 290766
+    },
+    {
+      "path": "checkpoints/extend_251_01024.pt",
+      "modulus": 251,
+      "kind": "extend",
+      "checkpoint": 1024,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "5b2545b21e5c3cc3278f05745e904385d24668af394e16ac21f93688c040d05f",
+      "bytes": 290766
+    },
+    {
+      "path": "checkpoints/extend_251_02048.pt",
+      "modulus": 251,
+      "kind": "extend",
+      "checkpoint": 2048,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "c470a38901641edbe23b6bf8b61e5fac18a3b205b2ec1bed264c28f1d9c4650c",
+      "bytes": 290766
+    },
+    {
+      "path": "checkpoints/extend_251_04096.pt",
+      "modulus": 251,
+      "kind": "extend",
+      "checkpoint": 4096,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "5411526a47847534af85402f4fa88833b08d4322ea4f7e8975f77938a89f9657",
+      "bytes": 290766
+    },
+    {
+      "path": "checkpoints/extend_31_00128.pt",
+      "modulus": 31,
+      "kind": "extend",
+      "checkpoint": 128,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "872c93df3ec9126f70641ad67bd5bfe57b63426200acea56ffa939d52fea5b23",
+      "bytes": 37320
+    },
+    {
+      "path": "checkpoints/extend_31_00256.pt",
+      "modulus": 31,
+      "kind": "extend",
+      "checkpoint": 256,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "e05c21667f62fbe17c4c897e017a3d6195b4ae44db62ac77ef0b269baaead2e5",
+      "bytes": 37320
+    },
+    {
+      "path": "checkpoints/extend_31_00512.pt",
+      "modulus": 31,
+      "kind": "extend",
+      "checkpoint": 512,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "278f02b0cd13afd04698f7d2e6ebc4ad55d8246453093a19c1499dd232ef22bb",
+      "bytes": 37320
+    },
+    {
+      "path": "checkpoints/extend_31_01024.pt",
+      "modulus": 31,
+      "kind": "extend",
+      "checkpoint": 1024,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "c5d67d2d349ff7ed0fdc9c97a34433a8e9267a7dff3c6fc3dafd171971539b0a",
+      "bytes": 37320
+    },
+    {
+      "path": "checkpoints/extend_31_02048.pt",
+      "modulus": 31,
+      "kind": "extend",
+      "checkpoint": 2048,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "461494d7bb72ff688f2cc780ef6c62ff541b76ff4439c0580efc5672835f47dc",
+      "bytes": 37320
+    },
+    {
+      "path": "checkpoints/extend_31_04096.pt",
+      "modulus": 31,
+      "kind": "extend",
+      "checkpoint": 4096,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "928fa7aa9eac920e4ffeaa34713f2c9c1767cd460097cd67cb081eb9ff258387",
+      "bytes": 37320
+    },
+    {
+      "path": "checkpoints/extend_499_00128.pt",
+      "modulus": 499,
+      "kind": "extend",
+      "checkpoint": 128,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "5ad3170c3559d8f5f588a818d4a88de0512b0753c2074d58c7932ea755e6a07d",
+      "bytes": 576462
+    },
+    {
+      "path": "checkpoints/extend_499_00256.pt",
+      "modulus": 499,
+      "kind": "extend",
+      "checkpoint": 256,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "b62cac3d49c978896ed1480931fcb985af0d381473a526c9b835e95944337dbb",
+      "bytes": 576462
+    },
+    {
+      "path": "checkpoints/extend_499_00512.pt",
+      "modulus": 499,
+      "kind": "extend",
+      "checkpoint": 512,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "185efd8ea5da4b4e6afba192724705bfafea4cbe8c5ac214df2b6127fa842b46",
+      "bytes": 576462
+    },
+    {
+      "path": "checkpoints/extend_499_01024.pt",
+      "modulus": 499,
+      "kind": "extend",
+      "checkpoint": 1024,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "579b6d7600a8ca53df7385fa0bb66a13aa5a237afdb2e690dcac080b72d0b050",
+      "bytes": 576462
+    },
+    {
+      "path": "checkpoints/extend_499_02048.pt",
+      "modulus": 499,
+      "kind": "extend",
+      "checkpoint": 2048,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "24750d129aa57b05edb714fb699d749b4e6bb76a96df156989da33273a7e20de",
+      "bytes": 576462
+    },
+    {
+      "path": "checkpoints/extend_499_04096.pt",
+      "modulus": 499,
+      "kind": "extend",
+      "checkpoint": 4096,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "4c5527e34c908ea411b63bf4df18a8d75eb3016b6c19734c6b933005566ab93d",
+      "bytes": 576462
+    },
+    {
+      "path": "checkpoints/extend_499_08192.pt",
+      "modulus": 499,
+      "kind": "extend",
+      "checkpoint": 8192,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "f24b30188a65e5c04b1442e821759d0bbb5e7d54c599768572543242c662bf5e",
+      "bytes": 576462
+    },
+    {
+      "path": "checkpoints/extend_499_16384.pt",
+      "modulus": 499,
+      "kind": "extend",
+      "checkpoint": 16384,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "13034f71878b7b9a9458695018060c55139dd590b7d2e8775a1a15519d25efd5",
+      "bytes": 576462
+    },
+    {
+      "path": "checkpoints/extend_499_32768.pt",
+      "modulus": 499,
+      "kind": "extend",
+      "checkpoint": 32768,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "5ad8be27f830bc30ce64b289828c801eee9cdd00ee3356443225a6e911c8f91f",
+      "bytes": 576462
+    },
+    {
+      "path": "checkpoints/extend_61_00128.pt",
+      "modulus": 61,
+      "kind": "extend",
+      "checkpoint": 128,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "83d8245eaa70ccf7a9ec5852a3b7ba5dfea3a74ea5147d05bd5c2cf221b8fbea",
+      "bytes": 71880
+    },
+    {
+      "path": "checkpoints/extend_61_00256.pt",
+      "modulus": 61,
+      "kind": "extend",
+      "checkpoint": 256,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "8e34f92ecd3cf9e2538fcd5fb687aba92f3beaad1e9b63973226b37aedad9df9",
+      "bytes": 71880
+    },
+    {
+      "path": "checkpoints/extend_61_00512.pt",
+      "modulus": 61,
+      "kind": "extend",
+      "checkpoint": 512,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "24d76f6da271e6843f0d43c21e8fe3c2eba719a893b229e9cc84226a4803f045",
+      "bytes": 71880
+    },
+    {
+      "path": "checkpoints/extend_61_01024.pt",
+      "modulus": 61,
+      "kind": "extend",
+      "checkpoint": 1024,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "76ca0e733b655422c6d0713efcff14846859f91eebce578ba6158dae7b4a4e4f",
+      "bytes": 71880
+    },
+    {
+      "path": "checkpoints/extend_61_02048.pt",
+      "modulus": 61,
+      "kind": "extend",
+      "checkpoint": 2048,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "9c97c40073de9c9df05d16c3c2b665e68c55406a673a20702ed52ce49ef7d6e6",
+      "bytes": 71880
+    },
+    {
+      "path": "checkpoints/extend_61_04096.pt",
+      "modulus": 61,
+      "kind": "extend",
+      "checkpoint": 4096,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "01c6876b64fc5c6e41a506d7487ff6286f14fb7f136de2d04fb24a749af765d7",
+      "bytes": 71880
+    },
+    {
+      "path": "checkpoints/extend_997_00128.pt",
+      "modulus": 997,
+      "kind": "extend",
+      "checkpoint": 128,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "fb616174e3476ea02ae2067fd723cb0e6a7457c0882dc33664318d5e50095ab2",
+      "bytes": 1150158
+    },
+    {
+      "path": "checkpoints/extend_997_00256.pt",
+      "modulus": 997,
+      "kind": "extend",
+      "checkpoint": 256,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "bd4a4389e9a2f712c47b7b03cf4652d5707e6721b2d495ea5870d3b49b1c2f0f",
+      "bytes": 1150158
+    },
+    {
+      "path": "checkpoints/extend_997_00512.pt",
+      "modulus": 997,
+      "kind": "extend",
+      "checkpoint": 512,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "004e2ebb9c7f5e359cb94742c8a0f91dfbd0e2424f1e031f5e7993e2fb213c59",
+      "bytes": 1150158
+    },
+    {
+      "path": "checkpoints/extend_997_01024.pt",
+      "modulus": 997,
+      "kind": "extend",
+      "checkpoint": 1024,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "50d21a7dff09d153b4f11e18ee33159c5e9bcadc0caade309075b847ca335586",
+      "bytes": 1150158
+    },
+    {
+      "path": "checkpoints/extend_997_02048.pt",
+      "modulus": 997,
+      "kind": "extend",
+      "checkpoint": 2048,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "3573197a3e0bae1e4f78623a308e70db44c9ab885ae6bb9bf1dc92f32a2c4a1d",
+      "bytes": 1150158
+    },
+    {
+      "path": "checkpoints/extend_997_04096.pt",
+      "modulus": 997,
+      "kind": "extend",
+      "checkpoint": 4096,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "00120173530e12e124504a0b9272770e90dfd3d47937f565a961159c7e739f62",
+      "bytes": 1150158
+    },
+    {
+      "path": "checkpoints/extend_997_08192.pt",
+      "modulus": 997,
+      "kind": "extend",
+      "checkpoint": 8192,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "2c3c8be2e8d7f57785caf242f748408e7e6da552d2af7d6f2768d69969f251b4",
+      "bytes": 1150158
+    },
+    {
+      "path": "checkpoints/extend_997_16384.pt",
+      "modulus": 997,
+      "kind": "extend",
+      "checkpoint": 16384,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "06694cd89b23d7f340fc846a880420c78ec7961f9a61e55d9e65fbc235c3804b",
+      "bytes": 1150158
+    },
+    {
+      "path": "checkpoints/extend_997_32768.pt",
+      "modulus": 997,
+      "kind": "extend",
+      "checkpoint": 32768,
+      "models": 3,
+      "labels": [
+        [
+          1021,
+          "hard"
+        ],
+        [
+          2039,
+          "hard"
+        ],
+        [
+          4051,
+          "hard"
+        ]
+      ],
+      "sha256": "7b547c56b3d5715b6520fa97249f65811aaa2e80ad88a2ab8c7a7b84a8735845",
+      "bytes": 1150158
+    },
+    {
+      "path": "checkpoints/lineage_127_00001.pt",
+      "modulus": 127,
+      "kind": "lineage",
+      "checkpoint": 1,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "d51df5be419e61c52d179aac6b492716bb4ee1e5755474ed4037493dfd07e4c1",
+      "bytes": 971616
+    },
+    {
+      "path": "checkpoints/lineage_127_00002.pt",
+      "modulus": 127,
+      "kind": "lineage",
+      "checkpoint": 2,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "dc361bfdff42d62f9c7632b332212fb16b2f16013f54dd6305b2399c527d7e7f",
+      "bytes": 971616
+    },
+    {
+      "path": "checkpoints/lineage_127_00003.pt",
+      "modulus": 127,
+      "kind": "lineage",
+      "checkpoint": 3,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "2552cacb1969e1fdf09285235606977d4928cddf02d8ece871d94ccaaf10f782",
+      "bytes": 971616
+    },
+    {
+      "path": "checkpoints/lineage_127_00004.pt",
+      "modulus": 127,
+      "kind": "lineage",
+      "checkpoint": 4,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "b825ff313c7fa02ba347db99f3059ec32e6f642124b6695a91070d6ee24e40f7",
+      "bytes": 971616
+    },
+    {
+      "path": "checkpoints/lineage_127_00005.pt",
+      "modulus": 127,
+      "kind": "lineage",
+      "checkpoint": 5,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "7cba7b530e2f66ab59b6f6fea35482baae6a297dc9671092e44cf004e293eaec",
+      "bytes": 971616
+    },
+    {
+      "path": "checkpoints/lineage_127_00006.pt",
+      "modulus": 127,
+      "kind": "lineage",
+      "checkpoint": 6,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "a5fb1dfa9a35da20ec93c71946a459da8be99be85977e536c9f0bbd498521f88",
+      "bytes": 971616
+    },
+    {
+      "path": "checkpoints/lineage_127_00007.pt",
+      "modulus": 127,
+      "kind": "lineage",
+      "checkpoint": 7,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "590e0182d2393f18bc376000e0d998e8a2fb908e581d3b918edcb982665be64e",
+      "bytes": 971616
+    },
+    {
+      "path": "checkpoints/lineage_127_00008.pt",
+      "modulus": 127,
+      "kind": "lineage",
+      "checkpoint": 8,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "83e1753e6c518849218c5d3e3298515158dede70717594b6f1a03cbe7c82eb56",
+      "bytes": 971616
+    },
+    {
+      "path": "checkpoints/lineage_127_00009.pt",
+      "modulus": 127,
+      "kind": "lineage",
+      "checkpoint": 9,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "a4c0afa97cf1ab6906f2c7f74cd98decedbef082b398340b82c4cc94c4f0b0bf",
+      "bytes": 971616
+    },
+    {
+      "path": "checkpoints/lineage_127_00010.pt",
+      "modulus": 127,
+      "kind": "lineage",
+      "checkpoint": 10,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "8736d000ec4c63cbe5d36c9c5e6f686a840575e9c3504722d68cd32b6995b6fb",
+      "bytes": 971616
+    },
+    {
+      "path": "checkpoints/lineage_251_00001.pt",
+      "modulus": 251,
+      "kind": "lineage",
+      "checkpoint": 1,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "207a11d03c1a7cacb7971a1bfb6e735fb41e7adbf2545c2769de067eab688c80",
+      "bytes": 1918048
+    },
+    {
+      "path": "checkpoints/lineage_251_00002.pt",
+      "modulus": 251,
+      "kind": "lineage",
+      "checkpoint": 2,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "b92d5c77fea49b2ecd8d904967c8c32c281a7ab4208895221e45b6351378e549",
+      "bytes": 1918048
+    },
+    {
+      "path": "checkpoints/lineage_251_00003.pt",
+      "modulus": 251,
+      "kind": "lineage",
+      "checkpoint": 3,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "0c9f987cef21c54879a2b2cb59581f9aec1d5f67a9488af0d93d84184872b929",
+      "bytes": 1918048
+    },
+    {
+      "path": "checkpoints/lineage_251_00004.pt",
+      "modulus": 251,
+      "kind": "lineage",
+      "checkpoint": 4,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "9da13bb94355f5bdb9b262d1374a195259d6f39f984a9b4249811140eda70a22",
+      "bytes": 1918048
+    },
+    {
+      "path": "checkpoints/lineage_251_00005.pt",
+      "modulus": 251,
+      "kind": "lineage",
+      "checkpoint": 5,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "1fb00bf11e44e718e8d49a503295037822f37c7b1450cc74e771dea58ebc93e8",
+      "bytes": 1918048
+    },
+    {
+      "path": "checkpoints/lineage_251_00006.pt",
+      "modulus": 251,
+      "kind": "lineage",
+      "checkpoint": 6,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "572a01d31d936c5bd15779c3332820fdfea6ac4a9035c69c71d88d744f70970f",
+      "bytes": 1918048
+    },
+    {
+      "path": "checkpoints/lineage_251_00007.pt",
+      "modulus": 251,
+      "kind": "lineage",
+      "checkpoint": 7,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "741c9a95586636220b607a97888bfa8df1dc46fdded2629447a8ec3a670f8b6b",
+      "bytes": 1918048
+    },
+    {
+      "path": "checkpoints/lineage_251_00008.pt",
+      "modulus": 251,
+      "kind": "lineage",
+      "checkpoint": 8,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "a43b73f0386218f49bc71b83423df997f26393773e4ce4afbf19c4c8f50ae7c5",
+      "bytes": 1918048
+    },
+    {
+      "path": "checkpoints/lineage_251_00009.pt",
+      "modulus": 251,
+      "kind": "lineage",
+      "checkpoint": 9,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "6ab92b30eb9cf687c6d2286e6a9fcb0e85286ef37df65ff2732a4fb4bc60c234",
+      "bytes": 1918048
+    },
+    {
+      "path": "checkpoints/lineage_251_00010.pt",
+      "modulus": 251,
+      "kind": "lineage",
+      "checkpoint": 10,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "b131e81765a11262ca14b8ea21ae4ffb507c42909677be09f393035339775069",
+      "bytes": 1918048
+    },
+    {
+      "path": "checkpoints/lineage_31_00001.pt",
+      "modulus": 31,
+      "kind": "lineage",
+      "checkpoint": 1,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "28c7256be1be241c7eb93d9c548d2c751aa686c430b4a32cf562e9bbddaa16c3",
+      "bytes": 238936
+    },
+    {
+      "path": "checkpoints/lineage_31_00002.pt",
+      "modulus": 31,
+      "kind": "lineage",
+      "checkpoint": 2,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "7181e247f4fe6d8cae8ded7bff1696d3cc1626a09b2d77bcd90c6117269eb5b5",
+      "bytes": 238936
+    },
+    {
+      "path": "checkpoints/lineage_31_00003.pt",
+      "modulus": 31,
+      "kind": "lineage",
+      "checkpoint": 3,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "fe04bd71ae95fc85a7cf9e0484a3019d2f19b963bfe75da73d301b213867c014",
+      "bytes": 238936
+    },
+    {
+      "path": "checkpoints/lineage_31_00004.pt",
+      "modulus": 31,
+      "kind": "lineage",
+      "checkpoint": 4,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "69a31e972cce7b8eb557a59f515334cfae8e29934228a7c8430c9d0bf1cbcee7",
+      "bytes": 238936
+    },
+    {
+      "path": "checkpoints/lineage_31_00005.pt",
+      "modulus": 31,
+      "kind": "lineage",
+      "checkpoint": 5,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "f4607707e2c98be4b5db6ae0d97a6a8afd3a80539eee2eac9c96d0c7fbfd5abc",
+      "bytes": 238936
+    },
+    {
+      "path": "checkpoints/lineage_31_00006.pt",
+      "modulus": 31,
+      "kind": "lineage",
+      "checkpoint": 6,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "929e9e5d48bf2f37dccb4c46fc29abacd459c5fcebebf028c4ccdfcf1ff7afc0",
+      "bytes": 238936
+    },
+    {
+      "path": "checkpoints/lineage_31_00007.pt",
+      "modulus": 31,
+      "kind": "lineage",
+      "checkpoint": 7,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "9d01b89a97f62b75d387a5f639e952290214fa8877de5fd5f62c9d2b33964a05",
+      "bytes": 238936
+    },
+    {
+      "path": "checkpoints/lineage_31_00008.pt",
+      "modulus": 31,
+      "kind": "lineage",
+      "checkpoint": 8,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "548afb376c5ee79ca997e5db6e3f3f628184f8b7ba455d012a33034c0cfd7831",
+      "bytes": 238936
+    },
+    {
+      "path": "checkpoints/lineage_31_00009.pt",
+      "modulus": 31,
+      "kind": "lineage",
+      "checkpoint": 9,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "61ec248d0120a90cd0d6392e61d30063ec93b32424a7cf544ba5871d39609fb2",
+      "bytes": 238936
+    },
+    {
+      "path": "checkpoints/lineage_31_00010.pt",
+      "modulus": 31,
+      "kind": "lineage",
+      "checkpoint": 10,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "c600d7e201d76f3056c9bade98a19930b74b6777b2efc239698d2c48ecdcd388",
+      "bytes": 238936
+    },
+    {
+      "path": "checkpoints/lineage_499_00001.pt",
+      "modulus": 499,
+      "kind": "lineage",
+      "checkpoint": 1,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "a0eacd5c44c918af08a6284601cce525fd5a6ca2a617bad069b716dd38a8009d",
+      "bytes": 3810784
+    },
+    {
+      "path": "checkpoints/lineage_499_00002.pt",
+      "modulus": 499,
+      "kind": "lineage",
+      "checkpoint": 2,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "abb16288174d8c06fd5b2d08a44decdcf2535cc2d97860357e8c5dfd22db5c2f",
+      "bytes": 3810784
+    },
+    {
+      "path": "checkpoints/lineage_499_00003.pt",
+      "modulus": 499,
+      "kind": "lineage",
+      "checkpoint": 3,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "af4210b09f6ce3711653baf38da2e6683f52270fb277c809ae31b6a733801ee1",
+      "bytes": 3810784
+    },
+    {
+      "path": "checkpoints/lineage_499_00004.pt",
+      "modulus": 499,
+      "kind": "lineage",
+      "checkpoint": 4,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "c4b05857563b8315fda066d92e3cc1360498df4f881571e5e9b412457ba93f07",
+      "bytes": 3810784
+    },
+    {
+      "path": "checkpoints/lineage_499_00005.pt",
+      "modulus": 499,
+      "kind": "lineage",
+      "checkpoint": 5,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "3f0c90b8021f7ae0eb7bdb99aaac9865cf0989bccf515fe7a6951f98dc88215c",
+      "bytes": 3810784
+    },
+    {
+      "path": "checkpoints/lineage_499_00006.pt",
+      "modulus": 499,
+      "kind": "lineage",
+      "checkpoint": 6,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "7307d61ee9f66a68058db583c62ac93cf10ed946e7e76dc9c471e89526dfb880",
+      "bytes": 3810784
+    },
+    {
+      "path": "checkpoints/lineage_499_00007.pt",
+      "modulus": 499,
+      "kind": "lineage",
+      "checkpoint": 7,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "0a28545de076fd96dcceade3608306c7db1cef2079e31331371db1288d9d671d",
+      "bytes": 3810784
+    },
+    {
+      "path": "checkpoints/lineage_499_00008.pt",
+      "modulus": 499,
+      "kind": "lineage",
+      "checkpoint": 8,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "f0da9aa51c95b6be4403a6b9a5f640938943ca00a643b3b7dd977edf05b04f1e",
+      "bytes": 3810784
+    },
+    {
+      "path": "checkpoints/lineage_499_00009.pt",
+      "modulus": 499,
+      "kind": "lineage",
+      "checkpoint": 9,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "a8900a82a9f2206232b1f01d1e7762be616bd976ee7b08ca310bc1dee53b09ee",
+      "bytes": 3810784
+    },
+    {
+      "path": "checkpoints/lineage_499_00010.pt",
+      "modulus": 499,
+      "kind": "lineage",
+      "checkpoint": 10,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "55844a88209e8f490a1eea710bb6b832cf8f433a51c98ed8863d975916ab0b67",
+      "bytes": 3810784
+    },
+    {
+      "path": "checkpoints/lineage_61_00001.pt",
+      "modulus": 61,
+      "kind": "lineage",
+      "checkpoint": 1,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "d78ea643e0c082f063b1a2cbb7c238db3b84f4bd7eb58db32aaa960b053dd0ed",
+      "bytes": 467928
+    },
+    {
+      "path": "checkpoints/lineage_61_00002.pt",
+      "modulus": 61,
+      "kind": "lineage",
+      "checkpoint": 2,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "ab1c24ab9d904d9b8c648d8dc7e32cc3b55144b6ebbf59bb3730889a311525de",
+      "bytes": 467928
+    },
+    {
+      "path": "checkpoints/lineage_61_00003.pt",
+      "modulus": 61,
+      "kind": "lineage",
+      "checkpoint": 3,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "a5a019a4cf8adf4bbf00afdd4c206ce167f8acf6f56a09c3a005f2db5fa0a45f",
+      "bytes": 467928
+    },
+    {
+      "path": "checkpoints/lineage_61_00004.pt",
+      "modulus": 61,
+      "kind": "lineage",
+      "checkpoint": 4,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "8bdd903404254d5418f4cc6d560b7501d424edf3594f178d1fb2593a02747d78",
+      "bytes": 467928
+    },
+    {
+      "path": "checkpoints/lineage_61_00005.pt",
+      "modulus": 61,
+      "kind": "lineage",
+      "checkpoint": 5,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "2c97ff9d81b8ddc86663af7d0af66cfc92cc4611f7976d5a8a1afc975dd49b91",
+      "bytes": 467928
+    },
+    {
+      "path": "checkpoints/lineage_61_00006.pt",
+      "modulus": 61,
+      "kind": "lineage",
+      "checkpoint": 6,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "1d281685c63998a0ebbf1b5d9caf1f5c2b65a9fbb7812efe9fb28d8349843d5e",
+      "bytes": 467928
+    },
+    {
+      "path": "checkpoints/lineage_61_00007.pt",
+      "modulus": 61,
+      "kind": "lineage",
+      "checkpoint": 7,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "cea45a568512096540ca57e5f7e11d5ad0ff2799e7bddda3df37c1999fcfa570",
+      "bytes": 467928
+    },
+    {
+      "path": "checkpoints/lineage_61_00008.pt",
+      "modulus": 61,
+      "kind": "lineage",
+      "checkpoint": 8,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "6d59ba9dcc7acf801750e0a85d94168879b8a1dc8d62f2195b9682f69001c0af",
+      "bytes": 467928
+    },
+    {
+      "path": "checkpoints/lineage_61_00009.pt",
+      "modulus": 61,
+      "kind": "lineage",
+      "checkpoint": 9,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "363f347b1a399f3bfc83652da756103c7d3a05140151c75431dad602f573b8ac",
+      "bytes": 467928
+    },
+    {
+      "path": "checkpoints/lineage_61_00010.pt",
+      "modulus": 61,
+      "kind": "lineage",
+      "checkpoint": 10,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "842d0bb9b70f9a5e947bee49fd25117f0581ab21a9f8a1ab1da361ecb6474dfd",
+      "bytes": 467928
+    },
+    {
+      "path": "checkpoints/lineage_997_00001.pt",
+      "modulus": 997,
+      "kind": "lineage",
+      "checkpoint": 1,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "4478d0d9a55f8293418b7d3cd9172194acaa8c4e0b4949aff49cfe8aa52f00d4",
+      "bytes": 7611488
+    },
+    {
+      "path": "checkpoints/lineage_997_00002.pt",
+      "modulus": 997,
+      "kind": "lineage",
+      "checkpoint": 2,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "fd87a51e93b78dd5ced211e89043269aae9ce82e39383cda064035130e7777aa",
+      "bytes": 7611488
+    },
+    {
+      "path": "checkpoints/lineage_997_00003.pt",
+      "modulus": 997,
+      "kind": "lineage",
+      "checkpoint": 3,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "eb6f0c679fd025882565640b0b068e541ff60531ca88640cb34aa973cb7c8ad9",
+      "bytes": 7611488
+    },
+    {
+      "path": "checkpoints/lineage_997_00004.pt",
+      "modulus": 997,
+      "kind": "lineage",
+      "checkpoint": 4,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "9c0c6d337b396775562c807c2b1765f22a9005e2999a46926447024827c02b60",
+      "bytes": 7611488
+    },
+    {
+      "path": "checkpoints/lineage_997_00005.pt",
+      "modulus": 997,
+      "kind": "lineage",
+      "checkpoint": 5,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "723841bca13c8fba0d514b485e28d83efa1de1b5e8517c36db3d60d03a55b5d3",
+      "bytes": 7611488
+    },
+    {
+      "path": "checkpoints/lineage_997_00006.pt",
+      "modulus": 997,
+      "kind": "lineage",
+      "checkpoint": 6,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "0b2bfaeddcb847cdf18e2fbeed8d83c640bf595be9357d37c2e07cb50cdc8a1b",
+      "bytes": 7611488
+    },
+    {
+      "path": "checkpoints/lineage_997_00007.pt",
+      "modulus": 997,
+      "kind": "lineage",
+      "checkpoint": 7,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "3b024e88f03a0999a96a23a4f22b71e3553826f51b9b0cc30d797103b277d663",
+      "bytes": 7611488
+    },
+    {
+      "path": "checkpoints/lineage_997_00008.pt",
+      "modulus": 997,
+      "kind": "lineage",
+      "checkpoint": 8,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "4e41e5c12eb380d0b958d24304ea97f01b7c1a406f23db1d0c9ac5c8720300f8",
+      "bytes": 7611488
+    },
+    {
+      "path": "checkpoints/lineage_997_00009.pt",
+      "modulus": 997,
+      "kind": "lineage",
+      "checkpoint": 9,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "6364214be47a5f50c9f367e452de2657bbc6f241841487241c982e5bab7f4bcb",
+      "bytes": 7611488
+    },
+    {
+      "path": "checkpoints/lineage_997_00010.pt",
+      "modulus": 997,
+      "kind": "lineage",
+      "checkpoint": 10,
+      "models": 18,
+      "labels": [
+        [
+          1021,
+          "live1"
+        ],
+        [
+          1021,
+          "live7"
+        ],
+        [
+          1021,
+          "shuffle1"
+        ],
+        [
+          1021,
+          "shuffle7"
+        ],
+        [
+          1021,
+          "replay1"
+        ],
+        [
+          1021,
+          "replay7"
+        ],
+        [
+          2039,
+          "live1"
+        ],
+        [
+          2039,
+          "live7"
+        ],
+        [
+          2039,
+          "shuffle1"
+        ],
+        [
+          2039,
+          "shuffle7"
+        ],
+        [
+          2039,
+          "replay1"
+        ],
+        [
+          2039,
+          "replay7"
+        ],
+        [
+          4051,
+          "live1"
+        ],
+        [
+          4051,
+          "live7"
+        ],
+        [
+          4051,
+          "shuffle1"
+        ],
+        [
+          4051,
+          "shuffle7"
+        ],
+        [
+          4051,
+          "replay1"
+        ],
+        [
+          4051,
+          "replay7"
+        ]
+      ],
+      "sha256": "ac58e5e536ddf667d71e1bdad718b4384487a74d8cd38eb6051ff9a993632796",
+      "bytes": 7611488
+    }
+  ]
+}

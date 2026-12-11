@@ -1,0 +1,30 @@
+
+import csv,json
+PARETO=Path('blend_sweep')
+rows=list(csv.DictReader((PARETO/'Founder_Blend_Pareto.csv').open(encoding='utf8')))
+assert [int(row['founder_weight_pct']) for row in rows]==[0,5,10,30,50,70,100]
+def interval(r, names, digits):
+    v=[float(r[n]) for n in names]
+    return f'{v[0]:+.{digits}f} [{v[1]:+.{digits}f}, {v[2]:+.{digits}f}]'
+table=['| Founder weight | Accuracy change vs. 0% (pp) | Causal change vs. 0% (nats) | Mean frontier | Bootstrap on frontier | Bootstrap gate pass |',
+       '|---|---|---|---|---|---|']
+for r in rows:
+    x=interval(r,['delta_accuracy_pp','delta_acc_lo','delta_acc_hi'],2)
+    y=interval(r,['delta_causal_nats','delta_causal_lo','delta_causal_hi'],3)
+    table.append(f"| {r['founder_weight_pct']}% | {x} | {y} | {'Yes' if r['on_mean_frontier']=='True' else 'No'} | {float(r['bootstrap_frontier_fraction']):.1%} | {float(r['bootstrap_preset_pass_fraction']):.1%} |")
+S=json.loads((PARETO/'SUMMARY.json').read_text(encoding='utf8'))['10']
+split=['| Omitted split | 5% accuracy change (pp) | 5% causal change (nats) | 10% accuracy change (pp) | 10% causal change (nats) |',
+       '|---|---|---|---|---|']
+for j,l in enumerate(('A (192307)','B (247733)','C (320593)')):
+    vals=[]
+    for d in (5,10):
+        for m,precision in [('split_accuracy',2),('split_causal',3)]:
+            xs,ys=S[str(d)]['pool'][m],S['0']['pool'][m]
+            vals.append(f'{sum(xs[k]-ys[k] for k in range(3) if k!=j)/2:+.{precision}f}')
+    split.append('| '+' | '.join([l]+vals)+' |')
+EXTRA=(BASE/'PARETO_AND_REPRODUCIBILITY.md').read_text(encoding='utf-8-sig').replace('{{PARETO_TABLE}}','\n'.join(table)).replace('{{SENSITIVITY_TABLE}}','\n'.join(split))
+summary="**Pareto update.** The two tested weights that clear the preset mean balance rule are 5% and 10%. At 5%, causal reliance climbs by +0.123 nats (+0.097 to +0.153), while arithmetic changes by +0.025 pp (-0.70 to +0.73). Moving to 10% buys another +0.059 nats for 0.78 pp of accuracy. The unanchored policy falls off the frontier of the measured means but reappears in 46.8% of paired seed resamples; the apparent dominance is not robust. See Section 11."
+NARRATIVE=NARRATIVE.replace('## 1. Research question',summary+'\n\n## 1. Research question',1)
+NARRATIVE=NARRATIVE.replace('Use CONTENTS and accompanying scripts','Use README.md, HANDOFF.md and the accompanying scripts')
+MD=NARRATIVE+'\n\n'+SUPP+'\n\n'+UPD+'\n\n'+EXTRA
+

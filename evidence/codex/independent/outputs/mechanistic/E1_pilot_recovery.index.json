@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "study": "E1",
+  "cohort": "pilot_recovery",
+  "rows": 40,
+  "path": "outputs/mechanistic/E1_pilot_recovery.jsonl.gz",
+  "sha256": "20967c9d11e8764d010255fd05f035513bab43188451e2efdc3fcb46e93bbcb5",
+  "architectures": {
+    "transformer": 40
+  },
+  "seconds": 3.5374207999993814
+}

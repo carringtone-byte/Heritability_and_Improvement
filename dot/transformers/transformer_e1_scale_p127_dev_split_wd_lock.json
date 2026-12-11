@@ -1,0 +1,28 @@
+{
+  "p": 127,
+  "roots": [
+    [
+      759173,
+      809177
+    ],
+    [
+      759181,
+      809189
+    ]
+  ],
+  "d": 96,
+  "activation": "relu",
+  "steps": 12000,
+  "lr": 0.003,
+  "wd": 1,
+  "packet_weight": 0.05,
+  "fraction": 0.8,
+  "generations": 1,
+  "device": "cuda",
+  "warm_fraction": 0,
+  "batch": 512,
+  "lr_schedule": "cosine_tail",
+  "purpose": "intervention_development_low_decay_founders",
+  "selection_sha256": "86a0bdf3a3d33b8301e24e96fc141cd491e3c2731ff7be2bef1f8898e7b88f31",
+  "founder_wd": 0.1
+}

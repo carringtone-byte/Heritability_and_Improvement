@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "p": 31,
+  "d": 96,
+  "heads": 4,
+  "activation": "relu",
+  "steps": 9000,
+  "every": 1000,
+  "batch": 512,
+  "lr": 0.003,
+  "wd": 1.0,
+  "fraction": 0.8,
+  "device": "cuda",
+  "roots": [[221021, 645313], [252269, 645329], [282411, 645353], [315223, 645361], [341117, 645367]],
+  "mean_accuracy_floor": 0.95,
+  "each_accuracy_floor": 0.90
+}

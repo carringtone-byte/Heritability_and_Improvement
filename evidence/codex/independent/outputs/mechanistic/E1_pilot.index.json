@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "study": "E1",
+  "cohort": "pilot",
+  "rows": 40,
+  "path": "outputs/mechanistic/E1_pilot.jsonl.gz",
+  "sha256": "beae85a313533d98c39b1d47dd657a0d0ab1abf8ab0e4e08c1a1d807f90583d6",
+  "architectures": {
+    "transformer": 40
+  },
+  "seconds": 3.4819089000011445
+}

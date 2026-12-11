@@ -1,0 +1,62 @@
+[
+  {
+    "p": 31,
+    "oracle_accuracy": 1,
+    "features": 3,
+    "teacher_right": 0.11945376626163019,
+    "relative_entropy": 0.7216531977759972,
+    "holder_moment_1": 0.7649967475888099,
+    "adjacent_logit_margin": 0.05117514686876379,
+    "margin_times_p_squared": 49.179316140882
+  },
+  {
+    "p": 61,
+    "oracle_accuracy": 1,
+    "features": 3,
+    "teacher_right": 0.060706012362467816,
+    "relative_entropy": 0.7216531977759968,
+    "holder_moment_1": 0.7649967475888096,
+    "adjacent_logit_margin": 0.013250310963527356,
+    "margin_times_p_squared": 49.30440709528529
+  },
+  {
+    "p": 127,
+    "oracle_accuracy": 1,
+    "features": 3,
+    "teacher_right": 0.02915800593787824,
+    "relative_entropy": 0.7216531977759963,
+    "holder_moment_1": 0.76499674758881,
+    "adjacent_logit_margin": 0.003058959464346811,
+    "margin_times_p_squared": 49.337957200449715
+  },
+  {
+    "p": 251,
+    "oracle_accuracy": 1,
+    "features": 3,
+    "teacher_right": 0.014753254000440382,
+    "relative_entropy": 0.7216531977759963,
+    "holder_moment_1": 0.7649967475888098,
+    "adjacent_logit_margin": 0.0007832486014522355,
+    "margin_times_p_squared": 49.34544514009229
+  },
+  {
+    "p": 499,
+    "oracle_accuracy": 1,
+    "features": 3,
+    "teacher_right": 0.007420975459139351,
+    "relative_entropy": 0.7216531977759972,
+    "holder_moment_1": 0.7649967475888096,
+    "adjacent_logit_margin": 0.0001981814129645154,
+    "margin_times_p_squared": 49.347370009577304
+  },
+  {
+    "p": 997,
+    "oracle_accuracy": 1,
+    "features": 3,
+    "teacher_right": 0.003714209382257308,
+    "relative_entropy": 0.7216531977759963,
+    "holder_moment_1": 0.7649967475888098,
+    "adjacent_logit_margin": 4.964528357270792e-05,
+    "margin_times_p_squared": 49.347858678823826
+  }
+]

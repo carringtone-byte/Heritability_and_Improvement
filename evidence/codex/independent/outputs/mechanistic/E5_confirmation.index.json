@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "study": "E5",
+  "cohort": "confirmation",
+  "rows": 594,
+  "path": "outputs/mechanistic/E5_confirmation.jsonl.gz",
+  "sha256": "1f0efa11e984f63bcd8277b9f076f0911de1bf9e2e369e222f088aa168730f0d",
+  "architectures": {
+    "bilinear": 594
+  },
+  "seconds": 60.94145220000064
+}

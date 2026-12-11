@@ -1,0 +1,520 @@
+{
+  "criteria": {
+    "accuracy": 0.9,
+    "signed_spectrum": 0.2,
+    "loss_specificity": 0.02,
+    "founder_accuracy_gap": 0.05
+  },
+  "profiles": {
+    "grid0": {
+      "blocks": [
+        {
+          "None": {
+            "accuracy": 0.0,
+            "grokking": false,
+            "seconds": 6.277100399998744,
+            "updates": 1200,
+            "config": {
+              "architecture": {
+                "width": 64,
+                "hidden": 128,
+                "heads": 4
+              },
+              "lr": 0.003,
+              "weight_decay": 1.0,
+              "steps": 1200,
+              "log_every": 40,
+              "founder_penalty": 1.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            }
+          },
+          "1": {
+            "accuracy": 0.1666666716337204,
+            "grokking": false,
+            "seconds": 8.293089100003272,
+            "updates": 1200,
+            "config": {
+              "architecture": {
+                "width": 64,
+                "hidden": 128,
+                "heads": 4
+              },
+              "lr": 0.003,
+              "weight_decay": 1.0,
+              "steps": 1200,
+              "log_every": 40,
+              "founder_penalty": 1.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.9962700947843218,
+            "target_minus_alternate": -6.232052803039551,
+            "target_minus_random": -4.913569450378418
+          },
+          "7": {
+            "accuracy": 0.20614035427570343,
+            "grokking": false,
+            "seconds": 2.557710399996722,
+            "updates": 1200,
+            "config": {
+              "architecture": {
+                "width": 64,
+                "hidden": 128,
+                "heads": 4
+              },
+              "lr": 0.003,
+              "weight_decay": 1.0,
+              "steps": 1200,
+              "log_every": 40,
+              "founder_penalty": 1.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.9964542696131018,
+            "target_minus_alternate": -7.290788650512695,
+            "target_minus_random": -4.1027984619140625
+          },
+          "children": [
+            {
+              "mode": 1,
+              "arm": "R",
+              "accuracy": 0.0,
+              "seconds": 1.007303900001716
+            },
+            {
+              "mode": 7,
+              "arm": "R",
+              "accuracy": 0.008771929889917374,
+              "seconds": 0.9613736999999674
+            },
+            {
+              "mode": 1,
+              "arm": "H",
+              "accuracy": 0.0,
+              "seconds": 0.9399507999987691
+            },
+            {
+              "mode": 7,
+              "arm": "H",
+              "accuracy": 0.0,
+              "seconds": 0.9579147000004014
+            },
+            {
+              "mode": null,
+              "arm": "N",
+              "accuracy": 0.017543859779834747,
+              "seconds": 0.8737303999987489
+            }
+          ]
+        },
+        {
+          "None": {
+            "accuracy": 0.0,
+            "grokking": false,
+            "seconds": 0.8747423000022536,
+            "updates": 1200,
+            "config": {
+              "architecture": {
+                "width": 64,
+                "hidden": 128,
+                "heads": 4
+              },
+              "lr": 0.003,
+              "weight_decay": 1.0,
+              "steps": 1200,
+              "log_every": 40,
+              "founder_penalty": 1.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            }
+          },
+          "1": {
+            "accuracy": 0.2149122804403305,
+            "grokking": false,
+            "seconds": 1.0184974999974656,
+            "updates": 1200,
+            "config": {
+              "architecture": {
+                "width": 64,
+                "hidden": 128,
+                "heads": 4
+              },
+              "lr": 0.003,
+              "weight_decay": 1.0,
+              "steps": 1200,
+              "log_every": 40,
+              "founder_penalty": 1.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.9970841575654129,
+            "target_minus_alternate": -5.820071220397949,
+            "target_minus_random": -1.104538917541504
+          },
+          "7": {
+            "accuracy": 0.1666666716337204,
+            "grokking": false,
+            "seconds": 1.0118155000018305,
+            "updates": 1200,
+            "config": {
+              "architecture": {
+                "width": 64,
+                "hidden": 128,
+                "heads": 4
+              },
+              "lr": 0.003,
+              "weight_decay": 1.0,
+              "steps": 1200,
+              "log_every": 40,
+              "founder_penalty": 1.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.9958675483720503,
+            "target_minus_alternate": -2.10488224029541,
+            "target_minus_random": 0.025275230407714844
+          },
+          "children": [
+            {
+              "mode": 1,
+              "arm": "R",
+              "accuracy": 0.008771929889917374,
+              "seconds": 0.9978627000018605
+            },
+            {
+              "mode": 7,
+              "arm": "R",
+              "accuracy": 0.0,
+              "seconds": 0.9681006999999227
+            },
+            {
+              "mode": 1,
+              "arm": "H",
+              "accuracy": 0.0,
+              "seconds": 0.9791515000033542
+            },
+            {
+              "mode": 7,
+              "arm": "H",
+              "accuracy": 0.0,
+              "seconds": 0.9903777999970771
+            },
+            {
+              "mode": null,
+              "arm": "N",
+              "accuracy": 0.0,
+              "seconds": 0.9386178999993717
+            }
+          ]
+        }
+      ],
+      "passes": false
+    },
+    "grid1": {
+      "blocks": [
+        {
+          "None": {
+            "accuracy": 0.0,
+            "grokking": false,
+            "seconds": 4.025287899999967,
+            "updates": 2400,
+            "config": {
+              "architecture": {
+                "width": 64,
+                "hidden": 128,
+                "heads": 4
+              },
+              "lr": 0.002,
+              "weight_decay": 0.5,
+              "steps": 2400,
+              "log_every": 40,
+              "founder_penalty": 1.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            }
+          },
+          "1": {
+            "accuracy": 0.22368420660495758,
+            "grokking": false,
+            "seconds": 4.481278100000054,
+            "updates": 2400,
+            "config": {
+              "architecture": {
+                "width": 64,
+                "hidden": 128,
+                "heads": 4
+              },
+              "lr": 0.002,
+              "weight_decay": 0.5,
+              "steps": 2400,
+              "log_every": 40,
+              "founder_penalty": 1.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.9984871928061021,
+            "target_minus_alternate": -8.837541580200195,
+            "target_minus_random": -7.366916656494141
+          },
+          "7": {
+            "accuracy": 0.21929824352264404,
+            "grokking": false,
+            "seconds": 4.538934500000323,
+            "updates": 2400,
+            "config": {
+              "architecture": {
+                "width": 64,
+                "hidden": 128,
+                "heads": 4
+              },
+              "lr": 0.002,
+              "weight_decay": 0.5,
+              "steps": 2400,
+              "log_every": 40,
+              "founder_penalty": 1.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.9985731422582778,
+            "target_minus_alternate": -5.722940444946289,
+            "target_minus_random": -4.86729621887207
+          },
+          "children": []
+        },
+        {
+          "None": {
+            "accuracy": 0.0,
+            "grokking": false,
+            "seconds": 1.6696353000006638,
+            "updates": 2400,
+            "config": {
+              "architecture": {
+                "width": 64,
+                "hidden": 128,
+                "heads": 4
+              },
+              "lr": 0.002,
+              "weight_decay": 0.5,
+              "steps": 2400,
+              "log_every": 40,
+              "founder_penalty": 1.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            }
+          },
+          "1": {
+            "accuracy": 0.2017543911933899,
+            "grokking": false,
+            "seconds": 1.8971596999981557,
+            "updates": 2400,
+            "config": {
+              "architecture": {
+                "width": 64,
+                "hidden": 128,
+                "heads": 4
+              },
+              "lr": 0.002,
+              "weight_decay": 0.5,
+              "steps": 2400,
+              "log_every": 40,
+              "founder_penalty": 1.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.9986374800116141,
+            "target_minus_alternate": -9.044633865356445,
+            "target_minus_random": 0.8804454803466797
+          },
+          "7": {
+            "accuracy": 0.22807016968727112,
+            "grokking": false,
+            "seconds": 1.9608346999993955,
+            "updates": 2400,
+            "config": {
+              "architecture": {
+                "width": 64,
+                "hidden": 128,
+                "heads": 4
+              },
+              "lr": 0.002,
+              "weight_decay": 0.5,
+              "steps": 2400,
+              "log_every": 40,
+              "founder_penalty": 1.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.9983385214754059,
+            "target_minus_alternate": -2.727278709411621,
+            "target_minus_random": -2.70693302154541
+          },
+          "children": []
+        }
+      ],
+      "passes": false
+    },
+    "grid2": {
+      "blocks": [
+        {
+          "None": {
+            "accuracy": 0.0,
+            "grokking": false,
+            "seconds": 3.9359541999983776,
+            "updates": 2400,
+            "config": {
+              "architecture": {
+                "width": 64,
+                "hidden": 128,
+                "heads": 4
+              },
+              "lr": 0.003,
+              "weight_decay": 2.0,
+              "steps": 2400,
+              "log_every": 40,
+              "founder_penalty": 1.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            }
+          },
+          "1": {
+            "accuracy": 0.9649122953414917,
+            "grokking": true,
+            "seconds": 4.31765390000146,
+            "updates": 2400,
+            "config": {
+              "architecture": {
+                "width": 64,
+                "hidden": 128,
+                "heads": 4
+              },
+              "lr": 0.003,
+              "weight_decay": 2.0,
+              "steps": 2400,
+              "log_every": 40,
+              "founder_penalty": 1.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.9814449396909706,
+            "target_minus_alternate": -1.8673501014709473,
+            "target_minus_random": 0.1411304473876953
+          },
+          "7": {
+            "accuracy": 0.3070175349712372,
+            "grokking": false,
+            "seconds": 3.3548440000013215,
+            "updates": 2400,
+            "config": {
+              "architecture": {
+                "width": 64,
+                "hidden": 128,
+                "heads": 4
+              },
+              "lr": 0.003,
+              "weight_decay": 2.0,
+              "steps": 2400,
+              "log_every": 40,
+              "founder_penalty": 1.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.986756414095424,
+            "target_minus_alternate": -3.6052517890930176,
+            "target_minus_random": -0.9315962791442871
+          },
+          "children": []
+        },
+        {
+          "None": {
+            "accuracy": 0.0,
+            "grokking": false,
+            "seconds": 1.6936223999982758,
+            "updates": 2400,
+            "config": {
+              "architecture": {
+                "width": 64,
+                "hidden": 128,
+                "heads": 4
+              },
+              "lr": 0.003,
+              "weight_decay": 2.0,
+              "steps": 2400,
+              "log_every": 40,
+              "founder_penalty": 1.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            }
+          },
+          "1": {
+            "accuracy": 0.7543859481811523,
+            "grokking": false,
+            "seconds": 1.9473409000020183,
+            "updates": 2400,
+            "config": {
+              "architecture": {
+                "width": 64,
+                "hidden": 128,
+                "heads": 4
+              },
+              "lr": 0.003,
+              "weight_decay": 2.0,
+              "steps": 2400,
+              "log_every": 40,
+              "founder_penalty": 1.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.9946086819721461,
+            "target_minus_alternate": -5.942087173461914,
+            "target_minus_random": 0.27134132385253906
+          },
+          "7": {
+            "accuracy": 0.42105263471603394,
+            "grokking": false,
+            "seconds": 1.9394032999989577,
+            "updates": 2400,
+            "config": {
+              "architecture": {
+                "width": 64,
+                "hidden": 128,
+                "heads": 4
+              },
+              "lr": 0.003,
+              "weight_decay": 2.0,
+              "steps": 2400,
+              "log_every": 40,
+              "founder_penalty": 1.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.9867469339108873,
+            "target_minus_alternate": -4.899123191833496,
+            "target_minus_random": -2.5343923568725586
+          },
+          "children": []
+        }
+      ],
+      "passes": false
+    }
+  },
+  "eligible": false
+}

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "study": "E1",
+  "cohort": "pilot_cyclic",
+  "rows": 40,
+  "path": "outputs/mechanistic/E1_pilot_cyclic.jsonl.gz",
+  "sha256": "00af531e3adac5dea01bb27874cf8e990fbbdd1cfbe75ae58b6fb23d48757caa",
+  "architectures": {
+    "transformer": 40
+  },
+  "seconds": 3.4105076999985613
+}

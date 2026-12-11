@@ -1,0 +1,27 @@
+{
+  "p": 127,
+  "roots": [
+    [
+      749139,
+      799147
+    ],
+    [
+      749161,
+      799181
+    ]
+  ],
+  "d": 96,
+  "activation": "relu",
+  "steps": 12000,
+  "lr": 0.003,
+  "wd": 0.1,
+  "packet_weight": 0.05,
+  "fraction": 0.8,
+  "generations": 1,
+  "device": "cuda",
+  "warm_fraction": 0,
+  "batch": 512,
+  "lr_schedule": "cosine_tail",
+  "purpose": "paired_founder_only_weight_decay_diagnostic",
+  "selection_sha256": "cec1363953547e9e57a26e4033c94ff1de5458ae143163d283475000bd0d2dc6"
+}

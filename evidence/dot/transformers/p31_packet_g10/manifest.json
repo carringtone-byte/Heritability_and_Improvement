@@ -1,0 +1,45 @@
+{
+  "roots": [
+    [
+      991021,
+      992021
+    ],
+    [
+      991027,
+      992027
+    ],
+    [
+      991031,
+      992031
+    ],
+    [
+      991039,
+      992039
+    ],
+    [
+      991051,
+      992051
+    ]
+  ],
+  "endpoints": [
+    3600,
+    9000
+  ],
+  "founder_steps": 2700,
+  "lr": 0.003,
+  "wd": 1.0,
+  "width": 96,
+  "frac": 0.72,
+  "doses": {
+    "none": 0.0,
+    "light": 0.05,
+    "heavy": 0.35
+  },
+  "device": "cuda",
+  "child_seed_offset": 19081,
+  "early_end": 3600,
+  "dose": 0.05,
+  "shuffle_offset": 773521,
+  "generations": 10,
+  "stride": 100001
+}

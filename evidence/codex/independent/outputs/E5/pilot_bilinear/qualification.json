@@ -1,0 +1,484 @@
+{
+  "criteria": {
+    "accuracy": 0.9,
+    "signed_spectrum": 0.2,
+    "loss_specificity": 0.02,
+    "founder_accuracy_gap": 0.05
+  },
+  "profiles": {
+    "grid0": {
+      "blocks": [
+        {
+          "None": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 2.137761199999659,
+            "updates": 400,
+            "config": {
+              "architecture": {
+                "kind": "bilinear"
+              },
+              "lr": 0.01,
+              "weight_decay": 0.15,
+              "steps": 400,
+              "log_every": 25,
+              "founder_penalty": 2.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            }
+          },
+          "1": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.20812200000000303,
+            "updates": 400,
+            "config": {
+              "architecture": {
+                "kind": "bilinear"
+              },
+              "lr": 0.01,
+              "weight_decay": 0.15,
+              "steps": 400,
+              "log_every": 25,
+              "founder_penalty": 2.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.6139352690162448,
+            "target_minus_alternate": 0.22395794093608856,
+            "target_minus_random": 0.2161521315574646
+          },
+          "7": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.1819296999965445,
+            "updates": 400,
+            "config": {
+              "architecture": {
+                "kind": "bilinear"
+              },
+              "lr": 0.01,
+              "weight_decay": 0.15,
+              "steps": 400,
+              "log_every": 25,
+              "founder_penalty": 2.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.6510134782224297,
+            "target_minus_alternate": 0.23290571570396423,
+            "target_minus_random": 0.21782366931438446
+          },
+          "children": [
+            {
+              "mode": 1,
+              "arm": "R",
+              "accuracy": 1.0,
+              "seconds": 0.28099329999895417
+            },
+            {
+              "mode": 7,
+              "arm": "R",
+              "accuracy": 1.0,
+              "seconds": 0.2071527000007336
+            },
+            {
+              "mode": 1,
+              "arm": "H",
+              "accuracy": 1.0,
+              "seconds": 0.18041209999864805
+            },
+            {
+              "mode": 7,
+              "arm": "H",
+              "accuracy": 1.0,
+              "seconds": 0.19005549999928917
+            },
+            {
+              "mode": null,
+              "arm": "N",
+              "accuracy": 1.0,
+              "seconds": 0.14714549999916926
+            }
+          ]
+        },
+        {
+          "None": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.1629802000024938,
+            "updates": 400,
+            "config": {
+              "architecture": {
+                "kind": "bilinear"
+              },
+              "lr": 0.01,
+              "weight_decay": 0.15,
+              "steps": 400,
+              "log_every": 25,
+              "founder_penalty": 2.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            }
+          },
+          "1": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.18498790000012377,
+            "updates": 400,
+            "config": {
+              "architecture": {
+                "kind": "bilinear"
+              },
+              "lr": 0.01,
+              "weight_decay": 0.15,
+              "steps": 400,
+              "log_every": 25,
+              "founder_penalty": 2.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.5842724777306184,
+            "target_minus_alternate": 0.1413436383008957,
+            "target_minus_random": 0.1270768940448761
+          },
+          "7": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.19640219999928377,
+            "updates": 400,
+            "config": {
+              "architecture": {
+                "kind": "bilinear"
+              },
+              "lr": 0.01,
+              "weight_decay": 0.15,
+              "steps": 400,
+              "log_every": 25,
+              "founder_penalty": 2.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.618379033712995,
+            "target_minus_alternate": 0.222967267036438,
+            "target_minus_random": 0.20319512486457825
+          },
+          "children": [
+            {
+              "mode": 1,
+              "arm": "R",
+              "accuracy": 1.0,
+              "seconds": 0.18574689999877592
+            },
+            {
+              "mode": 7,
+              "arm": "R",
+              "accuracy": 1.0,
+              "seconds": 0.17989329999909387
+            },
+            {
+              "mode": 1,
+              "arm": "H",
+              "accuracy": 1.0,
+              "seconds": 0.20524460000160616
+            },
+            {
+              "mode": 7,
+              "arm": "H",
+              "accuracy": 1.0,
+              "seconds": 0.1809845999996469
+            },
+            {
+              "mode": null,
+              "arm": "N",
+              "accuracy": 1.0,
+              "seconds": 0.14848559999882127
+            }
+          ]
+        }
+      ],
+      "passes": true
+    },
+    "grid1": {
+      "blocks": [
+        {
+          "None": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.24532860000181245,
+            "updates": 800,
+            "config": {
+              "architecture": {
+                "kind": "bilinear"
+              },
+              "lr": 0.01,
+              "weight_decay": 0.15,
+              "steps": 800,
+              "log_every": 25,
+              "founder_penalty": 5.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            }
+          },
+          "1": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.30703169999833335,
+            "updates": 800,
+            "config": {
+              "architecture": {
+                "kind": "bilinear"
+              },
+              "lr": 0.01,
+              "weight_decay": 0.15,
+              "steps": 800,
+              "log_every": 25,
+              "founder_penalty": 5.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.7020489391817839,
+            "target_minus_alternate": 0.23778468370437622,
+            "target_minus_random": 0.21083199977874756
+          },
+          "7": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.289167399998405,
+            "updates": 800,
+            "config": {
+              "architecture": {
+                "kind": "bilinear"
+              },
+              "lr": 0.01,
+              "weight_decay": 0.15,
+              "steps": 800,
+              "log_every": 25,
+              "founder_penalty": 5.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.7230342148612607,
+            "target_minus_alternate": 0.19963061809539795,
+            "target_minus_random": 0.21326589584350586
+          },
+          "children": []
+        },
+        {
+          "None": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.26953209999919636,
+            "updates": 800,
+            "config": {
+              "architecture": {
+                "kind": "bilinear"
+              },
+              "lr": 0.01,
+              "weight_decay": 0.15,
+              "steps": 800,
+              "log_every": 25,
+              "founder_penalty": 5.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            }
+          },
+          "1": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.32010989999980666,
+            "updates": 800,
+            "config": {
+              "architecture": {
+                "kind": "bilinear"
+              },
+              "lr": 0.01,
+              "weight_decay": 0.15,
+              "steps": 800,
+              "log_every": 25,
+              "founder_penalty": 5.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.6821008653783988,
+            "target_minus_alternate": 0.2747434973716736,
+            "target_minus_random": 0.2465369701385498
+          },
+          "7": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.3270420999979251,
+            "updates": 800,
+            "config": {
+              "architecture": {
+                "kind": "bilinear"
+              },
+              "lr": 0.01,
+              "weight_decay": 0.15,
+              "steps": 800,
+              "log_every": 25,
+              "founder_penalty": 5.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.7208776799247701,
+            "target_minus_alternate": 0.20113536715507507,
+            "target_minus_random": 0.2162613570690155
+          },
+          "children": []
+        }
+      ],
+      "passes": true
+    },
+    "grid2": {
+      "blocks": [
+        {
+          "None": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.24277239999719313,
+            "updates": 800,
+            "config": {
+              "architecture": {
+                "kind": "bilinear"
+              },
+              "lr": 0.01,
+              "weight_decay": 0.15,
+              "steps": 800,
+              "log_every": 25,
+              "founder_penalty": 10.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            }
+          },
+          "1": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.2990520000021206,
+            "updates": 800,
+            "config": {
+              "architecture": {
+                "kind": "bilinear"
+              },
+              "lr": 0.01,
+              "weight_decay": 0.15,
+              "steps": 800,
+              "log_every": 25,
+              "founder_penalty": 10.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.8673913497994266,
+            "target_minus_alternate": 0.6645973920822144,
+            "target_minus_random": 0.607482373714447
+          },
+          "7": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.31073689999902854,
+            "updates": 800,
+            "config": {
+              "architecture": {
+                "kind": "bilinear"
+              },
+              "lr": 0.01,
+              "weight_decay": 0.15,
+              "steps": 800,
+              "log_every": 25,
+              "founder_penalty": 10.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.8764142805080479,
+            "target_minus_alternate": 0.663385272026062,
+            "target_minus_random": 0.6191728115081787
+          },
+          "children": []
+        },
+        {
+          "None": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.2654297000008228,
+            "updates": 800,
+            "config": {
+              "architecture": {
+                "kind": "bilinear"
+              },
+              "lr": 0.01,
+              "weight_decay": 0.15,
+              "steps": 800,
+              "log_every": 25,
+              "founder_penalty": 10.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            }
+          },
+          "1": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.33051720000003115,
+            "updates": 800,
+            "config": {
+              "architecture": {
+                "kind": "bilinear"
+              },
+              "lr": 0.01,
+              "weight_decay": 0.15,
+              "steps": 800,
+              "log_every": 25,
+              "founder_penalty": 10.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.8798177435868677,
+            "target_minus_alternate": 0.670133650302887,
+            "target_minus_random": 0.5950777530670166
+          },
+          "7": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.2871231000026455,
+            "updates": 800,
+            "config": {
+              "architecture": {
+                "kind": "bilinear"
+              },
+              "lr": 0.01,
+              "weight_decay": 0.15,
+              "steps": 800,
+              "log_every": 25,
+              "founder_penalty": 10.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.8688768400101526,
+            "target_minus_alternate": 0.6647635102272034,
+            "target_minus_random": 0.5707959532737732
+          },
+          "children": []
+        }
+      ],
+      "passes": true
+    }
+  },
+  "eligible": true
+}

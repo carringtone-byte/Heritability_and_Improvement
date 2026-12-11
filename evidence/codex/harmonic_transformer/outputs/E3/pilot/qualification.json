@@ -1,0 +1,502 @@
+{
+  "criteria": {
+    "accuracy": 0.9,
+    "signed_spectrum": 0.2,
+    "loss_specificity": 0.02,
+    "founder_accuracy_gap": 0.05
+  },
+  "profiles": {
+    "grid0": {
+      "blocks": [
+        {
+          "None": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 2.6976496999996016,
+            "updates": 400,
+            "config": {
+              "architecture": {
+                "kind": "harmonic_transformer",
+                "attention_scale": 0.12
+              },
+              "lr": 0.012,
+              "weight_decay": 0.15,
+              "steps": 400,
+              "log_every": 25,
+              "founder_penalty": 2.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            }
+          },
+          "1": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.5568471000005957,
+            "updates": 400,
+            "config": {
+              "architecture": {
+                "kind": "harmonic_transformer",
+                "attention_scale": 0.12
+              },
+              "lr": 0.012,
+              "weight_decay": 0.15,
+              "steps": 400,
+              "log_every": 25,
+              "founder_penalty": 2.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.9872252717903127,
+            "target_minus_alternate": 2.520157632417977,
+            "target_minus_random": 2.4738123789429665
+          },
+          "7": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.4403283999999985,
+            "updates": 400,
+            "config": {
+              "architecture": {
+                "kind": "harmonic_transformer",
+                "attention_scale": 0.12
+              },
+              "lr": 0.012,
+              "weight_decay": 0.15,
+              "steps": 400,
+              "log_every": 25,
+              "founder_penalty": 2.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.9876669307687009,
+            "target_minus_alternate": 1.4284341596066952,
+            "target_minus_random": 0.7362707257270813
+          },
+          "children": [
+            {
+              "mode": 1,
+              "arm": "R",
+              "accuracy": 1.0,
+              "seconds": 0.530196599996998
+            },
+            {
+              "mode": 7,
+              "arm": "R",
+              "accuracy": 1.0,
+              "seconds": 0.4509579000005033
+            },
+            {
+              "mode": 1,
+              "arm": "H",
+              "accuracy": 1.0,
+              "seconds": 0.41518189999624155
+            },
+            {
+              "mode": 7,
+              "arm": "H",
+              "accuracy": 1.0,
+              "seconds": 0.4306150999982492
+            },
+            {
+              "mode": null,
+              "arm": "N",
+              "accuracy": 1.0,
+              "seconds": 0.3976667000024463
+            }
+          ]
+        },
+        {
+          "None": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.4134098000067752,
+            "updates": 400,
+            "config": {
+              "architecture": {
+                "kind": "harmonic_transformer",
+                "attention_scale": 0.12
+              },
+              "lr": 0.012,
+              "weight_decay": 0.15,
+              "steps": 400,
+              "log_every": 25,
+              "founder_penalty": 2.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            }
+          },
+          "1": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.44778429999860236,
+            "updates": 400,
+            "config": {
+              "architecture": {
+                "kind": "harmonic_transformer",
+                "attention_scale": 0.12
+              },
+              "lr": 0.012,
+              "weight_decay": 0.15,
+              "steps": 400,
+              "log_every": 25,
+              "founder_penalty": 2.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.9858128039329328,
+            "target_minus_alternate": 0.33019943069666624,
+            "target_minus_random": 0.28984516486525536
+          },
+          "7": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.4465991000033682,
+            "updates": 400,
+            "config": {
+              "architecture": {
+                "kind": "harmonic_transformer",
+                "attention_scale": 0.12
+              },
+              "lr": 0.012,
+              "weight_decay": 0.15,
+              "steps": 400,
+              "log_every": 25,
+              "founder_penalty": 2.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.9896756100406607,
+            "target_minus_alternate": 6.67377251572907,
+            "target_minus_random": 6.595977149903774
+          },
+          "children": [
+            {
+              "mode": 1,
+              "arm": "R",
+              "accuracy": 1.0,
+              "seconds": 0.45061310000164667
+            },
+            {
+              "mode": 7,
+              "arm": "R",
+              "accuracy": 1.0,
+              "seconds": 0.4337762999930419
+            },
+            {
+              "mode": 1,
+              "arm": "H",
+              "accuracy": 1.0,
+              "seconds": 0.4281286000041291
+            },
+            {
+              "mode": 7,
+              "arm": "H",
+              "accuracy": 1.0,
+              "seconds": 0.4349328999960562
+            },
+            {
+              "mode": null,
+              "arm": "N",
+              "accuracy": 1.0,
+              "seconds": 0.3951054999997723
+            }
+          ]
+        }
+      ],
+      "passes": true
+    },
+    "grid1": {
+      "blocks": [
+        {
+          "None": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.589688499996555,
+            "updates": 650,
+            "config": {
+              "architecture": {
+                "kind": "harmonic_transformer",
+                "attention_scale": 0.12
+              },
+              "lr": 0.018,
+              "weight_decay": 0.15,
+              "steps": 650,
+              "log_every": 25,
+              "founder_penalty": 5.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            }
+          },
+          "1": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.644471200001135,
+            "updates": 650,
+            "config": {
+              "architecture": {
+                "kind": "harmonic_transformer",
+                "attention_scale": 0.12
+              },
+              "lr": 0.018,
+              "weight_decay": 0.15,
+              "steps": 650,
+              "log_every": 25,
+              "founder_penalty": 5.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.9960169575418528,
+            "target_minus_alternate": 11.270912176929414,
+            "target_minus_random": 11.05842413008213
+          },
+          "7": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.6590406999966945,
+            "updates": 650,
+            "config": {
+              "architecture": {
+                "kind": "harmonic_transformer",
+                "attention_scale": 0.12
+              },
+              "lr": 0.018,
+              "weight_decay": 0.15,
+              "steps": 650,
+              "log_every": 25,
+              "founder_penalty": 5.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.9963218721058312,
+            "target_minus_alternate": 11.94281957950443,
+            "target_minus_random": 9.038198471069336
+          },
+          "children": []
+        },
+        {
+          "None": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.6040711999958148,
+            "updates": 650,
+            "config": {
+              "architecture": {
+                "kind": "harmonic_transformer",
+                "attention_scale": 0.12
+              },
+              "lr": 0.018,
+              "weight_decay": 0.15,
+              "steps": 650,
+              "log_every": 25,
+              "founder_penalty": 5.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            }
+          },
+          "1": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.6643218000026536,
+            "updates": 650,
+            "config": {
+              "architecture": {
+                "kind": "harmonic_transformer",
+                "attention_scale": 0.12
+              },
+              "lr": 0.018,
+              "weight_decay": 0.15,
+              "steps": 650,
+              "log_every": 25,
+              "founder_penalty": 5.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.9942061364624625,
+            "target_minus_alternate": 0.909290230832994,
+            "target_minus_random": 0.800881490111351
+          },
+          "7": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.658132000004116,
+            "updates": 650,
+            "config": {
+              "architecture": {
+                "kind": "harmonic_transformer",
+                "attention_scale": 0.12
+              },
+              "lr": 0.018,
+              "weight_decay": 0.15,
+              "steps": 650,
+              "log_every": 25,
+              "founder_penalty": 5.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.9939877827185265,
+            "target_minus_alternate": 0.8742769435048103,
+            "target_minus_random": 0.7789770662784576
+          },
+          "children": []
+        }
+      ],
+      "passes": true
+    },
+    "grid2": {
+      "blocks": [
+        {
+          "None": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.6029800999967847,
+            "updates": 650,
+            "config": {
+              "architecture": {
+                "kind": "harmonic_transformer",
+                "attention_scale": 0.3
+              },
+              "lr": 0.01,
+              "weight_decay": 0.2,
+              "steps": 650,
+              "log_every": 25,
+              "founder_penalty": 3.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            }
+          },
+          "1": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.6448176999983843,
+            "updates": 650,
+            "config": {
+              "architecture": {
+                "kind": "harmonic_transformer",
+                "attention_scale": 0.3
+              },
+              "lr": 0.01,
+              "weight_decay": 0.2,
+              "steps": 650,
+              "log_every": 25,
+              "founder_penalty": 3.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.991237317575734,
+            "target_minus_alternate": 7.430123535916209,
+            "target_minus_random": 7.2942021787166595
+          },
+          "7": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.66387979999854,
+            "updates": 650,
+            "config": {
+              "architecture": {
+                "kind": "harmonic_transformer",
+                "attention_scale": 0.3
+              },
+              "lr": 0.01,
+              "weight_decay": 0.2,
+              "steps": 650,
+              "log_every": 25,
+              "founder_penalty": 3.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.9912097223267001,
+            "target_minus_alternate": 7.0275487108156085,
+            "target_minus_random": 5.265857458114624
+          },
+          "children": []
+        },
+        {
+          "None": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.6444964999973308,
+            "updates": 650,
+            "config": {
+              "architecture": {
+                "kind": "harmonic_transformer",
+                "attention_scale": 0.3
+              },
+              "lr": 0.01,
+              "weight_decay": 0.2,
+              "steps": 650,
+              "log_every": 25,
+              "founder_penalty": 3.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            }
+          },
+          "1": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.7012017000015476,
+            "updates": 650,
+            "config": {
+              "architecture": {
+                "kind": "harmonic_transformer",
+                "attention_scale": 0.3
+              },
+              "lr": 0.01,
+              "weight_decay": 0.2,
+              "steps": 650,
+              "log_every": 25,
+              "founder_penalty": 3.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.9886855103526516,
+            "target_minus_alternate": 3.5752863213419914,
+            "target_minus_random": 3.5337323658168316
+          },
+          "7": {
+            "accuracy": 1.0,
+            "grokking": false,
+            "seconds": 0.6935525999942911,
+            "updates": 650,
+            "config": {
+              "architecture": {
+                "kind": "harmonic_transformer",
+                "attention_scale": 0.3
+              },
+              "lr": 0.01,
+              "weight_decay": 0.2,
+              "steps": 650,
+              "log_every": 25,
+              "founder_penalty": 3.0,
+              "temperature": 2.0,
+              "beta": 0.5,
+              "cuda_graph": true
+            },
+            "signed": 0.990439339375413,
+            "target_minus_alternate": 8.128373553045094,
+            "target_minus_random": 8.051567651331425
+          },
+          "children": []
+        }
+      ],
+      "passes": true
+    }
+  },
+  "eligible": true
+}

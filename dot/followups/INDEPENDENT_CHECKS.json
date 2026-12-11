@@ -1,0 +1,37 @@
+{
+  "order": {
+    "g8_raw_additive_residual": [
+      0.04689463178316752,
+      0.007491683959960938,
+      0.03940294782320659
+    ],
+    "verified_seed_blocks": 15
+  },
+  "parity": {
+    "g10_accuracy_by_split": {
+      "731290": {
+        "live": 0.425,
+        "static": 0.425,
+        "source_erased": 0.5
+      },
+      "731291": {
+        "live": 0.425,
+        "static": 0.55,
+        "source_erased": 0.5
+      },
+      "731292": {
+        "live": 0.525,
+        "static": 0.575,
+        "source_erased": 0.5
+      }
+    },
+    "verified_seed_blocks": 15,
+    "erased_twins_readout_max_delta": 1.1920928955078125e-07,
+    "exploratory_reference_subtracted_g10": {
+      "held": 0.48333333333333334,
+      "held_logits": 0.5166666666666667,
+      "packet": 1.0,
+      "triad": 0.75
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "study": "E6",
+  "cohort": "pilot_bilinear",
+  "rows": 40,
+  "path": "outputs/mechanistic/E6_pilot_bilinear.jsonl.gz",
+  "sha256": "3e33fe203fff4a6b87d8e2b03aa3eecd318ef70c09c14a1df6d262ae35a1465d",
+  "architectures": {
+    "bilinear": 40
+  },
+  "seconds": 4.098219999999856
+}

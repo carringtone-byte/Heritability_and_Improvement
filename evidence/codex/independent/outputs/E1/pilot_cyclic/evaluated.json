@@ -1,0 +1,8 @@
+{
+  "holdout": "validation",
+  "results_sha256": "28eb066b6e8073377adc43b4adeb8a10ee54551d01eeb7bdce094ffba6cce475",
+  "closed_sha256": "b6599396f734b725a1b3ff2f89affad9040064ef06a3002d666a66101c164ff3",
+  "python": "3.10.11",
+  "torch": "2.6.0+cu124",
+  "rows": 28
+}

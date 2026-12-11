@@ -1,0 +1,20 @@
+{
+  "p31_packet_g10": 410,
+  "e1_scale_p61_confirm": 69,
+  "e1_scale_p127_dev_half_indep": 18,
+  "e1_scale_p127_dev_split_wd": 18,
+  "p31_packet_timing": 70,
+  "p31_dose_duration": 85,
+  "e1_locked": 105,
+  "e1_mod31_hard_correction": 10,
+  "e2_sixhour_pilot": 312,
+  "e3_sixhour": 48,
+  "e5_sixhour_bank": 80,
+  "scaling_p31_matched_6k": 9,
+  "scaling_p61_matched_6k": 9,
+  "scaling_p127_dev_6k": 9,
+  "scaling_p251_dev_6k": 9,
+  "scaling_p251_dev_12k": 9,
+  "scaling_p499_dev_6k": 9,
+  "scaling_p997_dev_6k": 9
+}

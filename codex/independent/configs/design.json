@@ -1,0 +1,247 @@
+{
+  "architecture": {
+    "width": 64,
+    "hidden": 128,
+    "heads": 4
+  },
+  "lr": 0.003,
+  "weight_decay": 1.0,
+  "steps": 1600,
+  "log_every": 40,
+  "founder_penalty": 1.0,
+  "temperature": 2.0,
+  "beta": 0.5,
+  "cuda_graph": true,
+  "pilot_grid": [
+    {
+      "lr": 0.003,
+      "weight_decay": 1.0,
+      "steps": 1200
+    },
+    {
+      "lr": 0.002,
+      "weight_decay": 0.5,
+      "steps": 2400
+    },
+    {
+      "lr": 0.003,
+      "weight_decay": 2.0,
+      "steps": 2400
+    }
+  ],
+  "qualification": {
+    "accuracy": 0.9,
+    "signed_spectrum": 0.2,
+    "loss_specificity": 0.02,
+    "founder_accuracy_gap": 0.05
+  },
+  "thresholds": {
+    "spectral_sesoi": 0.1,
+    "causal_sesoi": 0.02,
+    "accuracy_noninferiority": 0.02
+  },
+  "studies": {
+    "E1": [
+      "R",
+      "H",
+      "S",
+      "N"
+    ],
+    "E2": [
+      "R",
+      "A",
+      "B",
+      "F",
+      "AF",
+      "N"
+    ],
+    "E3": [
+      "R",
+      "H",
+      "S",
+      "N",
+      "M1",
+      "M10",
+      "M20",
+      "Q2",
+      "Q4",
+      "Q8"
+    ],
+    "E4": [
+      "R",
+      "H",
+      "S",
+      "N",
+      "SWAP"
+    ],
+    "E5": [
+      "R",
+      "N",
+      "CAL",
+      "T4",
+      "EXPLICIT"
+    ],
+    "E6": [
+      "R",
+      "N",
+      "BRIDGE",
+      "BRIDGE_H",
+      "BRIDGE_S",
+      "BRIDGE_N"
+    ]
+  },
+  "pilot_recovery_grid": [
+    {
+      "lr": 0.003,
+      "weight_decay": 2.0,
+      "steps": 12000,
+      "log_every": 100
+    },
+    {
+      "lr": 0.003,
+      "weight_decay": 1.0,
+      "steps": 7500,
+      "log_every": 100,
+      "architecture": {
+        "width": 64,
+        "hidden": 128,
+        "heads": 4,
+        "activation": "square"
+      }
+    },
+    {
+      "lr": 0.003,
+      "weight_decay": 2.0,
+      "steps": 7500,
+      "log_every": 100,
+      "founder_penalty": 3.0,
+      "architecture": {
+        "width": 64,
+        "hidden": 128,
+        "heads": 4,
+        "activation": "square"
+      }
+    }
+  ],
+  "pilot_regularized_grid": [
+    {
+      "lr": 0.003,
+      "weight_decay": 0.2,
+      "l2": 0.0005,
+      "steps": 3500,
+      "log_every": 50,
+      "architecture": {
+        "width": 64,
+        "hidden": 128,
+        "heads": 4,
+        "activation": "square",
+        "init_scale": 0.25
+      }
+    },
+    {
+      "lr": 0.003,
+      "weight_decay": 0.2,
+      "l2": 0.002,
+      "steps": 3500,
+      "log_every": 50,
+      "architecture": {
+        "width": 64,
+        "hidden": 128,
+        "heads": 4,
+        "activation": "square",
+        "init_scale": 0.25
+      }
+    },
+    {
+      "lr": 0.003,
+      "weight_decay": 0.2,
+      "l2": 0.005,
+      "steps": 3500,
+      "log_every": 50,
+      "architecture": {
+        "width": 64,
+        "hidden": 128,
+        "heads": 4,
+        "activation": "square",
+        "init_scale": 0.25
+      }
+    }
+  ],
+  "pilot_cyclic_grid": [
+    {
+      "lr": 0.003,
+      "weight_decay": 1.0,
+      "steps": 1800,
+      "log_every": 25,
+      "architecture": {
+        "width": 48,
+        "hidden": 96,
+        "heads": 4,
+        "activation": "relu",
+        "cyclic_features": true
+      }
+    },
+    {
+      "lr": 0.003,
+      "weight_decay": 1.0,
+      "steps": 1800,
+      "log_every": 25,
+      "architecture": {
+        "width": 48,
+        "hidden": 96,
+        "heads": 4,
+        "activation": "square",
+        "cyclic_features": true
+      }
+    },
+    {
+      "lr": 0.003,
+      "weight_decay": 1.0,
+      "steps": 3000,
+      "log_every": 50,
+      "l2": 0.0005,
+      "architecture": {
+        "width": 48,
+        "hidden": 96,
+        "heads": 4,
+        "activation": "square",
+        "cyclic_features": true
+      }
+    }
+  ],
+  "pilot_bilinear_grid": [
+    {
+      "architecture": {
+        "kind": "bilinear"
+      },
+      "lr": 0.01,
+      "weight_decay": 0.15,
+      "steps": 400,
+      "log_every": 25,
+      "founder_penalty": 2.0,
+      "beta": 0.5
+    },
+    {
+      "architecture": {
+        "kind": "bilinear"
+      },
+      "lr": 0.01,
+      "weight_decay": 0.15,
+      "steps": 800,
+      "log_every": 25,
+      "founder_penalty": 5.0,
+      "beta": 0.5
+    },
+    {
+      "architecture": {
+        "kind": "bilinear"
+      },
+      "lr": 0.01,
+      "weight_decay": 0.15,
+      "steps": 800,
+      "log_every": 25,
+      "founder_penalty": 10.0,
+      "beta": 0.5
+    }
+  ]
+}

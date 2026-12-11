@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "study": "E3",
+  "cohort": "confirmation",
+  "rows": 1194,
+  "path": "outputs/mechanistic/E3_confirmation.jsonl.gz",
+  "sha256": "5ef3d07bc8084c93aac68cd541194089455eb145a006bf3867367346d5fe7e5a",
+  "architectures": {
+    "bilinear": 1194
+  },
+  "seconds": 121.17874089999896
+}

@@ -1,0 +1,639 @@
+{
+  "version": 1,
+  "rows": 4642,
+  "final_checkpoints": 4222,
+  "landmarks": 420,
+  "pair_order_zero_based": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      0,
+      8
+    ],
+    [
+      0,
+      9
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      0,
+      11
+    ],
+    [
+      0,
+      12
+    ],
+    [
+      0,
+      13
+    ],
+    [
+      0,
+      14
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      1,
+      11
+    ],
+    [
+      1,
+      12
+    ],
+    [
+      1,
+      13
+    ],
+    [
+      1,
+      14
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      2,
+      8
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      2,
+      11
+    ],
+    [
+      2,
+      12
+    ],
+    [
+      2,
+      13
+    ],
+    [
+      2,
+      14
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      3,
+      9
+    ],
+    [
+      3,
+      10
+    ],
+    [
+      3,
+      11
+    ],
+    [
+      3,
+      12
+    ],
+    [
+      3,
+      13
+    ],
+    [
+      3,
+      14
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      4,
+      10
+    ],
+    [
+      4,
+      11
+    ],
+    [
+      4,
+      12
+    ],
+    [
+      4,
+      13
+    ],
+    [
+      4,
+      14
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      5,
+      11
+    ],
+    [
+      5,
+      12
+    ],
+    [
+      5,
+      13
+    ],
+    [
+      5,
+      14
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      6,
+      11
+    ],
+    [
+      6,
+      12
+    ],
+    [
+      6,
+      13
+    ],
+    [
+      6,
+      14
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      7,
+      10
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      7,
+      12
+    ],
+    [
+      7,
+      13
+    ],
+    [
+      7,
+      14
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      8,
+      10
+    ],
+    [
+      8,
+      11
+    ],
+    [
+      8,
+      12
+    ],
+    [
+      8,
+      13
+    ],
+    [
+      8,
+      14
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      9,
+      11
+    ],
+    [
+      9,
+      12
+    ],
+    [
+      9,
+      13
+    ],
+    [
+      9,
+      14
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      10,
+      12
+    ],
+    [
+      10,
+      13
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      11,
+      13
+    ],
+    [
+      11,
+      14
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      12,
+      14
+    ],
+    [
+      13,
+      14
+    ]
+  ],
+  "score_order": [
+    "accuracy",
+    "cross_entropy_nats",
+    "correct_centered_logit"
+  ],
+  "shards": [
+    {
+      "version": 1,
+      "study": "E1",
+      "cohort": "confirmation",
+      "rows": 620,
+      "path": "outputs/mechanistic/E1_confirmation.jsonl.gz",
+      "sha256": "e410f187b5ebdc486235ab4325d3ace51bcd10b6a586e713d684e0c907a192c8",
+      "architectures": {
+        "bilinear": 620
+      },
+      "seconds": 51.95541310000044
+    },
+    {
+      "version": 1,
+      "study": "E1",
+      "cohort": "pilot",
+      "rows": 40,
+      "path": "outputs/mechanistic/E1_pilot.jsonl.gz",
+      "sha256": "beae85a313533d98c39b1d47dd657a0d0ab1abf8ab0e4e08c1a1d807f90583d6",
+      "architectures": {
+        "transformer": 40
+      },
+      "seconds": 3.4819089000011445
+    },
+    {
+      "version": 1,
+      "study": "E1",
+      "cohort": "pilot_bilinear",
+      "rows": 40,
+      "path": "outputs/mechanistic/E1_pilot_bilinear.jsonl.gz",
+      "sha256": "367754595bcc3a4e6f5e9a54f6f042abb18075ddb1de9dc99472bb41d2ca803f",
+      "architectures": {
+        "bilinear": 40
+      },
+      "seconds": 3.348554200001672
+    },
+    {
+      "version": 1,
+      "study": "E1",
+      "cohort": "pilot_cyclic",
+      "rows": 40,
+      "path": "outputs/mechanistic/E1_pilot_cyclic.jsonl.gz",
+      "sha256": "00af531e3adac5dea01bb27874cf8e990fbbdd1cfbe75ae58b6fb23d48757caa",
+      "architectures": {
+        "transformer": 40
+      },
+      "seconds": 3.4105076999985613
+    },
+    {
+      "version": 1,
+      "study": "E1",
+      "cohort": "pilot_recovery",
+      "rows": 40,
+      "path": "outputs/mechanistic/E1_pilot_recovery.jsonl.gz",
+      "sha256": "20967c9d11e8764d010255fd05f035513bab43188451e2efdc3fcb46e93bbcb5",
+      "architectures": {
+        "transformer": 40
+      },
+      "seconds": 3.5374207999993814
+    },
+    {
+      "version": 1,
+      "study": "E1",
+      "cohort": "pilot_regularized",
+      "rows": 40,
+      "path": "outputs/mechanistic/E1_pilot_regularized.jsonl.gz",
+      "sha256": "c3d91a96b53affbe997099874ac3d32ca05eed0038b4ace5bbdb2afd6d391b37",
+      "architectures": {
+        "transformer": 40
+      },
+      "seconds": 3.5215874000023177
+    },
+    {
+      "version": 1,
+      "study": "E2",
+      "cohort": "confirmation",
+      "rows": 786,
+      "path": "outputs/mechanistic/E2_confirmation.jsonl.gz",
+      "sha256": "1a8f951a43aac6cb919379f886c2004dcade683ec5f13fbdc047759e58c75c89",
+      "architectures": {
+        "bilinear": 786
+      },
+      "seconds": 90.48280929999964
+    },
+    {
+      "version": 1,
+      "study": "E2",
+      "cohort": "pilot",
+      "rows": 40,
+      "path": "outputs/mechanistic/E2_pilot.jsonl.gz",
+      "sha256": "0bacda753acf119cf95f39686eab34e208bf3eb8018ce4eca800c87a12c1bf15",
+      "architectures": {
+        "transformer": 40
+      },
+      "seconds": 4.241868999997678
+    },
+    {
+      "version": 1,
+      "study": "E2",
+      "cohort": "pilot_bilinear",
+      "rows": 40,
+      "path": "outputs/mechanistic/E2_pilot_bilinear.jsonl.gz",
+      "sha256": "15df4de8e717c0750ec56de2658de1812f9204426728895b4b97262cb29161dd",
+      "architectures": {
+        "bilinear": 40
+      },
+      "seconds": 4.323139700001775
+    },
+    {
+      "version": 1,
+      "study": "E3",
+      "cohort": "confirmation",
+      "rows": 1194,
+      "path": "outputs/mechanistic/E3_confirmation.jsonl.gz",
+      "sha256": "5ef3d07bc8084c93aac68cd541194089455eb145a006bf3867367346d5fe7e5a",
+      "architectures": {
+        "bilinear": 1194
+      },
+      "seconds": 121.17874089999896
+    },
+    {
+      "version": 1,
+      "study": "E3",
+      "cohort": "pilot_bilinear",
+      "rows": 40,
+      "path": "outputs/mechanistic/E3_pilot_bilinear.jsonl.gz",
+      "sha256": "c60e2298c5a28c130112f7c0383c27171d4cface5f5fd6d98f9584fb23ae8c95",
+      "architectures": {
+        "bilinear": 40
+      },
+      "seconds": 3.9078980999984196
+    },
+    {
+      "version": 1,
+      "study": "E4",
+      "cohort": "confirmation",
+      "rows": 486,
+      "path": "outputs/mechanistic/E4_confirmation.jsonl.gz",
+      "sha256": "9a1d3df0bb756f98a455fd60b711dd9f20ec9d4791ffe20bf591a51d6de2e9a8",
+      "architectures": {
+        "bilinear": 486
+      },
+      "seconds": 46.2393708999989
+    },
+    {
+      "version": 1,
+      "study": "E4",
+      "cohort": "pilot_bilinear",
+      "rows": 40,
+      "path": "outputs/mechanistic/E4_pilot_bilinear.jsonl.gz",
+      "sha256": "699ad2302d28aac098267fb9b282a938ca2549037eeff0039448efe8ca8f9517",
+      "architectures": {
+        "bilinear": 40
+      },
+      "seconds": 4.044309599998087
+    },
+    {
+      "version": 1,
+      "study": "E5",
+      "cohort": "confirmation",
+      "rows": 594,
+      "path": "outputs/mechanistic/E5_confirmation.jsonl.gz",
+      "sha256": "1f0efa11e984f63bcd8277b9f076f0911de1bf9e2e369e222f088aa168730f0d",
+      "architectures": {
+        "bilinear": 594
+      },
+      "seconds": 60.94145220000064
+    },
+    {
+      "version": 1,
+      "study": "E5",
+      "cohort": "pilot_bilinear",
+      "rows": 40,
+      "path": "outputs/mechanistic/E5_pilot_bilinear.jsonl.gz",
+      "sha256": "e715f3a0f96c8fb714c927c37f91028b343cbc720e550a766375539680cb8390",
+      "architectures": {
+        "bilinear": 40
+      },
+      "seconds": 3.989215300000069
+    },
+    {
+      "version": 1,
+      "study": "E6",
+      "cohort": "confirmation",
+      "rows": 522,
+      "path": "outputs/mechanistic/E6_confirmation.jsonl.gz",
+      "sha256": "6053ae5b4d361db689308436fbb4f1d3293ec89825671bb99521ef6148bb24fe",
+      "architectures": {
+        "bilinear": 522
+      },
+      "seconds": 52.55075950000173
+    },
+    {
+      "version": 1,
+      "study": "E6",
+      "cohort": "pilot_bilinear",
+      "rows": 40,
+      "path": "outputs/mechanistic/E6_pilot_bilinear.jsonl.gz",
+      "sha256": "3e33fe203fff4a6b87d8e2b03aa3eecd318ef70c09c14a1df6d262ae35a1465d",
+      "architectures": {
+        "bilinear": 40
+      },
+      "seconds": 4.098219999999856
+    }
+  ]
+}

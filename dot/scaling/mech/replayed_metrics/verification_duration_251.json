@@ -1,0 +1,9 @@
+{
+  "rows": 60,
+  "max_abs_diff": {
+    "accuracy": 0.0,
+    "ce": 0.0,
+    "causal": 0.0,
+    "held_moment": 0.0
+  }
+}
