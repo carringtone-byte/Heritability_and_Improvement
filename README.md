@@ -11,7 +11,7 @@ Reproducibility snapshot for the modular-addition heritability study. The Codex 
 
 ## Quick start
 
-From a fresh Git clone, verify the source snapshot and rebuild three headline results with Python alone:
+**To rerun model training and causal tests, start with [the experiment runbook](REPRODUCE.md#train-and-evaluate-the-experiments).** From a fresh Git clone, verify the source snapshot and rebuild three headline results with Python alone:
 
 ```sh
 python reproduce.py verify
@@ -29,7 +29,7 @@ python reproduce.py all
 python reproduce.py figures
 ```
 
-`all` combines integrity, archived metrics, and the portable smoke suite. The smoke suite generates 18 fresh decoder checkpoints in temporary storage. It does not rerun a historical benchmark or open a historical test split. `figures` writes a new G10 comparison PNG and its underlying CSV to `.local/reproduced/`.
+`all` combines integrity, archived metrics, and the portable smoke suite. The smoke suite trains and audits fresh sentence and numeric fixtures (18 and 46 checkpoint paths) in temporary storage. It does not rerun a historical benchmark or open a historical test split. `figures` writes a new G10 comparison PNG and its underlying CSV to `.local/reproduced/`.
 
 [REPRODUCE.md](REPRODUCE.md) gives the replay commands and distinguishes new training from historical checkpoint verification. [VALIDATION.md](VALIDATION.md) records what actually ran. A Windows/Linux [GitHub Actions workflow](.github/workflows/reproducibility.yml) is included for when the repository is hosted.
 

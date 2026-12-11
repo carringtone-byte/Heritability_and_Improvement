@@ -1,11 +1,23 @@
-# Snapshot validation
+# Reproduction validation
 
-Verified on Windows with Python 3.10 and PyTorch 2.6.0+cu124. The decoder smoke used CPU.
+Verified on Windows with CPython 3.10.11, PyTorch 2.6.0+cu124 and matching versions of all 33 pinned non-Torch dependencies. Historical checkpoint scoring and the smoke fixtures ran on CPU. GitHub Actions is configured for Windows and Ubuntu, but has not run; a fresh CPU-wheel installation could not be checked on the local network.
 
-- Source ledger: 1,035 byte-level SHA-256 matches.
-- Archived table reproduction: sentence transport G10 95.30%, 8/10 strong; numeric early-live G10 98.71%, 0/10 joint; shifted G12 97.5% wrong rule, 2.3% native true, 95.7% phase-corrected true.
-- Codex independent: 22 passed; one CUDA graph/eager regression excluded by the portable command.
-- Codex harmonic Transformer: 25 passed; one CUDA graph/eager regression excluded by the same command.
-- Dot numeric: 6 passed. Dot Transformer: 7 passed.
-- Decoder: 18 temporary checkpoints trained, audited and scored.
-- No full historical retraining, raw-weight replay, or publication was done.
+## Scientific replay from original weights
+
+The source archives were verified before copying. No original file or stored held-out score was modified. Replay computed new predictions and interventions in isolated run directories; it did not just reformat the original tables.
+
+| Experiment | Audited checkpoints | Recomputed records | Comparison |
+|---|---:|---:|---|
+| Mod-31 sentence decoder G0–G10 | 410 | 820 (two wording groups) | 0 outside tolerance across 12 metrics |
+| Mod-31 numeric Transformer G0–G10 | 790 | 410 held-out endpoints | 0 outside tolerance across 12 metrics |
+| Mod-31 decoder phase repair | 60 | 120 validation intervention rows | 0 outside tolerance across 9 fields |
+
+Separately, the archive verifier matched 1,355 checkpoint hashes across the sentence, numeric, dose-duration and packet-timing runs. A matching manifest with missing weights was rejected. Neither test certifies a new training replicate.
+
+## Clean checkout checks
+
+- Detached from the originals using a self-contained Git bundle; all 1,035 imported files matched their recorded SHA-256.
+- Regenerated the three headline comparisons without loading Python site packages.
+- Codex independent: 22 passed; Codex harmonic: 25 passed. One inherited CUDA graph/eager regression excluded per track in the portable suite. Dot numeric: 6 passed; Dot Transformer: 7 passed.
+- Two runs of the G10 figure and source CSV were byte-identical in the same environment.
+- No full G0–G10 retraining or paper-scale sweep was performed for this repository pass.

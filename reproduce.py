@@ -6,7 +6,6 @@ import hashlib
 import json
 import os
 from pathlib import Path
-import shutil
 import subprocess
 import sys
 import tempfile
@@ -61,16 +60,14 @@ def smoke() -> None:
         tr = ROOT / "dot" / "transformers"
         run(tr, "-m", "unittest", "test_transformer_replication", "test_transformer_e1_scale",
             "test_transformer_e2_candidate", "test_transformer_e2_recipes")
-        t = Path(p) / "decoder"
-        t.mkdir()
-        for file in tr.glob("*.py"):
-            shutil.copyfile(file, t / file.name)
-        for stage in ("train", "audit", "score"):
-            run(t, "transformer_p31_sentence_decoder.py", stage, "--smoke")
-        out = t / "transformer_runs" / "p31_sentence_decoder_v4_smoke"
-        assert len(list(out.rglob("*.pt"))) == 18
-        assert len(json.loads((out / "heldout.json").read_text())["rows"]) == 18
-        print("Decoder smoke: 18 generated, audited and scored endpoints. No research-test data was opened.")
+        for track, paths, scores in (("sentence", 18, 18), ("numeric", 46, 26)):
+            out = Path(p) / track
+            run(ROOT, "reproduce_experiment.py", track, "smoke", "--out", str(out))
+            assert len(list(out.rglob("*.pt"))) == paths
+            assert len(json.loads((out / "heldout.json").read_text())["rows"]) == scores
+            print(f"{track}: {paths} fresh checkpoint paths and {scores} fixture scores.")
+        print("No historical test data was opened.")
+
 
 
 

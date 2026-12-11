@@ -9,6 +9,49 @@
 
 5. **Fresh comparison figure:** run `python reproduce.py figures` in the CPU environment. The output uses original per-lineage tables, no trained weights. The CSV includes all four arms of each experiment, sample sizes, exact point estimates and 95% percentile intervals. Bootstrap draws resample the five independent roots, keeping the two modes within each root together (all 5^5 ordered resamples). These are descriptive intervals for each arm, not intervals for a difference between studies. The numeric joint and sentence strong certificates are defined separately and should not be treated as interchangeable.
 
+## Train and evaluate the experiments
+
+These commands are for new measurements, not rebuilding figures from existing tables. A Git checkout suffices: modular data and split orbits are generated from the frozen seeds. No private dataset or original weight archive is needed for a full retrain. Use the CUDA environment for realistic runtimes, and keep `.local/runs` outside version control.
+
+```sh
+# Full sentence G0-G10: all 5 roots, 2 modes, 4 arms and 3,300 steps per fit.
+python reproduce_experiment.py sentence train --device cuda --out .local/runs/sentence
+python reproduce_experiment.py sentence audit --out .local/runs/sentence
+python reproduce_experiment.py sentence score --out .local/runs/sentence
+
+# Full numeric packet G0-G10: the frozen 5 roots, modes, four arms and timing.
+python reproduce_experiment.py numeric train --device cuda --out .local/runs/numeric
+python reproduce_experiment.py numeric audit --out .local/runs/numeric
+python reproduce_experiment.py numeric score --out .local/runs/numeric
+
+# Validation-only phase counterfactuals from the audited new sentence run.
+python reproduce_phase.py train --source .local/runs/sentence --out .local/runs/phase
+```
+
+The sentence run saves 410 checkpoints; the numeric run saves 790 paths including shared-prefix fits. Score can run only after audit, and cannot overwrite held-out scores. A training interruption can resume only with the same run directory and matching source, runtime and protocol. Outputs record source commit, code digest and Python/PyTorch/device details, plus an audit ledger, raw held-out records and a per-metric comparison against the original results. The numeric run also regenerates paired summaries. New training is expected to vary with hardware and libraries. The phase command trains the matched G10 branches and their G11/G12 descendants, then repeats the causal interventions on validation data. It can fail inherited checks if the new parent models do not preserve the target mode; do not silently substitute another parent.
+
+For a shorter scientific-budget check (not the full scientific claim):
+
+```sh
+python reproduce_experiment.py sentence pilot --device cuda --out .local/runs/sentence-dev
+```
+
+This fits six fresh models on the original disjoint development root at 3,300 steps each, follows both modes through G2, and audits the checkpoint ancestry. Metrics come from validation in each checkpoint's history; the command does not open held-out data. Use `python reproduce.py smoke` for much cheaper CPU plumbing tests rather than as evidence for a scientific claim.
+
+### Recompute evaluations from the actual archived models
+
+These commands do **new inference**, not just reading tables. They verify source checkpoint hashes, write only to a separate output, and compare the actual per-lineage causal metrics and control outcomes. They require the external source weights. Scratch storage is approximately 100 MB for sentence, 1.2 GB for numeric, and tens of MB for phase. Do not use an output under the archive directory.
+
+```sh
+python reproduce_experiment.py sentence replay --archive "/path/to/p31_sentence_decoder_v4" --out .local/replay/sentence
+python reproduce_experiment.py numeric replay --archive "/path/to/p31_packet_g10" --out .local/replay/numeric
+python reproduce_phase.py replay --source "/path/to/transformer_full_interp/decoder" --out .local/replay/phase
+```
+
+The first two replay the frozen native audits and rerun the scorer on a fresh copy; categorical gates and count-based proportions must agree, continuous Fourier/phase metrics may differ by up to 0.0003. The sentence replay uses CPU; only scratch device metadata is adapted, not model bytes. The phase replay reads only validation, including the native, inverse and reverse controls. A mismatch is reported as a nonzero exit, not overwritten or averaged away.
+
+The rest of the research program is indexed by track in [README.md](README.md). The original Codex commands for pilot → qualification → freeze → confirmatory train → sealed score are linked below; the new top-level runners do not claim to rerun those or the full scaling ladder. Preserve checkpoints and source hashes on separate storage if distributing the historical replays.
+
 ### Claim-to-evidence map
 
 | Claim | Inputs under `evidence/dot/transformers/` | What the command checks |
@@ -47,19 +90,6 @@ Run commands from the appropriate track directory, not the combined repository r
 ## Dot tracks
 
 Use the original cwd convention for Python scripts so relative import and evidence paths resolve. The bilinear and updater work are documented in [Dot protocols](dot/PROTOCOL.md) and [rsi3](dot/rsi3/README.md). The [Transformer ladder](dot/transformers/TRANSFORMER_REPLICATION_PLAN.md), [packet timing](dot/transformers/TRANSFORMER_P31_PACKET_TIMING_PROTOCOL.md), [G10 packet](dot/transformers/TRANSFORMER_P31_PACKET_G10_PROTOCOL.md) and [sentence decoder](dot/transformers/TRANSFORMER_P31_SENTENCE_PROTOCOL.md) define the experiments. Historical PowerShell files are preserved as provenance and may contain machine-specific Python paths or old session assumptions. Use the selected environment's Python directly for a new replay; some legacy report or analysis scripts expect full run directories, not the selected evidence here.
-
-### Sentence decoder
-
-From dot/transformers in a fresh CUDA-capable working copy, the full experiment is:
-
-~~~text
-python transformer_p31_sentence_decoder.py train
-python transformer_p31_sentence_decoder.py audit
-python transformer_p31_sentence_decoder.py score
-python report_transformer_p31_sentence_decoder.py
-~~~
-
-This runs the frozen mod-31 G0–G10 experiment, not a large-modulus sweep. Audit must pass before the one-time score; the old score file must not be overwritten. The first three commands accept --smoke for the CPU fixture; reproduce.py handles that fixture safely in temporary storage.
 
 ### Results and model checkpoints
 
