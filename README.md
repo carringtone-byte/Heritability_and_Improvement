@@ -11,21 +11,27 @@ Reproducibility snapshot for the modular-addition heritability study. The Codex 
 
 ## Quick start
 
-The verified environment is Python 3.10 with PyTorch 2.6.0. Install a CPU or CUDA PyTorch wheel first, then the other pinned dependencies. A CPU wheel is enough for the quick checks below. CUDA was used for the historical long fits. See the [PyTorch 2.6 installation matrix](https://pytorch.org/get-started/previous-versions/#v260) for platform-specific wheels.
+From a fresh Git clone, verify the source snapshot and rebuild three headline results with Python alone:
 
-~~~text
-python -m pip install -r requirements.txt
+```sh
 python reproduce.py verify
 python reproduce.py results
-python reproduce.py smoke
-~~~
+```
 
-If you do not yet have PyTorch, one CPU example for Windows or Linux is:
-~~~text
-python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
-~~~
+For the full quick check, use CPython 3.10 x86-64 (Windows or Linux). Set up a clean CPU environment:
 
-The results command recomputes three headline comparisons from archived metric tables, without model weights. The smoke command is a plumbing check, not a new scientific result. It runs the two Codex test suites in separate processes, Dot unit checks and a fresh 18-checkpoint decoder train → audit → score in a temporary directory. It does not open a historical sealed split or require downloaded weights.
+```sh
+python -m venv .venv
+# Activate: .venv\Scripts\Activate.ps1 (PowerShell) or source .venv/bin/activate (Linux)
+python -m pip install -r requirements-cpu.txt
+python -m pip check
+python reproduce.py all
+python reproduce.py figures
+```
+
+`all` combines integrity, archived metrics, and the portable smoke suite. The smoke suite generates 18 fresh decoder checkpoints in temporary storage. It does not rerun a historical benchmark or open a historical test split. `figures` writes a new G10 comparison PNG and its underlying CSV to `.local/reproduced/`.
+
+[REPRODUCE.md](REPRODUCE.md) gives the replay commands and distinguishes new training from historical checkpoint verification. [VALIDATION.md](VALIDATION.md) records what actually ran. A Windows/Linux [GitHub Actions workflow](.github/workflows/reproducibility.yml) is included for when the repository is hosted.
 
 ## Read or replay
 

@@ -1,0 +1,6 @@
+# Reproduction environment, CPython 3.10 x64 (Windows and Linux).
+# Use the PyPI dependency index and the official CPU PyTorch wheel index.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.6.0+cpu
+-r requirements.txt
+-c constraints-cpu.txt

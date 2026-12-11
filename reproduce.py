@@ -11,9 +11,14 @@ import subprocess
 import sys
 import tempfile
 
+if not __debug__:
+    raise SystemExit("Do not use python -O: validation and experiment assertions must remain enabled.")
+
 ROOT = Path(__file__).resolve().parent
 PY = sys.executable
-ENV = dict(os.environ, PYTHONDONTWRITEBYTECODE="1", PYTEST_DISABLE_PLUGIN_AUTOLOAD="1", OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1", MKL_NUM_THREADS="1")
+ENV = dict(os.environ, PYTHONDONTWRITEBYTECODE="1", PYTEST_DISABLE_PLUGIN_AUTOLOAD="1", OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1", MKL_NUM_THREADS="1", PYTHONHASHSEED="0", PYTHONUTF8="1")
+ENV.pop("PYTHONPATH", None)
+ENV.pop("PYTHONHOME", None)
 
 
 def run(track: Path, *args: str) -> None:
@@ -103,9 +108,15 @@ def results() -> None:
 
 
 
-if __name__ == "__main__":
+def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("task", choices=("verify", "results", "smoke", "all"), default="all", nargs="?")
+    parser.add_argument("task", choices=("verify", "results", "smoke", "all", "figures", "checkpoints"),
+                        default="all", nargs="?")
+    parser.add_argument("--output", type=Path, default=ROOT / ".local" / "reproduced",
+                        help="Destination for figures and their companion CSV")
+    parser.add_argument("--archive", type=Path, help="External directory holding original weights and manifest")
+    parser.add_argument("--run", default="p31_sentence_decoder_v4",
+                        help="Archive ID; see REPRODUCE.md for supported runs")
     args = parser.parse_args()
     if args.task in {"verify", "all"}:
         verify()
@@ -113,3 +124,18 @@ if __name__ == "__main__":
         results()
     if args.task in {"smoke", "all"}:
         smoke()
+    if args.task == "figures":
+        from repro_evidence import figures
+        figures(args.output)
+    if args.task == "checkpoints":
+        from repro_evidence import ARCHIVES, checkpoints
+        if args.archive is None or args.run not in ARCHIVES:
+            parser.error("checkpoints needs --archive and a known --run: " + ", ".join(ARCHIVES))
+        try:
+            checkpoints(args.run, args.archive)
+        except OSError as e:
+            parser.exit(1, f"{e}\n")
+
+
+if __name__ == "__main__":
+    main()
