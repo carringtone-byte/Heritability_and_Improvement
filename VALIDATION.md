@@ -8,8 +8,8 @@ The source archives were verified before copying. No original file or stored hel
 
 | Experiment | Audited checkpoints | Recomputed records | Comparison |
 |---|---:|---:|---|
-| Mod-31 sentence decoder G0Ã¢â‚¬â€œG10 | 410 | 820 (two wording groups) | Numerically exact match across 12 metrics |
-| Mod-31 numeric Transformer G0Ã¢â‚¬â€œG10 | 790 | 410 held-out endpoints | Numerically exact match across 12 metrics |
+| Mod-31 sentence decoder G0ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“G10 | 410 | 820 (two wording groups) | Numerically exact match across 12 metrics |
+| Mod-31 numeric Transformer G0ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“G10 | 790 | 410 held-out endpoints | Numerically exact match across 12 metrics |
 | Mod-31 decoder phase intervention | 60 | 120 repair rows and 40 persistence rows (validation) | 0 differences; G12 wrong-rule accuracy 97.5% |
 
 Separately, the archive verifier matched 1,355 checkpoint hashes across the sentence, numeric, dose-duration and packet-timing runs. A matching manifest with missing weights was rejected. Neither test certifies a new training replicate.
@@ -23,5 +23,6 @@ The shorter sentence pilot was retrained from random initialization on the RTX 2
 - Detached from the originals using a self-contained Git bundle; all 1,035 imported files matched their recorded SHA-256.
 - Regenerated the three headline comparisons without loading Python site packages.
 - Codex independent: 22 passed; Codex harmonic: 25 passed. One inherited CUDA graph/eager regression excluded per track in the portable suite. Dot numeric: 6 passed; Dot Transformer: 7 passed.
+- The clean-clone experiment runner trained and audited 18 sentence and 46 numeric fixture checkpoint paths, then produced 18 and 26 fixture scores respectively. Both runners rejected scoring before audit and rejected a second score.
 - Two runs of the G10 figure and source CSV were byte-identical in the same environment.
-- No full G0Ã¢â‚¬â€œG10 retraining or paper-scale sweep was performed for this repository pass.
+- No full G0ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“G10 retraining or paper-scale sweep was performed for this repository pass.
