@@ -48,9 +48,9 @@ python reproduce_experiment.py numeric replay --archive "/path/to/p31_packet_g10
 python reproduce_phase.py replay --source "/path/to/transformer_full_interp/decoder" --out .local/replay/phase
 ```
 
-The first two replay the frozen native audits and rerun the scorer on a fresh copy; categorical gates and count-based proportions must agree, continuous Fourier/phase metrics may differ by up to 0.0003. The sentence replay uses CPU; only scratch device metadata is adapted, not model bytes. The phase replay reads only validation, including the native, inverse and reverse controls. A mismatch is reported as a nonzero exit, not overwritten or averaged away.
+The first two replay the frozen native audits and rerun the scorer on a fresh copy; categorical gates and count-based proportions must agree, continuous Fourier/phase metrics may differ by up to 0.0003. The sentence replay uses CPU; only scratch device metadata is adapted, not model bytes. The phase replay reads only validation and recomputes both wrong-rule persistence (40 rows) and the native, inverse and reverse repair controls (120 rows). A mismatch is reported as a nonzero exit, not overwritten or averaged away.
 
-The rest of the research program is indexed by track in [README.md](README.md). The original Codex commands for pilot → qualification → freeze → confirmatory train → sealed score are linked below; the new top-level runners do not claim to rerun those or the full scaling ladder. Preserve checkpoints and source hashes on separate storage if distributing the historical replays.
+The rest of the research program is indexed by track in [README.md](README.md). The original Codex commands for pilot â†’ qualification â†’ freeze â†’ confirmatory train â†’ sealed score are linked below; the new top-level runners do not claim to rerun those or the full scaling ladder. Preserve checkpoints and source hashes on separate storage if distributing the historical replays.
 
 ### Claim-to-evidence map
 

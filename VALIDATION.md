@@ -8,9 +8,9 @@ The source archives were verified before copying. No original file or stored hel
 
 | Experiment | Audited checkpoints | Recomputed records | Comparison |
 |---|---:|---:|---|
-| Mod-31 sentence decoder G0–G10 | 410 | 820 (two wording groups) | 0 outside tolerance across 12 metrics |
-| Mod-31 numeric Transformer G0–G10 | 790 | 410 held-out endpoints | 0 outside tolerance across 12 metrics |
-| Mod-31 decoder phase repair | 60 | 120 validation intervention rows | 0 outside tolerance across 9 fields |
+| Mod-31 sentence decoder G0â€“G10 | 410 | 820 (two wording groups) | Numerically exact match across 12 metrics |
+| Mod-31 numeric Transformer G0â€“G10 | 790 | 410 held-out endpoints | Numerically exact match across 12 metrics |
+| Mod-31 decoder phase intervention | 60 | 120 repair rows and 40 persistence rows (validation) | 0 differences; G12 wrong-rule accuracy 97.5% |
 
 Separately, the archive verifier matched 1,355 checkpoint hashes across the sentence, numeric, dose-duration and packet-timing runs. A matching manifest with missing weights was rejected. Neither test certifies a new training replicate.
 
@@ -20,4 +20,4 @@ Separately, the archive verifier matched 1,355 checkpoint hashes across the sent
 - Regenerated the three headline comparisons without loading Python site packages.
 - Codex independent: 22 passed; Codex harmonic: 25 passed. One inherited CUDA graph/eager regression excluded per track in the portable suite. Dot numeric: 6 passed; Dot Transformer: 7 passed.
 - Two runs of the G10 figure and source CSV were byte-identical in the same environment.
-- No full G0–G10 retraining or paper-scale sweep was performed for this repository pass.
+- No full G0â€“G10 retraining or paper-scale sweep was performed for this repository pass.

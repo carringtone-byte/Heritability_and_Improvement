@@ -35,6 +35,38 @@ def equal_scores(path: Path):
         raise SystemExit(f"First mismatches: {mismatch[:10]}")
 
 
+def persistence(out, model, torch, check):
+    roster = load(out / "phase_lineage" / "results.json")
+    if len(roster) != 40:
+        raise ValueError("Expected 40 G11/G12 phase-lineage records")
+    roots = dict(model.FRESH)
+    rows = []
+    with torch.inference_mode():
+        for r in roster:
+            folder = out / "phase_lineage"
+            f = folder / r["ck"]
+            if digest(f) != r["sha"]:
+                raise ValueError(f"Checkpoint changed: {f}")
+            _, valid, _ = model.split(model.P, roots[r["root"]], .85)
+            x, y = model.devsets(valid)["new"]
+            m = model.Decoder(model.CFG["width"]).eval()
+            m.load_state_dict(torch.load(f, weights_only=True, map_location="cpu")["model"])
+            pred = m(x).argmax(-1)
+            native = float((pred == y + 2).float().mean())
+            foil = float((pred == (y + r["shift"]) % model.P + 2).float().mean())
+            if check and (abs(native-r["accuracy"]) > 1e-7 or abs(foil-r["foil_accuracy"]) > 1e-7):
+                raise ValueError(f"Persistence result differs: {f.name}")
+            rows.append(dict(root=r["root"], k=r["k"], generation=r["g"], arm=r["arm"],
+                             native=native, foil_accuracy=foil))
+    with (out / "phase_persistence_recomputed.csv").open("w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=rows[0])
+        writer.writeheader()
+        writer.writerows(rows)
+    shifted = [r["foil_accuracy"] for r in rows if r["generation"] == 12
+               and r["arm"] == "counterfactual_phase"]
+    print(f"Recomputed 40 phase-lineage records. G12 shifted-rule accuracy: "
+          f"{sum(shifted)/len(shifted):.1%}.")
+
 def main():
     if not __debug__:
         raise SystemExit("Do not use python -O.")
@@ -82,6 +114,7 @@ def main():
                 if digest(target / name) != row["sha"]:
                     raise ValueError(f"Checkpoint differs from archived hash: {folder}/{name}")
     runpy.run_module("transformer_full_interp_decoder_phase_repair", run_name="__main__")
+    persistence(out, model, torch, a.mode == "replay")
     if a.mode == "replay":
         equal_scores(out / "decoder_phase_repair.csv")
 
