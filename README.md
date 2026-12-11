@@ -9,6 +9,14 @@ Reproducibility snapshot for the modular-addition heritability study. The Codex 
 | Dot numeric | [dot](dot) and [dot/rsi3](dot/rsi3) | Unguided numeric, Fourier-packet, scaling, blend, parity/order, and updater studies |
 | Dot Transformer | [dot/transformers](dot/transformers) | Learned-input numeric Transformer and written-sum decoder |
 
+## Experiment map
+
+[![RSI experiment atlas: four research tracks from a shared question](docs/assets/overview.svg)](docs/index.html)
+
+**[Interactive experiment map](docs/index.html)** · **[Pages setup and maintenance](docs/README.md)**
+
+Follow both research programs from the first pilots through the inheritance, scaling, and causal tests. Each study links to its evidence and records what worked and what did not. GitHub's README shows the static overview; open the HTML from a clone or deploy the **docs** folder to GitHub Pages to use the interactive map.
+
 ## Quick start
 
 **To rerun model training and causal tests, start with [the experiment runbook](REPRODUCE.md#train-and-evaluate-the-experiments).** From a fresh Git clone, verify the source snapshot and rebuild three headline results with Python alone:

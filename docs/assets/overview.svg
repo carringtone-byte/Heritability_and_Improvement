@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 394" role="img" aria-labelledby="t d">
+<title id="t">One question, four experimental tracks</title>
+<desc id="d">A shared question about transmitting a way of solving arithmetic branches into studies of small models and Transformers in independently developed Codex and Dot tracks.</desc>
+<defs>
+  <linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#101b31"/><stop offset="1" stop-color="#080f20"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0h24" fill="none" stroke="#a2bce6" stroke-opacity=".075"/></pattern>
+</defs>
+<rect width="1200" height="394" rx="21" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="392" rx="20" fill="url(#grid)" stroke="#283653"/>
+<path d="M600 155v26Q600 196 585 196H174q-18 0-18 18v17" stroke="#7be4c8" stroke-width="2.2" fill="none"/>
+<path d="M600 155v26Q600 196 585 196H452q-18 0-18 18v17" stroke="#a8c6ff" stroke-width="2.2" fill="none"/>
+<path d="M600 155v26Q600 196 615 196h133q18 0 18 18v17" stroke="#ffca84" stroke-width="2.2" fill="none"/>
+<path d="M600 155v26Q600 196 615 196h411q18 0 18 18v17" stroke="#cfb2fa" stroke-width="2.2" fill="none"/>
+<g font-family="system-ui,Segoe UI,sans-serif">
+  <text x="39" y="44" font-family="monospace" font-size="13" letter-spacing="2.5" font-weight="600" fill="#9fb3d4">RSI COMBINED / EXPERIMENT ATLAS</text>
+  <text x="1163" y="44" text-anchor="end" font-family="monospace" font-size="13" letter-spacing="2" fill="#9fb3d4">RESEARCH MAP  01</text>
+  <text x="600" y="102" text-anchor="middle" font-size="34" font-weight="720" fill="#f5f8ff">Can models inherit a way of solving a problem?</text>
+  <text x="600" y="135" text-anchor="middle" font-size="17" fill="#aabbda">One arithmetic task. Four experimental tracks. Carefully matched tests.</text>
+  <rect x="39" y="231" width="245" height="99" rx="12" fill="#121e34" stroke="#32685e"/>
+  <rect x="317" y="231" width="245" height="99" rx="12" fill="#121e34" stroke="#4a5b89"/>
+  <rect x="649" y="231" width="245" height="99" rx="12" fill="#121e34" stroke="#6f5249"/>
+  <rect x="927" y="231" width="234" height="99" rx="12" fill="#121e34" stroke="#54416f"/>
+  <g font-family="monospace" font-size="12" letter-spacing="1.25" font-weight="600">
+    <text x="56" y="258" fill="#81edd0">01 / CODEX</text><text x="334" y="258" fill="#b1cdff">02 / CODEX</text>
+    <text x="666" y="258" fill="#ffd094">03 / DOT</text><text x="944" y="258" fill="#d9c4ff">04 / DOT</text>
+  </g>
+  <g font-size="17" font-weight="700" fill="#f3f7ff">
+    <text x="56" y="285">Small arithmetic models</text><text x="334" y="285">Harmonic Transformers</text>
+    <text x="666" y="285">Numeric lineages</text><text x="944" y="285">Learned-input Transformers</text>
+  </g>
+  <g font-size="13.5" fill="#aabbda">
+    <text x="56" y="309">Independent controlled studies</text><text x="334" y="309">Designed channels and causal tests</text>
+    <text x="666" y="309">Teaching, scaling and updater tests</text><text x="944" y="309">Numbers and written sums</text>
+  </g>
+  <circle cx="600" cy="196" r="5.5" fill="#d0eeff"/>
+  <text x="600" y="369" text-anchor="middle" font-size="13.5" font-weight="600" fill="#aabbda">Hover or focus a study to see what worked, what did not, and where the evidence lives.</text>
+</g>
+</svg>
