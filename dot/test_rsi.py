@@ -10,9 +10,12 @@ class Tests(unittest.TestCase):
         self.assertTrue({tuple(x) for x in h.tolist()}<a)
     def test_matched(self):
         a=Batched(31,[122,122,123],'cpu','square')
+        for parameter in a.parameters():
+            self.assertTrue(torch.equal(parameter[0],parameter[1]))
         x=torch.tensor([[3,9],[10,11],[6,2]])
         y=a(x)
-        torch.testing.assert_close(y[0],y[1],rtol=0,atol=0)
+        # Separate CPU batch lanes can differ by a few float32 rounding steps.
+        torch.testing.assert_close(y[0],y[1],rtol=0,atol=1e-6)
         torch.testing.assert_close(y,a(x.flip([1])),rtol=1e-5,atol=1e-6)
         self.assertFalse(torch.equal(y[0],y[2]))
     def test_projection(self):

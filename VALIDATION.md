@@ -1,6 +1,6 @@
 # Reproduction validation
 
-Verified on Windows with CPython 3.10.11, PyTorch 2.6.0+cu124 and matching versions of all 33 pinned non-Torch dependencies. Historical checkpoint scoring and the smoke fixtures ran on CPU. GitHub Actions is configured for Windows and Ubuntu, but has not run; a fresh CPU-wheel installation could not be checked on the local network.
+Verified on Windows with CPython 3.10.11, PyTorch 2.6.0+cu124 and matching versions of all 33 pinned non-Torch dependencies. Historical checkpoint scoring and the smoke fixtures ran on CPU. GitHub Actions runs the pinned CPU suite on Windows and Ubuntu.
 
 ## Scientific replay from original weights
 
@@ -17,6 +17,10 @@ Separately, the archive verifier matched 1,355 checkpoint hashes across the sent
 ## Fresh full-budget development run
 
 The shorter sentence pilot was retrained from random initialization on the RTX 2060: one disjoint development root, both modes, G0 through G2, 3,300 steps each (six audited checkpoints, approximately two minutes of active fitting). Both G2 models reached 98.6% accuracy on the untrained wording in validation. Lexical phase interventions redirected 98.6% and 100% of answers as predicted, and both passed the strong validation certificate. No held-out score was created. This is a retraining check, not a new G10 result.
+
+## CPU portability of the Dot smoke tests
+
+Ubuntu produced roundoff differences between otherwise matched float32 batch lanes: up to 2.38e-7 in logits and 5.96e-8 in parameters after six Adam steps. The live smoke tests still require bitwise-identical initialization, then compare computed logits within 1e-6 and trained parameters within 2e-7 (absolute). The separate comparison against PyTorch Adam is unchanged. The imported test files are preserved byte-for-byte under [evidence/dot/original_smoke](evidence/dot/original_smoke) and remain in the source hash ledger. No training code or research result changed.
 
 ## Clean checkout checks
 
