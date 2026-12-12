@@ -172,7 +172,7 @@ function show(){
  if(!n){display();return;}
  const body=$("detail-body");body.replaceChildren(el("h2",n.title));
  if(n===root||programs.has(id))body.append(el("p",n.question));
- else {part(body,"What worked",n.positive);part(body,"What didn’t",n.negative);}
+ else {part(body,"Positive results",n.positive);part(body,"Negative results",n.negative);}
  if(pinned){
 
   const sources=el("p",null,"sources");for(const r of n.refs){const link=repoPath(r.path);if(!link)continue;const a=el("a",r.label);a.href=link;a.target="_blank";a.rel="noopener noreferrer";sources.append(a);}if(sources.children.length)body.append(sources);
