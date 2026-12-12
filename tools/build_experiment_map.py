@@ -1,5 +1,6 @@
 """Build and validate the offline, dependency-free RSI experiment map."""
 import argparse
+import base64
 import json
 import re
 from pathlib import Path
@@ -92,7 +93,10 @@ def build(check=False):
     assert template.count(TOKEN) == 1, "missing or duplicated JSON placeholder"
     # Escape HTML script delimiters even when a future dataset contains literal tags.
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
-    html = template.replace(TOKEN, payload)
+    mark_token = "__RSI_RESEARCH_MARK__"
+    assert template.count(mark_token) == 1, "missing or duplicated logo placeholder"
+    mark = base64.b64encode((DOCS / "assets/research-mark.png").read_bytes()).decode("ascii")
+    html = template.replace(TOKEN, payload).replace(mark_token, "data:image/png;base64," + mark)
     if check:
         assert PAGE.is_file() and read(PAGE) == html, "generated page is stale; rebuild it"
     else:
