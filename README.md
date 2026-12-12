@@ -2,20 +2,22 @@
 
 Reproducibility snapshot for the modular-addition heritability study. The Codex and Dot experiments use related questions but different setups and controls. They remain separate under one Git root; similarly named experiments and models are not interchangeable.
 
+## Experiment atlas
+
+The atlas follows two independent lines of work, Jancsi and GPT-6.2 Sol (medium reasoning), asking whether a fresh model can inherit *how* its predecessor solves modular addition, not just which answer it gives. It traces the early pilots, multigeneration and scaling experiments, and tests that intervene on the models' internal computations. Hover or tap a node to see the positive and negative results beside it; select the node to open its source reports.
+
+[![Experiment atlas preview: two research branches from a shared question](docs/assets/overview.svg)](docs/index.html)
+
+**Open the interactive atlas:** open [docs/index.html](docs/index.html) in a browser from your local clone. The GitHub README shows a static preview. To host the interactive version, see the [GitHub Pages setup](docs/README.md#make-it-the-github-pages-landing-page).
+
+## Research tracks
+
 | Track | Directory | Use |
 |---|---|---|
 | Codex independent | [codex/independent](codex/independent) | Independent bilinear and earlier qualification/confirmation ladder |
 | Codex harmonic Transformer | [codex/harmonic_transformer](codex/harmonic_transformer) | Fixed harmonic input features; sealed studies and causal follow-ups |
 | Dot numeric | [dot](dot) and [dot/rsi3](dot/rsi3) | Unguided numeric, Fourier-packet, scaling, blend, parity/order, and updater studies |
 | Dot Transformer | [dot/transformers](dot/transformers) | Learned-input numeric Transformer and written-sum decoder |
-
-## Experiment map
-
-[![RSI experiment atlas: Jancsi and GPT-6.2 Sol, from a shared question](docs/assets/overview.svg)](docs/index.html)
-
-**[Interactive experiment map](docs/index.html)** · **[Pages setup and maintenance](docs/README.md)**
-
-Explore Jancsi’s work and GPT‑6.2 Sol’s medium-reasoning work from the first pilots through the inheritance, scaling, and causal tests. Each study links to its evidence and records what worked and what did not. GitHub's README shows the static overview; open the HTML from a clone or deploy the **docs** folder to GitHub Pages to use the interactive map.
 
 ## Quick start
 
