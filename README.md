@@ -11,11 +11,11 @@ Reproducibility snapshot for the modular-addition heritability study. The Codex 
 
 ## Experiment map
 
-[![RSI experiment atlas: four research tracks from a shared question](docs/assets/overview.svg)](docs/index.html)
+[![RSI experiment atlas: Jancsi and GPT-6.2 Sol, from a shared question](docs/assets/overview.svg)](docs/index.html)
 
 **[Interactive experiment map](docs/index.html)** · **[Pages setup and maintenance](docs/README.md)**
 
-Follow both research programs from the first pilots through the inheritance, scaling, and causal tests. Each study links to its evidence and records what worked and what did not. GitHub's README shows the static overview; open the HTML from a clone or deploy the **docs** folder to GitHub Pages to use the interactive map.
+Explore Jancsi’s work and GPT‑6.2 Sol’s medium-reasoning work from the first pilots through the inheritance, scaling, and causal tests. Each study links to its evidence and records what worked and what did not. GitHub's README shows the static overview; open the HTML from a clone or deploy the **docs** folder to GitHub Pages to use the interactive map.
 
 ## Quick start
 

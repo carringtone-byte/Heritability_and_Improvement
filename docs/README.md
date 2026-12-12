@@ -1,6 +1,6 @@
 # Experiment map
 
-Open [index.html](index.html) from a local clone. The page is standalone and can also be served from GitHub Pages. Hover or focus a node to read the findings. Click, tap, or press Enter to pin its details and follow the sources.
+Open [index.html](index.html) from a local clone. The page is standalone and can also be served from GitHub Pages. The graph first splits into Jancsi and GPT‑6.2 Sol (medium reasoning). Scroll or pinch to zoom, drag to pan, or use the minimap and Fit control. Hover or focus a node for a preview; click, tap, or press Enter to pin findings and open sources. Search can fly directly to a matching experiment.
 
 A line connects related research questions, not necessarily shared weights, datasets, or a direct successor. Matched arms of one experiment are grouped; failed gates and unfinished runs are retained.
 

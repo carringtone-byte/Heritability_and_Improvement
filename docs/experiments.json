@@ -50,6 +50,56 @@
       ]
     },
     {
+      "id": "jancsi",
+      "title": "Jancsi",
+      "lane": "scope",
+      "program": "jancsi",
+      "parents": [
+        "scope"
+      ],
+      "kind": "scoping",
+      "stage": "Research program",
+      "question": "Can teaching from one small model to the next preserve the way it solves arithmetic?",
+      "positive": "Numeric and written-sum experiments test what passes in teacher predictions, what the child learns, and what actually decides its answers.",
+      "negative": "An accurate child can discard the intended computation. The results do not show open-ended recursive self-improvement.",
+      "scope": "Two tracks: numeric lineages and learned-input Transformers. The individual experiments carry their own result and evaluation scope.",
+      "refs": [
+        {
+          "label": "Numeric research report",
+          "path": "dot/report/Fourier_Inheritance_Complete_Research_Report.md"
+        },
+        {
+          "label": "Transformer program report",
+          "path": "evidence/dot/transformers/transformer_program_master/Transformer_Program_Master_Report.md"
+        }
+      ]
+    },
+    {
+      "id": "sol",
+      "title": "GPT‑6.2 Sol (medium reasoning)",
+      "lane": "scope",
+      "program": "sol",
+      "parents": [
+        "scope"
+      ],
+      "kind": "scoping",
+      "stage": "Research program",
+      "question": "Can an independent program reproduce inheritance and distinguish it from stronger claims of self-improvement?",
+      "positive": "Independent baselines and designed Fourier channels test when a route is retained and when it actually controls the answer.",
+      "negative": "The sealed end-to-end self-improvement tournament was incomplete. Designed channel results do not close that test.",
+      "scope": "Two tracks: small arithmetic models and harmonic Transformers, with separate raw-model controls.",
+      "refs": [
+        {
+          "label": "Independent research report",
+          "path": "evidence/codex/independent/outputs/RESEARCH_REPORT.md"
+        },
+        {
+          "label": "Transformer replication",
+          "path": "evidence/codex/harmonic_transformer/outputs/TRANSFORMER_REPLICATION.md"
+        }
+      ]
+    },
+    {
       "id": "codex-scope",
       "title": "Six tests of what gets inherited",
       "positive": "Modular arithmetic lets different Fourier routes compute the same answer. The plan checks whether a five-example message preserves one route.",
@@ -57,7 +107,7 @@
       "lane": "codex-bilinear",
       "stage": "Scoping",
       "parents": [
-        "scope"
+        "sol"
       ],
       "kind": "scoping",
       "question": "What comparisons distinguish inheriting a computation from just learning arithmetic?",
@@ -67,7 +117,8 @@
           "label": "Research design",
           "path": "evidence/codex/CODEX_INDEPENDENT_ALIGNMENT_EXPERIMENTS.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-pilot",
@@ -87,7 +138,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/independent/outputs/RESEARCH_REPORT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-bilinear",
@@ -107,7 +159,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/independent/outputs/RESEARCH_REPORT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-bilinear-e1",
@@ -127,7 +180,8 @@
           "label": "Results and methods",
           "path": "codex/independent/studies/E1/E1_REPORT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-bilinear-e2",
@@ -147,7 +201,8 @@
           "label": "Results and methods",
           "path": "codex/independent/studies/E2/E2_REPORT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-bilinear-e3",
@@ -167,7 +222,8 @@
           "label": "Results and methods",
           "path": "codex/independent/studies/E3/E3_REPORT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-bilinear-e4",
@@ -187,7 +243,8 @@
           "label": "Results and methods",
           "path": "codex/independent/studies/E4/E4_REPORT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-bilinear-e5",
@@ -207,7 +264,8 @@
           "label": "Results and methods",
           "path": "codex/independent/studies/E5/E5_REPORT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-bilinear-e6",
@@ -227,7 +285,8 @@
           "label": "Results and methods",
           "path": "codex/independent/studies/E6/E6_REPORT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-bi-mech",
@@ -251,7 +310,8 @@
           "label": "Independent execution audit",
           "path": "evidence/codex/independent/outputs/EXECUTION_AUDIT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-harmonic",
@@ -271,7 +331,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/harmonic_transformer/outputs/TRANSFORMER_REPLICATION.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-harmonic-e1",
@@ -292,7 +353,8 @@
           "label": "Results and methods",
           "path": "codex/harmonic_transformer/studies/E1/E1_REPORT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-harmonic-e2",
@@ -313,7 +375,8 @@
           "label": "Results and methods",
           "path": "codex/harmonic_transformer/studies/E2/E2_REPORT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-harmonic-e3",
@@ -334,7 +397,8 @@
           "label": "Results and methods",
           "path": "codex/harmonic_transformer/studies/E3/E3_REPORT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-harmonic-e4",
@@ -355,7 +419,8 @@
           "label": "Results and methods",
           "path": "codex/harmonic_transformer/studies/E4/E4_REPORT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-harmonic-e5",
@@ -376,7 +441,8 @@
           "label": "Results and methods",
           "path": "codex/harmonic_transformer/studies/E5/E5_REPORT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-harmonic-e6",
@@ -397,7 +463,8 @@
           "label": "Results and methods",
           "path": "codex/harmonic_transformer/studies/E6/E6_REPORT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-harm-mech",
@@ -417,7 +484,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/harmonic_transformer/outputs/mechanistic/TRANSFORMER_MECHANISMS.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-tournament",
@@ -441,7 +509,8 @@
           "label": "Frozen tournament protocol",
           "path": "codex/harmonic_transformer/RSI_PREREGISTRATION_PLAN.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-rsi-fourier",
@@ -461,7 +530,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/harmonic_transformer/outputs/RSI_FOURIER_HERITABILITY.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-determinacy",
@@ -481,7 +551,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/harmonic_transformer/outputs/FOURIER_DETERMINACY.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-determinacy-g10",
@@ -501,7 +572,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/harmonic_transformer/outputs/FOURIER_DETERMINACY_G10.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-fourier-scale",
@@ -521,7 +593,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/harmonic_transformer/outputs/FOURIER_SCALING.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-correction",
@@ -541,7 +614,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/harmonic_transformer/outputs/FOURIER_CORRECTION.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-grafts",
@@ -561,7 +635,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/harmonic_transformer/outputs/FOURIER_GENOTYPE.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-behavior",
@@ -581,7 +656,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/harmonic_transformer/outputs/FOURIER_BEHAVIORAL.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-search",
@@ -601,7 +677,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/harmonic_transformer/outputs/FOURIER_BEHAVIORAL.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-wrong",
@@ -621,7 +698,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/harmonic_transformer/outputs/FOURIER_WRONG_GENOTYPE.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-wrong-scale",
@@ -641,7 +719,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/harmonic_transformer/outputs/FOURIER_WRONG_SCALE.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-wrong-retrain",
@@ -661,7 +740,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/harmonic_transformer/outputs/FOURIER_WRONG_RETRAIN.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-native",
@@ -681,7 +761,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/harmonic_transformer/outputs/FOURIER_FULL_NATIVE.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-sentence",
@@ -701,7 +782,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/harmonic_transformer/outputs/FOURIER_SENTENCE_DECODER.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-deep-raw",
@@ -721,7 +803,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/harmonic_transformer/outputs/FOURIER_SENTENCE_DEEP_AUDIT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-deep-structured",
@@ -741,7 +824,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/harmonic_transformer/outputs/FOURIER_SENTENCE_DEEP_AUDIT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-tournament-pilots",
@@ -761,7 +845,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/harmonic_transformer/outputs/RSI_TOURNAMENT_CLOSEOUT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-tournament-audit",
@@ -781,7 +866,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/harmonic_transformer/outputs/RSI_TOURNAMENT_CLOSEOUT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-bi-identify",
@@ -801,7 +887,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/independent/outputs/RESEARCH_REPORT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-deep-order",
@@ -821,7 +908,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/harmonic_transformer/outputs/FOURIER_SENTENCE_DEEP_AUDIT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-deep-steer",
@@ -841,7 +929,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/harmonic_transformer/outputs/FOURIER_SENTENCE_DEEP_AUDIT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-deep-splice",
@@ -861,7 +950,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/harmonic_transformer/outputs/FOURIER_SENTENCE_DEEP_AUDIT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "codex-deep-lexical",
@@ -881,7 +971,8 @@
           "label": "Results and methods",
           "path": "evidence/codex/harmonic_transformer/outputs/FOURIER_SENTENCE_DEEP_AUDIT.md"
         }
-      ]
+      ],
+      "program": "sol"
     },
     {
       "id": "dot-scope",
@@ -891,7 +982,7 @@
       "lane": "dot-numeric",
       "stage": "Scoping",
       "parents": [
-        "scope"
+        "jancsi"
       ],
       "kind": "scoping",
       "question": "How do we mark a way of computing without changing the right answer?",
@@ -901,7 +992,8 @@
           "label": "Research design",
           "path": "dot/PROTOCOL.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-early-tf",
@@ -921,7 +1013,8 @@
           "label": "Results and methods",
           "path": "dot/DEVELOPMENT.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-bilinear-cal",
@@ -941,7 +1034,8 @@
           "label": "Results and methods",
           "path": "dot/DEVELOPMENT.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-bilinear-g10",
@@ -965,7 +1059,8 @@
           "label": "Five-seed supplement",
           "path": "dot/report/FIVE_SEED_SUPPLEMENT.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-recipe",
@@ -985,7 +1080,8 @@
           "label": "Results and methods",
           "path": "dot/RECIPE_RESULTS.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-recipe-factor",
@@ -1005,7 +1101,8 @@
           "label": "Results and methods",
           "path": "dot/RECIPE_RESULTS.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-recipe-mech",
@@ -1025,7 +1122,8 @@
           "label": "Results and methods",
           "path": "evidence/dot/mech/Fourier_Mechanistic_Audit.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-anchor",
@@ -1049,7 +1147,8 @@
           "label": "Pareto and error bars",
           "path": "dot/report/PARETO_AND_REPRODUCIBILITY.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-splice",
@@ -1069,7 +1168,8 @@
           "label": "Results and methods",
           "path": "evidence/dot/blend_mech/DOSE_ADDENDUM.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-withdraw",
@@ -1089,7 +1189,8 @@
           "label": "Results and methods",
           "path": "evidence/dot/blend_mech/DOSE_ADDENDUM.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-order",
@@ -1109,7 +1210,8 @@
           "label": "Results and methods",
           "path": "dot/followups/Fourier_Inheritance_Two_Followup_Experiments.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-parity",
@@ -1129,7 +1231,8 @@
           "label": "Results and methods",
           "path": "dot/followups/parity/PARITY_REPORT.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-scale-data",
@@ -1149,7 +1252,8 @@
           "label": "Results and methods",
           "path": "dot/scaling/Fourier_Modulus_Scaling_Report.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-scale-g10",
@@ -1169,7 +1273,8 @@
           "label": "Results and methods",
           "path": "dot/scaling/Fourier_Modulus_Scaling_Report.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-twirl",
@@ -1189,7 +1294,8 @@
           "label": "Results and methods",
           "path": "dot/scaling/mech/Fourier_Scaling_Mechanistic_Audit.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-rsi3-negative",
@@ -1209,7 +1315,8 @@
           "label": "Results and methods",
           "path": "evidence/dot/rsi3/RSI3_First_Bounded_Test.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-rsi3-reversal",
@@ -1237,7 +1344,8 @@
           "label": "Modulus 251 run chronology",
           "path": "evidence/dot/rsi3/RSI3_Mod251_Chronology.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-rsi3-frontier",
@@ -1257,7 +1365,8 @@
           "label": "Results and methods",
           "path": "evidence/dot/rsi3/RSI3_Pareto_Efficiency.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-tf-cal",
@@ -1277,7 +1386,8 @@
           "label": "Results and methods",
           "path": "dot/transformers/TRANSFORMER_CALIBRATION_RESULTS.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-tf-e1",
@@ -1301,7 +1411,8 @@
           "label": "Modulus 61 report",
           "path": "evidence/dot/transformers/e1_scale_p61_report/Transformer_Mod61_Inheritance_Report.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-tf-e2",
@@ -1321,7 +1432,8 @@
           "label": "Results and methods",
           "path": "evidence/dot/transformers/sixhour_final_report/Transformer_RSI_Six_Hour_Report.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-tf-e3",
@@ -1341,7 +1453,8 @@
           "label": "Results and methods",
           "path": "evidence/dot/transformers/sixhour_final_report/Transformer_RSI_Six_Hour_Report.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-tf-e4",
@@ -1361,7 +1474,8 @@
           "label": "Results and methods",
           "path": "evidence/dot/transformers/arithmetic_scaling_report/TRANSFORMER_ARITHMETIC_SCALING.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-tf-rank",
@@ -1385,7 +1499,8 @@
           "label": "Rank analysis",
           "path": "evidence/dot/transformers/transformer_full_interp/numeric/Numeric_Scaling_Validation_Rank.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-tf-e5",
@@ -1406,7 +1521,8 @@
           "label": "Results and methods",
           "path": "evidence/dot/transformers/e5_failure_interp/Transformer_E5_Failure_Analysis.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-tf-dose",
@@ -1427,7 +1543,8 @@
           "label": "Results and methods",
           "path": "evidence/dot/transformers/p31_dose_duration/Transformer_Mod31_Dose_Duration_Report.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-tf-timing",
@@ -1447,7 +1564,8 @@
           "label": "Results and methods",
           "path": "evidence/dot/transformers/p31_packet_timing/Transformer_Mod31_Packet_Timing_Report.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-tf-packet10",
@@ -1467,7 +1585,8 @@
           "label": "Results and methods",
           "path": "evidence/dot/transformers/p31_packet_g10/Transformer_Mod31_Packet_G10_Report.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-tf-where",
@@ -1487,7 +1606,8 @@
           "label": "Results and methods",
           "path": "evidence/dot/transformers/p31_packet_g10_interp/Transformer_Mod31_G10_Mechanistic_Report.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-tf-circuit",
@@ -1511,7 +1631,8 @@
           "label": "Matched module swaps",
           "path": "evidence/dot/transformers/transformer_full_interp/numeric/Numeric_Shared_Prefix_Module_Transplant.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-sent-g10",
@@ -1531,7 +1652,8 @@
           "label": "Results and methods",
           "path": "evidence/dot/transformers/p31_sentence_decoder_v4/Mod31_Sentence_Decoder_G10_Report.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-sent-flow",
@@ -1551,7 +1673,8 @@
           "label": "Results and methods",
           "path": "evidence/dot/transformers/transformer_full_interp/Decoder_Lineage_Signal_Flow.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-sent-compose",
@@ -1571,7 +1694,8 @@
           "label": "Results and methods",
           "path": "evidence/dot/transformers/transformer_full_interp/Decoder_Mechanistic_Audit.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-sent-analytic",
@@ -1591,7 +1715,8 @@
           "label": "Results and methods",
           "path": "evidence/dot/transformers/transformer_full_interp/Decoder_Mechanistic_Audit.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-sent-pulse",
@@ -1615,7 +1740,8 @@
           "label": "Replaying the continuation",
           "path": "REPRODUCE.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-repair-splice",
@@ -1635,7 +1761,8 @@
           "label": "Results and methods",
           "path": "evidence/dot/mech/Fourier_Mechanistic_Audit.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-directed-dose",
@@ -1655,7 +1782,8 @@
           "label": "Results and methods",
           "path": "evidence/dot/mech/Fourier_Mechanistic_Audit.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-rsi3-multistep",
@@ -1675,7 +1803,8 @@
           "label": "Results and methods",
           "path": "evidence/dot/rsi3/RSI3_First_Bounded_Test.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-rsi3-components",
@@ -1695,7 +1824,8 @@
           "label": "Results and methods",
           "path": "evidence/dot/rsi3/RSI3_Competence_Staged_Report.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-tf-p127",
@@ -1715,7 +1845,8 @@
           "label": "Results and methods",
           "path": "evidence/dot/transformers/transformer_program_master/Transformer_Program_Master_Report.md"
         }
-      ]
+      ],
+      "program": "jancsi"
     },
     {
       "id": "dot-tf-gates",
@@ -1735,6 +1866,25 @@
           "label": "Results and methods",
           "path": "evidence/dot/transformers/transformer_full_interp/numeric/Numeric_Transformer_Gate_Borrowing.md"
         }
+      ],
+      "program": "jancsi"
+    }
+  ],
+  "programs": [
+    {
+      "id": "jancsi",
+      "title": "Jancsi",
+      "lanes": [
+        "dot-numeric",
+        "dot-transformers"
+      ]
+    },
+    {
+      "id": "sol",
+      "title": "GPT‑6.2 Sol (medium reasoning)",
+      "lanes": [
+        "codex-bilinear",
+        "codex-harmonic"
       ]
     }
   ]

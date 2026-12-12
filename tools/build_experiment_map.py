@@ -70,6 +70,17 @@ def validate(data):
                 assert unquote(u.fragment) in anchor_keys(target), (key, ref)
         known.add(key)
     assert len(roots) == 1 and nodes[0]["lane"] == "scope", roots
+    assert [p["id"] for p in data["programs"]] == ["jancsi", "sol"]
+    top = [n for n in nodes if roots[0] in n["parents"]]
+    assert [n["id"] for n in top] == ["jancsi", "sol"] and all(
+        n["parents"] == roots for n in top), "the first split must contain exactly the two named programs"
+    by_id = {n["id"]: n for n in nodes}
+    for n in nodes:
+        if n["lane"] == "scope":
+            continue
+        assert n["program"] in {"jancsi", "sol"}
+        assert n["lane"] in next(p["lanes"] for p in data["programs"] if p["id"] == n["program"])
+        assert all(by_id[x]["program"] == n["program"] for x in n["parents"]), n["id"]
     assert all("C:\\" not in n[k] and "\ufffd" not in n[k] for n in nodes
                for k in ("title", "question", "positive", "negative", "scope"))
 
